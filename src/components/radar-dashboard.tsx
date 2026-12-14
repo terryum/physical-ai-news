@@ -1,12 +1,13 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import { FilterBar } from "./filter-bar";
 import { ItemRow } from "./item-row";
 import { TrendingHelp } from "./trending-help";
 import { useLocalStorage } from "@/hooks/use-local-storage";
 import type { Filters, Item } from "@/data/types";
 import { DEFAULT_FILTERS } from "@/data/types";
+import { classifyGovernmentTitle, governmentStatus, hasApplicationDeadline, koreaTimestamp, normalizeGovernmentSearch } from "@/data/government";
 
 const PAGE_SIZE = 10;
 const MAX_DISPLAY = 30;
@@ -48,6 +49,16 @@ export function RadarDashboard({
   });
   // localStorage hydrate 후 filters.trendingLang 동기화
   const trendingLang = trendingLangHydrated ? trendingLangStored : "ko";
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => {
+    const refresh = () => setNow(Date.now());
+    const timer = window.setInterval(refresh, 1000);
+    window.addEventListener("focus", refresh);
+    return () => {
+      window.clearInterval(timer);
+      window.removeEventListener("focus", refresh);
+    };
+  }, []);
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const [readIds, setReadIds, readHydrated] = useLocalStorage<string[]>(
     "radar-read",
@@ -62,14 +73,13 @@ export function RadarDashboard({
     () =>
       initialItems.map((item) => ({
         ...item,
-        read: readIds.includes(item.id),
-        starred: starredIds.includes(item.id),
+        read: [item.id, ...(item.previousIds ?? [])].some((id) => readIds.includes(id)),
+        starred: [item.id, ...(item.previousIds ?? [])].some((id) => starredIds.includes(id)),
       })),
     [initialItems, readIds, starredIds]
   );
 
   const filteredItems = useMemo(() => {
-    const now = new Date();
     const filtered = items
       .filter((item) => {
         if (item.itemType !== filters.itemType)
@@ -89,7 +99,7 @@ export function RadarDashboard({
               : filters.dateRange === "7d"
                 ? 7
                 : 30;
-          if (daysBetween(now, pub) > days) return false;
+          if (daysBetween(new Date(now), pub) > days) return false;
         }
         // Company filter (뉴스 전용)
         if (filters.companies.length > 0) {
@@ -107,27 +117,34 @@ export function RadarDashboard({
           if (!matched) return false;
         }
 
-        if (
-          filters.sortBy === "deadline" &&
-          !filters.includeExpired &&
-          item.deadlineAt &&
-          new Date(item.deadlineAt).getTime() < now.getTime()
-        ) {
-          return false;
+        if (filters.itemType === "gov") {
+          const stage = item.gov?.stage ?? classifyGovernmentTitle(item.title);
+          if (filters.governmentStage && stage !== filters.governmentStage) return false;
+          if (filters.governmentTopic && !item.gov?.topics?.includes(filters.governmentTopic)) return false;
+          if (filters.sortBy === "deadline" && (!hasApplicationDeadline(item) ||
+            (!filters.includeExpired && governmentStatus(item, now) === "closed"))) return false;
         }
 
         if (filters.search) {
-          const q = filters.search.toLowerCase();
+          const q = filters.search.trim().toLowerCase();
           const searchable = [
             item.title,
             item.sourceName,
             ...item.matchedKeywords,
             ...item.matchedCompanies,
             item.region ?? "",
+            item.gov?.agency ?? "",
+            item.gov?.noticeNumber ?? "",
+            item.gov?.rfpId ?? "",
+            item.gov?.eligibility ?? "",
+            ...item.links.map(({ url }) => url),
           ]
             .join(" ")
             .toLowerCase();
-          if (!searchable.includes(q)) return false;
+          if (!searchable.includes(q)) {
+            const normalized = filters.itemType === "gov" && normalizeGovernmentSearch(q);
+            if (!normalized || !normalizeGovernmentSearch(searchable).includes(normalized)) return false;
+          }
         }
         return true;
       })
@@ -135,11 +152,8 @@ export function RadarDashboard({
         // 별표 먼저
         if (a.starred !== b.starred) return a.starred ? -1 : 1;
 
-        if (filters.sortBy === "deadline") {
-          // 마감일순: 마감일 가까운 순 (마감일 없는 것은 맨 뒤)
-          const aDeadline = a.deadlineAt ? new Date(a.deadlineAt).getTime() : Infinity;
-          const bDeadline = b.deadlineAt ? new Date(b.deadlineAt).getTime() : Infinity;
-          return aDeadline - bDeadline;
+        if (filters.itemType === "gov" && filters.sortBy === "deadline") {
+          return koreaTimestamp(a.deadlineAt, true) - koreaTimestamp(b.deadlineAt, true);
         }
 
         if (filters.sortBy === "popular") {
@@ -148,14 +162,13 @@ export function RadarDashboard({
 
         // 최신순: 게시일 내림차순
         return (
-          new Date(b.publishedAt).getTime() -
-          new Date(a.publishedAt).getTime()
+          (Date.parse(b.publishedAt) || 0) - (Date.parse(a.publishedAt) || 0)
         );
       });
 
     // 최대 30개까지만 큐레이션
-    return filtered.slice(0, MAX_DISPLAY);
-  }, [items, filters]);
+    return filters.itemType === "gov" ? filtered : filtered.slice(0, MAX_DISPLAY);
+  }, [items, filters, now]);
 
   // 필터 변경 시 표시 개수 리셋
   const handleFilterChange = (newFilters: Filters) => {
@@ -176,17 +189,15 @@ export function RadarDashboard({
     [items]
   );
 
-  const toggleRead = (id: string) => {
-    setReadIds((prev) =>
-      prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]
-    );
+  const toggleItem = (id: string, update: typeof setReadIds) => {
+    const previousIds = initialItems.find((item) => item.id === id)?.previousIds ?? [];
+    const aliases = new Set([id, ...previousIds]);
+    update((previous) => previous.some((value) => aliases.has(value))
+      ? previous.filter((value) => !aliases.has(value))
+      : [...previous, id]);
   };
-
-  const toggleStar = (id: string) => {
-    setStarredIds((prev) =>
-      prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]
-    );
-  };
+  const toggleRead = (id: string) => toggleItem(id, setReadIds);
+  const toggleStar = (id: string) => toggleItem(id, setStarredIds);
 
   if (!readHydrated || !starHydrated) {
     return (
@@ -232,6 +243,7 @@ export function RadarDashboard({
                 onToggleRead={toggleRead}
                 onToggleStar={toggleStar}
                 trendingLang={trendingLang}
+                now={now}
               />
             ))}
             {hasMore && (
@@ -240,7 +252,7 @@ export function RadarDashboard({
                   type="button"
                   onClick={() =>
                     setVisibleCount((prev) =>
-                      Math.min(prev + PAGE_SIZE, MAX_DISPLAY)
+                      Math.min(prev + PAGE_SIZE, filteredItems.length)
                     )
                   }
                   className="inline-flex items-center justify-center rounded-full border border-line-default bg-bg-surface px-4 py-1.5 text-sm text-text-secondary hover:text-accent hover:border-accent/40 transition-colors cursor-pointer"

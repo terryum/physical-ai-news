@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import type { Item } from "@/data/types";
+import { formatGovernmentDate, hasApplicationDeadline, koreaTimestamp } from "@/data/government";
 import { useLocalStorage } from "@/hooks/use-local-storage";
 import { TrendingThumb } from "@/components/trending-thumb";
 import { TrendingHelp } from "@/components/trending-help";
@@ -42,11 +43,11 @@ function filterDeadline(items: Item[], now: Date): Item[] {
   const nowMs = now.getTime();
   return items
     .filter((i) => {
-      if (i.itemType !== "gov" || !i.deadlineAt || i.status === "closed") return false;
-      const dl = new Date(i.deadlineAt).getTime();
+      if (!hasApplicationDeadline(i)) return false;
+      const dl = koreaTimestamp(i.deadlineAt, true);
       return dl > nowMs && dl - nowMs < DAYS_14 && isCosmaxRelated(i);
     })
-    .sort((a, b) => new Date(a.deadlineAt!).getTime() - new Date(b.deadlineAt!).getTime())
+    .sort((a, b) => koreaTimestamp(a.deadlineAt, true) - koreaTimestamp(b.deadlineAt, true))
     .slice(0, 7);
 }
 
@@ -140,7 +141,7 @@ function formatDate(iso: string) {
 
 function dDay(deadlineAt: string, now: Date): string {
   const diff = Math.ceil(
-    (new Date(deadlineAt).getTime() - now.getTime()) / (1000 * 60 * 60 * 24),
+    (koreaTimestamp(deadlineAt, true) - now.getTime()) / (1000 * 60 * 60 * 24),
   );
   if (diff === 0) return "D-Day";
   if (diff > 0) return `D-${diff}`;
@@ -242,7 +243,7 @@ function DeadlineRow({ item, now }: { item: Item; now: Date }) {
   const url = item.links?.[0]?.url ?? "#";
   const badge = item.deadlineAt ? dDay(item.deadlineAt, now) : "";
   const dNum = item.deadlineAt
-    ? Math.ceil((new Date(item.deadlineAt).getTime() - now.getTime()) / (1000 * 60 * 60 * 24))
+    ? Math.ceil((koreaTimestamp(item.deadlineAt, true) - now.getTime()) / (1000 * 60 * 60 * 24))
     : 99;
   const urgent = dNum <= 3;
 
@@ -268,7 +269,7 @@ function DeadlineRow({ item, now }: { item: Item; now: Date }) {
         </a>
       </div>
       <div className="mt-1 text-xs text-text-muted pl-[52px]">
-        마감: {item.deadlineAt ? formatDate(item.deadlineAt) : ""}
+        마감 {item.deadlineAt ? formatGovernmentDate(item.deadlineAt) : ""}
       </div>
     </div>
   );

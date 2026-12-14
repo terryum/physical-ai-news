@@ -1,5 +1,5 @@
 /**
- * Fast crawl — Groups A, B, C, D only (no Playwright).
+ * Daily news and government crawl.
  * Run: npx tsx scripts/crawl-fast.ts
  */
 import { crawl } from "../worker/crawl";

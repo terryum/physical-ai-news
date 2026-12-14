@@ -2,6 +2,7 @@
 
 import type { Filters, Priority, Tier, CompanyFilter } from "@/data/types";
 import { COMPANY_FILTERS } from "@/data/types";
+import { governmentStages, governmentTopics, type GovernmentStage, type GovernmentTopic } from "@/data/government";
 
 const priorityLabel: Record<string, string> = {
   P0: "필독",
@@ -37,7 +38,8 @@ function Chip({
     <button
       type="button"
       onClick={onClick}
-      className={`inline-flex items-center justify-center rounded-full px-3 py-1 text-xs font-medium transition-colors cursor-pointer border ${
+      aria-pressed={selected}
+      className={`inline-flex items-center justify-center rounded-full px-3 py-1 text-xs font-medium transition-colors cursor-pointer border focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/40 ${
         selected
           ? "bg-accent/10 text-accent border-accent"
           : "bg-bg-surface text-text-secondary border-line-default hover:text-accent hover:border-accent/40"
@@ -83,7 +85,7 @@ export function FilterBar({
           selected={filters.itemType === "gov"}
           onClick={() => onChange({ ...filters, itemType: "gov" })}
         >
-          공고 ({counts.gov})
+          정부사업 ({counts.gov})
         </Chip>
         <Chip
           selected={filters.itemType === "news"}
@@ -109,9 +111,9 @@ export function FilterBar({
         {filters.itemType === "gov" && (
           <Chip
             selected={filters.sortBy === "deadline"}
-            onClick={() => onChange({ ...filters, sortBy: "deadline" })}
+            onClick={() => onChange({ ...filters, sortBy: "deadline", governmentStage: undefined })}
           >
-            마감일순
+            신청 마감
           </Chip>
         )}
         {filters.itemType === "trending" && (
@@ -151,6 +153,7 @@ export function FilterBar({
 
         <input
           type="text"
+          aria-label="항목 검색"
           placeholder="검색..."
           value={filters.search}
           onChange={(e) => onChange({ ...filters, search: e.target.value })}
@@ -183,6 +186,44 @@ export function FilterBar({
           </Chip>
         ))}
       </div>
+
+      {filters.itemType === "gov" && (
+        <div className="flex flex-wrap items-center gap-2">
+          <Chip selected={!filters.governmentTopic} onClick={() => onChange({ ...filters, governmentTopic: undefined })}>
+            전체 분야
+          </Chip>
+          {(Object.entries(governmentTopics) as [GovernmentTopic, string][]).map(([topic, label]) => (
+            <Chip key={topic} selected={filters.governmentTopic === topic}
+              onClick={() => onChange({ ...filters, governmentTopic: filters.governmentTopic === topic ? undefined : topic })}>
+              {label}
+            </Chip>
+          ))}
+        </div>
+      )}
+
+      {filters.itemType === "gov" && (
+        <div className="flex flex-wrap items-center gap-2">
+          <Chip
+            selected={!filters.governmentStage}
+            onClick={() => onChange({ ...filters, governmentStage: undefined })}
+          >
+            전체 단계
+          </Chip>
+          {(Object.entries(governmentStages) as [GovernmentStage, string][]).map(([stage, label]) => (
+            <Chip
+              key={stage}
+              selected={filters.governmentStage === stage}
+              onClick={() => onChange({
+                ...filters,
+                governmentStage: filters.governmentStage === stage ? undefined : stage,
+                sortBy: stage !== "recruitment" && filters.sortBy === "deadline" ? "latest" : filters.sortBy,
+              })}
+            >
+              {label}
+            </Chip>
+          ))}
+        </div>
+      )}
 
       {filters.itemType === "news" && (
         <div className="flex flex-wrap items-center gap-2">

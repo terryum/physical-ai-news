@@ -1,37 +1,11 @@
 # Physical AI Radar — Source Registry
-# 모든 소스의 단일 진입점. 어댑터 추가/수정 시 이 파일만 편집.
+# 정부사업 전용 게시판은 government-boards.yaml에서 관리한다.
 #
 # group: A(API), B(RSS), C(namu-cms), D(html), E(playwright)
 # authority: canonical(원문 권위) | discovery(발견용 보조)
 # phase: fast(A~D, 먼저 실행) | slow(E, 나중 실행)
 
 # ── 그룹 A: API ──
-- id: bizinfo
-  name: 기업마당
-  type: gov
-  group: A
-  authority: discovery
-  phase: fast
-  url: https://www.bizinfo.go.kr
-  api_endpoint: https://apis.data.go.kr/B552735/k_startup_bizinfo_dataAPI
-  schedule: "0 */4 * * *"
-  keywords: ["제조", "AI", "로봇", "스마트팩토리", "자동화"]
-  enabled: true
-  notes: "공공데이터포털 API. 가장 넓은 커버리지."
-
-- id: ntis
-  name: NTIS
-  type: gov
-  group: A
-  authority: discovery
-  phase: fast
-  url: https://www.ntis.go.kr
-  api_endpoint: https://www.ntis.go.kr/rndopen
-  schedule: "0 */6 * * *"
-  keywords: ["제조AI", "피지컬AI", "스마트팩토리"]
-  enabled: true
-  notes: "국가과학기술지식정보 Open API."
-
 - id: naver_news
   name: 네이버 뉴스 API
   type: news
@@ -183,42 +157,6 @@
   enabled: false
   notes: "검색 서브도메인 분리. 네이버 API가 커버. WAF 차단 가능성."
 
-- id: msit
-  name: 과기정통부
-  type: gov
-  group: D
-  authority: canonical
-  phase: fast
-  url: https://www.msit.go.kr
-  list_url: https://www.msit.go.kr/bbs/list.do?sCode=user&mId=113&mPid=112
-  schedule: "0 */6 * * *"
-  enabled: false
-  notes: "사전예고가 IRIS보다 1~3일 선행."
-
-- id: motie
-  name: 산업부
-  type: gov
-  group: D
-  authority: canonical
-  phase: fast
-  url: https://www.motie.go.kr
-  list_url: https://www.motie.go.kr/motie/ms/nt/gosi/bbs/bbsList.do?bbs_cd_n=6
-  schedule: "0 */6 * * *"
-  enabled: true
-  notes: "스마트제조·로봇·소부장 R&D 원천."
-
-- id: mss
-  name: 중기부
-  type: gov
-  group: D
-  authority: canonical
-  phase: fast
-  url: https://www.mss.go.kr
-  list_url: https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=86
-  schedule: "0 */6 * * *"
-  enabled: true
-  notes: "스마트공장 보급, 중소기업 R&D 원천."
-
 - id: keit
   name: KEIT
   type: gov
@@ -241,54 +179,6 @@
   list_url: https://www.kiat.or.kr/front/board/boardContentsListPage.do?board_id=010900000000
   schedule: "0 */6 * * *"
   enabled: true
-
-- id: nipa
-  name: NIPA
-  type: gov
-  group: D
-  authority: canonical
-  phase: fast
-  url: https://www.nipa.kr
-  list_url: https://www.nipa.kr/main/selectBbsList.do?bbsId=BBS01
-  schedule: "0 */6 * * *"
-  enabled: false
-  notes: "AI바우처, SW융합 사업."
-
-- id: kiria
-  name: KIRIA
-  type: gov
-  group: D
-  authority: canonical
-  phase: fast
-  url: https://www.kiria.org
-  list_url: https://www.kiria.org/portal/busi/busiAnnouncementList.do
-  schedule: "0 */6 * * *"
-  enabled: true
-  notes: "로봇 실증·보급 사업 원천. 필수."
-
-- id: kiria_noti
-  name: KIRIA 공지사항
-  type: gov
-  group: D
-  authority: canonical
-  phase: fast
-  url: https://www.kiria.org
-  list_url: https://www.kiria.org/portal/info/portalInfoNotiList.do
-  schedule: "0 */6 * * *"
-  enabled: true
-  notes: "KIRIA 공지사항 게시판 (사업공고와 별개 채널)."
-
-- id: korea_robot_assoc
-  name: 한국AI로봇산업협회
-  type: gov
-  group: D
-  authority: canonical
-  phase: fast
-  url: https://www.korearobot.or.kr
-  list_url: https://www.korearobot.or.kr/information/notice.htm
-  schedule: "0 */6 * * *"
-  enabled: true
-  notes: "협회 공지·행사·대회·세미나. K-휴머노이드 컨텍스트 필수 소스."
 
 - id: kros
   name: 한국로봇학회 (KROS) 공지
@@ -370,61 +260,6 @@
   enabled: false
   notes: "국가 R&D 과제, 연구산업."
 
-# ── 그룹 E: Playwright 필수 (느린 소스) ──
-- id: iris
-  name: IRIS
-  type: gov
-  group: E
-  authority: discovery
-  phase: slow
-  url: https://www.iris.go.kr
-  schedule: "0 */6 * * *"
-  enabled: true
-  notes: "POST AJAX + 세션. 범부처 R&D 통합. 최중요 Discovery."
-
-- id: srome
-  name: SROME 과제공고
-  type: gov
-  group: D
-  authority: canonical
-  phase: fast
-  url: https://srome.keit.re.kr
-  schedule: "0 */6 * * *"
-  enabled: true
-  notes: "KEIT R&D 과제공고."
-
-- id: srome_demand
-  name: SROME 수요조사
-  type: gov
-  group: D
-  authority: canonical
-  phase: fast
-  url: https://srome.keit.re.kr
-  schedule: "0 */6 * * *"
-  enabled: true
-  notes: "KEIT 기술수요조사."
-
-- id: smart_factory
-  name: 스마트공장 사업관리
-  type: gov
-  group: E
-  authority: canonical
-  phase: slow
-  url: https://www.smart-factory.kr
-  schedule: "0 */6 * * *"
-  enabled: true
-  notes: "AJAX 기반. 스마트공장 보급 사업 원천."
-
-- id: iitp
-  name: IITP
-  type: gov
-  group: E
-  authority: canonical
-  phase: slow
-  url: https://www.iitp.kr
-  schedule: "0 */6 * * *"
-  enabled: true
-  notes: "과기정통부 ICT R&D. RFP 원문은 여기만."
 
 # ── 그룹 F: 해외 트렌딩 (RSS / API) ──
 # Hacker News, Reddit, arXiv, The Robot Report, IEEE Spectrum, Hugging Face Daily Papers

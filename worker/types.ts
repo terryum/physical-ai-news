@@ -1,3 +1,6 @@
+import type { GovernmentNotice } from "../src/data/government";
+import type { ItemLink } from "../src/data/types";
+
 export interface RawItem {
   sourceId: string;
   title: string;
@@ -8,6 +11,8 @@ export interface RawItem {
   region?: string;
   description?: string;
   agency?: string; // 기관명
+  gov?: GovernmentNotice;
+  extraLinks?: ItemLink[];
   // Trending-only
   points?: number;
   commentCount?: number;

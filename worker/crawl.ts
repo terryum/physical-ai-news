@@ -8,16 +8,20 @@ import { naverNewsAdapter } from "./adapters/naver-news";
 import { googleRssAdapter } from "./adapters/google-rss";
 import { namuCmsAdapter } from "./adapters/namu-cms";
 import { htmlGovAdapter } from "./adapters/html-gov";
-import { bizinfoAdapter } from "./adapters/bizinfo";
 import { genericRssAdapter } from "./adapters/generic-rss";
 import { hackernewsAdapter } from "./adapters/hackernews";
 import { redditAdapter } from "./adapters/reddit";
 import { hfPapersAdapter } from "./adapters/hf-papers";
-import { scoreItems, ScoredItem } from "./pipeline/scorer";
+import { scoreItem, scoreItems, ScoredItem } from "./pipeline/scorer";
 import { dedup } from "./pipeline/dedup";
 import { normalizeUrl, parseDate } from "./pipeline/normalize";
 import { translateTrending } from "./pipeline/translate";
 import { enrichTrendingThumbnails } from "./pipeline/og-image";
+import type { Item } from "../src/data/types";
+import { classifyGovernmentTitle } from "../src/data/government";
+import { collectGovernment, reportGovernment, matchGovernmentPrograms, type BoardResult, type Program } from "./government/collect";
+import { mergeGovernment } from "./government/merge";
+import { writeGovernmentAlerts } from "./government/alerts";
 
 // ESM/CJS 호환 __dirname 결정
 const __dirnameCompat =
@@ -38,7 +42,6 @@ const adapterByGroup: Record<string, CrawlerAdapter> = {
 // 그룹 A 소스별 어댑터 매핑
 const groupAAdapters: Record<string, CrawlerAdapter> = {
   naver_news: naverNewsAdapter,
-  bizinfo: bizinfoAdapter,
 };
 const SUPPORTED_A_SOURCES = new Set(Object.keys(groupAAdapters));
 
@@ -70,8 +73,12 @@ export async function crawl(phase: "fast" | "slow" | "all" = "all"): Promise<voi
   if (phase === "fast" || phase === "all") {
     console.log(`── Phase 1: fast 소스 실행 ──\n`);
 
+    const now = Date.now();
+    const existingItems = loadExistingItems(outputPath);
+    const government = collectGovernment(projectRoot, now, undefined, existingItems);
+    const legacyGovernment = collectLegacyGovernment(sources);
     const fastSources = sources.filter(
-      (s) => s.enabled && s.phase === "fast"
+      (s) => s.enabled && s.phase === "fast" && s.type !== "gov"
     );
 
     // 그룹 A에서 지원하는 소스만 필터
@@ -130,6 +137,8 @@ export async function crawl(phase: "fast" | "slow" | "all" = "all"): Promise<voi
       sources.filter((s) => s.type === "trending").map((s) => s.id),
     );
     const scored = scoreItems(normalized, trendingSourceIds);
+    const [{ results: governmentResults, programs }, legacyResults] = await Promise.all([government, legacyGovernment]);
+    const allGovernment = [...governmentResults, ...legacyResults];
 
     // 중복 제거
     const deduped = dedup(scored);
@@ -149,9 +158,15 @@ export async function crawl(phase: "fast" | "slow" | "all" = "all"): Promise<voi
     }
 
     // Item 형태로 변환
-    const allOutputItems = deduped.map((item) =>
-      toOutputItem(item, sourceTypeMap),
+    const allOutputItems = deduped.map((item) => toOutputItem(item, sourceTypeMap));
+    const freshGovernment = toGovernmentItems(allGovernment.flatMap(({ items }) => items), programs);
+    const finalGovernment = mergeGovernment(
+      existingItems.filter((item) => item.itemType === "gov"),
+      freshGovernment,
+      now,
     );
+    reportGovernment(allGovernment, programs, finalGovernment);
+    allOutputItems.push(...finalGovernment);
 
     // itemType별 캡 — score 내림차순 후 상위 N건만 유지
     const CAP: Record<string, number> = {
@@ -159,7 +174,7 @@ export async function crawl(phase: "fast" | "slow" | "all" = "all"): Promise<voi
       news: 100,
       trending: 100,
     };
-    const outputItems: OutputItem[] = [];
+    const outputItems: Item[] = [];
     for (const t of ["gov", "news", "trending"] as const) {
       const sub = allOutputItems
         .filter((i) => i.itemType === t)
@@ -171,9 +186,7 @@ export async function crawl(phase: "fast" | "slow" | "all" = "all"): Promise<voi
       outputItems.push(...sub);
     }
 
-    // fast crawl은 전체 교체 (이전 중복이 다시 들어오는 것 방지)
-    // 단, read/starred 상태, titleKo, thumbnailUrl 캐시는 유지
-    const existingItems = loadExistingItems(outputPath);
+    // 뉴스·트렌딩의 읽음 상태와 번역·썸네일 캐시를 유지한다.
     const readState = new Map<string, { read: boolean; starred: boolean }>();
     const prevTranslations = new Map<string, string>();
     const prevThumbnails = new Map<string, string>();
@@ -193,13 +206,14 @@ export async function crawl(phase: "fast" | "slow" | "all" = "all"): Promise<voi
 
     const final = translated.map((item) => {
       const state = readState.get(item.id);
-      if (state) return { ...item, ...state };
+      if (state && item.itemType !== "gov") return { ...item, ...state };
       return item;
     });
 
     // 저장
     fs.mkdirSync(path.dirname(outputPath), { recursive: true });
-    fs.writeFileSync(outputPath, JSON.stringify(final, null, 2), "utf-8");
+    writeGovernmentAlerts(path.join(path.dirname(outputPath), "government-alerts.json"), existingItems, finalGovernment, allGovernment, now);
+    writeItems(outputPath, final);
     console.log(`✓ ${outputPath} 에 ${final.length}건 저장\n`);
   }
 
@@ -227,7 +241,7 @@ export async function crawl(phase: "fast" | "slow" | "all" = "all"): Promise<voi
 function toOutputItem(
   item: ScoredItem,
   sourceTypeMap: Map<string, "gov" | "news" | "trending">,
-): OutputItem {
+): Item {
   // sources.yaml에 등록된 type을 우선. 없으면 기존 휴리스틱(gov 키워드/허용 ID).
   const itemType =
     sourceTypeMap.get(item.sourceId) ??
@@ -237,7 +251,8 @@ function toOutputItem(
     id: generateId(item),
     itemType,
     title: item.title,
-    publishedAt: item.publishedAt ?? new Date().toISOString(),
+    publishedAt: item.publishedAt ?? (itemType === "gov" ? "" : new Date().toISOString()),
+    gov: item.gov,
     deadlineAt: item.deadlineAt,
     budgetKrwOk: item.budgetKrwOk,
     sourceName: item.sourceId,
@@ -252,7 +267,7 @@ function toOutputItem(
     lang: item.lang,
     titleKo: item.titleKo,
     thumbnailUrl: item.thumbnailUrl,
-    links: [{ label: "원문", url: item.url, kind: "canonical" as const }],
+    links: [{ label: "원문", url: item.url, kind: "canonical" }, ...(item.extraLinks ?? [])],
     relatedArticles: item.relatedArticles?.map((ra) => ({
       title: ra.title,
       url: ra.url,
@@ -261,31 +276,6 @@ function toOutputItem(
     read: false,
     starred: false,
   };
-}
-
-interface OutputItem {
-  id: string;
-  itemType: "gov" | "news" | "trending";
-  title: string;
-  publishedAt: string;
-  deadlineAt?: string;
-  budgetKrwOk?: number;
-  sourceName: string;
-  tier: string;
-  priority: string;
-  score: number;
-  matchedKeywords: string[];
-  matchedCompanies: string[];
-  region?: string;
-  points?: number;
-  commentCount?: number;
-  lang?: "ko" | "en";
-  titleKo?: string;
-  thumbnailUrl?: string;
-  links: Array<{ label: string; url: string; kind: string }>;
-  relatedArticles?: Array<{ title: string; url: string; sourceName: string }>;
-  read: boolean;
-  starred: boolean;
 }
 
 /** 정부 소스 ID 판별 */
@@ -301,7 +291,7 @@ function isGovSource(sourceId: string): boolean {
 
 /** 간단한 ID 생성 (소스ID + URL hash) */
 function generateId(item: ScoredItem): string {
-  const hash = simpleHash(item.url);
+  const hash = simpleHash(item.gov?.rfpId ? `${item.url}#${item.gov.rfpId}` : item.url);
   return `${item.sourceId}-${hash}`;
 }
 
@@ -316,7 +306,7 @@ function simpleHash(str: string): string {
 }
 
 /** 기존 items.json 로드 */
-function loadExistingItems(outputPath: string): OutputItem[] {
+function loadExistingItems(outputPath: string): Item[] {
   try {
     if (fs.existsSync(outputPath)) {
       const content = fs.readFileSync(outputPath, "utf-8");
@@ -329,29 +319,64 @@ function loadExistingItems(outputPath: string): OutputItem[] {
   return [];
 }
 
-/** 기존 아이템과 새 아이템 병합 (ID 기준 중복 제거) */
-function mergeItems(existing: OutputItem[], newItems: OutputItem[]): OutputItem[] {
-  const map = new Map<string, OutputItem>();
-
-  // 기존 아이템 먼저 (read/starred 상태 유지)
-  for (const item of existing) {
-    map.set(item.id, item);
-  }
-
-  // 새 아이템으로 덮어쓰기 (read/starred는 기존 값 유지)
-  for (const item of newItems) {
-    const existingItem = map.get(item.id);
-    if (existingItem) {
-      map.set(item.id, {
-        ...item,
-        read: existingItem.read,
-        starred: existingItem.starred,
-      });
-    } else {
-      map.set(item.id, item);
+async function collectLegacyGovernment(sources: SourceConfig[]): Promise<BoardResult[]> {
+  return Promise.all(sources.filter((source) => source.enabled && source.type === "gov" && source.group === "D").map(async (source) => {
+    const result: BoardResult = { id: source.id, sourceId: source.id, raw: 0, checked: 0,
+      items: [], errors: [], fallback: [], backfill: 0 };
+    try {
+      result.items = (await htmlGovAdapter.fetchItems(source)).map((raw) => ({
+        ...raw, url: normalizeUrl(raw.url),
+        publishedAt: raw.publishedAt ? parseDate(raw.publishedAt) ?? raw.publishedAt : undefined,
+        gov: { stage: classifyGovernmentTitle(raw.title, "policy")!, agency: raw.agency },
+      }));
+      result.raw = result.items.length;
+      result.checked = result.raw;
+    } catch (error) {
+      result.errors.push(error instanceof Error ? error.message : String(error));
     }
-  }
+    return result;
+  }));
+}
 
-  // 점수 내림차순 정렬
-  return Array.from(map.values()).sort((a, b) => b.score - a.score);
+function toGovernmentItems(items: RawItem[], programs: Program[]): Item[] {
+  const sourceTypes = new Map(items.map(({ sourceId }) => [sourceId, "gov" as const]));
+  const programTerms = new Map(programs.map(({ id, name, aliases }) => [id, [name, ...aliases]]));
+  return items.map((raw) => {
+    matchGovernmentPrograms(raw, programs);
+    const scored = scoreItem({ ...raw, description: undefined });
+    const matched = (raw.gov?.programIds ?? []).flatMap((id) => programTerms.get(id) ?? []);
+    if (matched.length || raw.gov?.topics?.length) {
+      if (scored.priority === "P2") scored.priority = "P1";
+      scored.matchedKeywords.push(...matched);
+    }
+    if (raw.gov?.stage === "recruitment" && raw.gov.programIds?.includes("robot-manufacturing-innovation")) scored.priority = "P0";
+    return toOutputItem(scored, sourceTypes);
+  });
+}
+
+function writeItems(outputPath: string, items: Item[]) {
+  const tempPath = `${outputPath}.${process.pid}.tmp`;
+  fs.writeFileSync(tempPath, JSON.stringify(items, null, 2), "utf-8");
+  fs.renameSync(tempPath, outputPath);
+}
+
+export async function verifyGovernment(backfill = false, maxPages?: number, sourceIds: string[] = []) {
+  const root = path.resolve(__dirnameCompat, "..");
+  const output = path.join(root, "public/data/items.json");
+  const now = Date.now();
+  const existing = loadExistingItems(output);
+  const sources: SourceConfig[] = YAML.parse(fs.readFileSync(path.join(root, "config/sources.yaml"), "utf8"));
+  const [{ results, programs }, legacy] = await Promise.all([
+    collectGovernment(root, now, maxPages, existing, backfill, sourceIds),
+    backfill || sourceIds.length ? Promise.resolve([]) : collectLegacyGovernment(sources),
+  ]);
+  results.push(...legacy);
+  const fresh = toGovernmentItems(results.flatMap(({ items }) => items), programs);
+  const final = mergeGovernment(existing.filter((item) => item.itemType === "gov"), fresh, now);
+  reportGovernment(results, programs, final);
+  if (backfill) {
+    const matched = new Set(final.flatMap((item) => [item.id, ...(item.previousIds ?? [])]));
+    writeGovernmentAlerts(path.join(path.dirname(output), "government-alerts.json"), existing, final, results, now);
+    writeItems(output, [...final, ...existing.filter((item) => !matched.has(item.id))]);
+  }
 }

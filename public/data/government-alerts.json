@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-14T01:44:44.868Z",
+  "identities": {
+    "mss-cfyu5i": "kiria-tcqogi",
+    "kiria-tcqogi": "kiria-tcqogi",
+    "bizinfo-x915et": "kiria-tcqogi",
+    "kiria-3ytdh7": "kiria-tcqogi",
+    "kiria_noti-1ywpfa": "kiria_noti-1ywpfa",
+    "korea_robot_assoc-6kqwpp": "kiria_noti-1ywpfa",
+    "bizinfo_event-jhpge6": "kiria_noti-1ywpfa",
+    "daejeon_briefing-uq7dyj": "kiria_noti-1ywpfa",
+    "mss_policy-4sj82y": "mss_policy-4sj82y",
+    "smart_factory_event-7rcpmu": "smart_factory_event-7rcpmu",
+    "mss-1kr74m": "mss-1kr74m",
+    "smart_factory-73bf1c": "mss-1kr74m",
+    "bizinfo-x917ke": "mss-1kr74m",
+    "srome_demand-3mfcoo": "srome_demand-3mfcoo",
+    "bizinfo-x91quc": "bizinfo-x91quc",
+    "nrf_preview-ta0b7l": "nrf_preview-ta0b7l",
+    "motie_policy-9e8urw": "motie_policy-9e8urw",
+    "kiat-r4vgc": "kiat-r4vgc",
+    "msit_budget-iv799m": "msit_budget-iv799m"
+  },
+  "sources": [
+    {
+      "id": "mss",
+      "status": "degraded"
+    },
+    {
+      "id": "motie_policy",
+      "status": "ok"
+    },
+    {
+      "id": "srome_demand",
+      "status": "ok"
+    },
+    {
+      "id": "kiria",
+      "status": "ok"
+    },
+    {
+      "id": "korea_robot_assoc",
+      "status": "ok"
+    },
+    {
+      "id": "nrf_preview",
+      "status": "ok"
+    },
+    {
+      "id": "kiat_business",
+      "status": "ok"
+    },
+    {
+      "id": "smart_factory",
+      "status": "ok"
+    },
+    {
+      "id": "smart_factory_event",
+      "status": "ok"
+    },
+    {
+      "id": "bizinfo_public",
+      "status": "degraded"
+    },
+    {
+      "id": "bizinfo_event",
+      "status": "ok"
+    },
+    {
+      "id": "daejeon_briefing",
+      "status": "ok"
+    },
+    {
+      "id": "mss_policy",
+      "status": "ok"
+    },
+    {
+      "id": "msit_budget",
+      "status": "ok"
+    },
+    {
+      "id": "welfare_policy",
+      "status": "ok"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "44f32888645507e56c2e",
+      "noticeId": "kiria_noti-1ywpfa",
+      "kind": "briefing",
+      "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
+      "occurredAt": "2026-12-14T01:44:44.868Z",
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ],
+      "evidence": [
+        "로봇 도입을 희망하는 수요기업 및 사업 참여를 희망하는 공급기업의 이해를 돕기 위해 지역별 설명회를 개최합니다.",
+        ") (수요기업",
+        "(수요기업 )"
+      ],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.kiria.org/portal/info/portalInfoNotiDetail.do?notiSeq=NOTI_000000000001125",
+          "kind": "canonical"
+        }
+      ],
+      "dueDate": "2026-12-14",
+      "location": "대구",
+      "startsAt": "2026-12-14T14:00:00+09:00"
+    },
+    {
+      "id": "f50dc84b7ec6fc1601ba",
+      "noticeId": "kiria-tcqogi",
+      "kind": "new",
+      "title": "2027년도 로봇활용 제조혁신 지원사업 공고",
+      "occurredAt": "2026-12-14T01:31:57.869Z",
+      "deadlineAt": "2027-01-21T17:00:00+09:00",
+      "noticeNumber": "2026-662",
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ],
+      "eligibility": "도입기업-공급기업 컨소시엄",
+      "evidence": [
+        "도입기업-공급기업 컨소시엄",
+        "◦ 중소·중견기업 제조공정에 로봇 도입을 지원하여 생산성 및 품질 향상, 산업재해 감소 등 제조산업의 디지털전환 기여",
+        "◦ (도입기업) 국내 제조기업 중「중소기업기본법」에 따른 중소기업 및 「중견기업 성장촉진 및 경쟁력 강화에 관한 특별법」에 따른 중견기업",
+        "중견기업, 중기업, 소기업, 소상공인 확인서(최근 3개월 이내) 중 1부",
+        "- 중소기업현황정보시스템: sminfo.mss.go.kr / 한국중견기업연합회: www.fomek.or.kr",
+        "◦ (최종선정) 발표평가, 현장평가 및 사업비 심의 결과를 종합하여 지원 우선순위 및 국비지원금 확정",
+        "◦ 협약 후 도입기업은 정부지원금에 대해 추진기관인 한국로봇산업진흥원을 피보험자로 이행(지급)보증보험증권 발행 필수(보험료 사업비 편성 불가)",
+        "◦ 중소·중견기업 제조공정에 로봇 도입을 지원하여 생산성 및 품질 향상 ,"
+      ],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073236&cbIdx=310&parentSeq=1073236",
+          "kind": "canonical"
+        },
+        {
+          "url": "https://www.smart-factory.kr/",
+          "label": "신청",
+          "kind": "apply"
+        }
+      ]
+    },
+    {
+      "id": "9ac2a51339996167ebd1",
+      "noticeId": "kiria_noti-1ywpfa",
+      "kind": "briefing",
+      "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
+      "occurredAt": "2026-12-14T01:44:44.868Z",
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ],
+      "evidence": [
+        "로봇 도입을 희망하는 수요기업 및 사업 참여를 희망하는 공급기업의 이해를 돕기 위해 지역별 설명회를 개최합니다.",
+        ") (수요기업",
+        "(수요기업 )"
+      ],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.kiria.org/portal/info/portalInfoNotiDetail.do?notiSeq=NOTI_000000000001125",
+          "kind": "canonical"
+        }
+      ],
+      "dueDate": "2026-12-15",
+      "location": "안산",
+      "startsAt": "2026-12-15T14:00:00+09:00"
+    },
+    {
+      "id": "ee8ea5f0f9654df52dcf",
+      "noticeId": "kiria_noti-1ywpfa",
+      "kind": "briefing",
+      "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
+      "occurredAt": "2026-12-14T01:44:44.868Z",
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ],
+      "evidence": [
+        "로봇 도입을 희망하는 수요기업 및 사업 참여를 희망하는 공급기업의 이해를 돕기 위해 지역별 설명회를 개최합니다.",
+        ") (수요기업",
+        "(수요기업 )"
+      ],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.kiria.org/portal/info/portalInfoNotiDetail.do?notiSeq=NOTI_000000000001125",
+          "kind": "canonical"
+        }
+      ],
+      "dueDate": "2026-12-16",
+      "location": "부산",
+      "startsAt": "2026-12-16T14:00:00+09:00"
+    },
+    {
+      "id": "52ebda5dc345098c9323",
+      "noticeId": "kiria_noti-1ywpfa",
+      "kind": "briefing",
+      "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
+      "occurredAt": "2026-12-14T01:44:44.868Z",
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ],
+      "evidence": [
+        "로봇 도입을 희망하는 수요기업 및 사업 참여를 희망하는 공급기업의 이해를 돕기 위해 지역별 설명회를 개최합니다.",
+        ") (수요기업",
+        "(수요기업 )"
+      ],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.kiria.org/portal/info/portalInfoNotiDetail.do?notiSeq=NOTI_000000000001125",
+          "kind": "canonical"
+        }
+      ],
+      "dueDate": "2026-12-17",
+      "location": "대전",
+      "startsAt": "2026-12-17T14:00:00+09:00"
+    },
+    {
+      "id": "82cfb5cc5979781e2c32",
+      "noticeId": "kiria_noti-1ywpfa",
+      "kind": "briefing",
+      "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
+      "occurredAt": "2026-12-14T01:44:44.868Z",
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ],
+      "evidence": [
+        "로봇 도입을 희망하는 수요기업 및 사업 참여를 희망하는 공급기업의 이해를 돕기 위해 지역별 설명회를 개최합니다.",
+        ") (수요기업",
+        "(수요기업 )"
+      ],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.kiria.org/portal/info/portalInfoNotiDetail.do?notiSeq=NOTI_000000000001125",
+          "kind": "canonical"
+        }
+      ],
+      "dueDate": "2026-12-18",
+      "location": "광주",
+      "startsAt": "2026-12-18T14:00:00+09:00"
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+- id: mss
+  agency: 중소벤처기업부
+  url: https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+  row: tr[onclick*="doBbsFView"]
+  anchor: a.pc-detail
+  detailTitle: "#sj"
+  detailBody: .board_view
+  stage: recruitment
+  pageParam: pageIndex
+  fallback: [smart_factory, bizinfo_public]
+  seed:
+    - https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072666&cbIdx=310&parentSeq=1072666
+    - https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073236&cbIdx=310&parentSeq=1073236
+
+- id: motie
+  agency: 산업통상부
+  url: https://www.motir.go.kr/kor/article/ATCLc01b2801b
+  anchor: a[href*="/view"]
+  detailTitle: .detail-tit
+  detailBody: .board-detail
+  stage: recruitment
+  pageParam: pageIndex
+  fallback: [iris, bizinfo_public]
+
+- id: motie_policy
+  agency: 산업통상부
+  url: https://www.motir.go.kr/kor/article/ATCL3f49a5a8c
+  anchor: a[href*="/view"]
+  detailTitle: .detail-tit
+  detailBody: .board-detail
+  stage: policy
+  pageParam: pageIndex
+  seed:
+    - https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172488/view
+
+- id: motie_business
+  sourceId: motie
+  agency: 산업통상부
+  url: https://www.motir.go.kr/kor/article/ATCL2826a2625
+  anchor: a[href*="/view"]
+  detailTitle: .detail-tit
+  detailBody: .board-detail
+  stage: recruitment
+  pageParam: pageIndex
+  fallback: [motie, iris, ntis]
+
+- id: srome
+  agency: 한국산업기술기획평가원
+  url: https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveTaskAnncmListView.do?prgmId=XPG201040000
+  row: .table_box
+  anchor: a[data-onclick*="f_detail"],a[onclick*="f_detail"]
+  stage: recruitment
+  pageParam: pageIndex
+  fallback: [iris]
+
+- id: srome_open
+  sourceId: srome
+  agency: 한국산업기술기획평가원
+  url: https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveTaskAnncmListView.do?prgmId=XPG201040000
+  row: .table_box
+  anchor: a[data-onclick*="f_detail"],a[onclick*="f_detail"]
+  stage: recruitment
+  pageParam: pageIndex
+  query: {rcveStatus: A}
+  fallback: [iris]
+
+- id: srome_upcoming
+  sourceId: srome
+  agency: 한국산업기술기획평가원
+  url: https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveTaskAnncmListView.do?prgmId=XPG201040000
+  row: .table_box
+  anchor: a[data-onclick*="f_detail"],a[onclick*="f_detail"]
+  stage: recruitment
+  pageParam: pageIndex
+  query: {rcveStatus: B}
+  fallback: [iris]
+
+- id: srome_closed
+  sourceId: srome
+  agency: 한국산업기술기획평가원
+  url: https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveTaskAnncmListView.do?prgmId=XPG201040000
+  row: .table_box
+  anchor: a[data-onclick*="f_detail"],a[onclick*="f_detail"]
+  stage: recruitment
+  pageParam: pageIndex
+  query: {rcveStatus: C}
+  fallback: [iris]
+
+- id: srome_demand
+  agency: 한국산업기술기획평가원
+  url: https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveDmndSrvyLstView.do?prgmId=XPG201010000
+  row: .table_box
+  anchor: a[data-href*="f_detail"],a[onclick*="f_detail"]
+  detailTitle: .board-head h3
+  detailBody: .page-board
+  stage: survey
+  pageParam: pageIndex
+  query: {rcveSe: "01"}
+  fallback: [keit_itech]
+  seed:
+    - https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveRndPlnnDtlView.do?prgmId=XPG201010000&sbjtPlnnAncmId=001026
+
+- id: srome_demand_closed
+  sourceId: srome_demand
+  agency: 한국산업기술기획평가원
+  url: https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveDmndSrvyLstView.do?prgmId=XPG201010000
+  row: .table_box
+  anchor: a[data-href*="f_detail"],a[onclick*="f_detail"]
+  detailTitle: .board-head h3
+  detailBody: .page-board
+  stage: survey
+  pageParam: pageIndex
+  query: {rcveSe: "03"}
+  fallback: [keit_itech]
+
+- id: keit_itech
+  agency: 한국산업기술기획평가원
+  url: https://itech.keit.re.kr/bsnsancm/retrieveSbjtPlnnAncmList.do
+  anchor: td:nth-child(4) a
+  stage: preview
+  pageParam: pageIndex
+  fallback: [srome_demand]
+
+- id: kiria
+  agency: 한국로봇산업진흥원
+  url: https://www.kiria.org/portal/info/portalInfoBusinessList.do
+  anchor: a[href*="fn_update"], a[onclick*="fn_update"], a[href*="busiSeq="]
+  detailBody: .default_board_02
+  stage: recruitment
+  pageParam: pageIndex
+  fallback: [mss, korea_robot_assoc, bizinfo_public]
+  seed:
+    - https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001277
+
+- id: kiria_noti
+  agency: 한국로봇산업진흥원
+  url: https://www.kiria.org/portal/info/portalInfoNotiList.do
+  row: table.default_board_01 tbody tr
+  anchor: a[href*="NOTI_"], a[onclick*="NOTI_"], a[href*="notiSeq="]
+  detailBody: .default_board_02
+  pageParam: pageIndex
+  fallback: [korea_robot_assoc, smart_factory_event, bizinfo_event]
+
+- id: korea_robot_assoc
+  agency: 한국AI·로봇산업협회
+  url: https://www.korearobot.or.kr/information/notice.htm
+  anchor: td.tal a[href*="notice_view"]
+  listTitle: td.tal > span
+  detailTitle: .board_view .tit
+  detailBody: '.board_view, .board-view, .board_view_content, #contents'
+  pageParam: page
+  fallback: [kiria_noti, mss, bizinfo_event]
+  seed:
+    - https://www.korearobot.or.kr/information/notice_view.htm?idx=30909
+
+- id: korea_robot_assoc_other
+  sourceId: korea_robot_assoc
+  agency: 한국AI·로봇산업협회
+  url: https://www.korearobot.or.kr/information/other_announcements.htm
+  anchor: td.tal a[href*="_view"]
+  listTitle: td.tal > span
+  pageParam: page
+  fallback: [korea_robot_assoc, bizinfo_public]
+
+- id: kiro
+  agency: 한국로봇융합연구원
+  url: https://www.kiro.re.kr/alert/bus.asp
+  anchor: a[href*="bidx="]
+  listTitleAttribute: title
+  stage: recruitment
+  pageParam: page
+  encoding: euc-kr
+  fallback: [bizinfo_public]
+
+- id: kiro_notice
+  sourceId: kiro
+  agency: 한국로봇융합연구원
+  url: https://www.kiro.re.kr/alert/notice.asp
+  anchor: a[href*="bidx="]
+  listTitleAttribute: title
+  pageParam: page
+  encoding: euc-kr
+  fallback: [kiro, bizinfo_event]
+
+- id: ntis
+  agency: NTIS
+  url: https://www.ntis.go.kr/rndgate/eg/un/ra/mng.do
+  anchor: a[onclick*="fn_view"]
+  detailBody: '#content'
+  pageParam: pageIndex
+  stage: recruitment
+  fallback: [iris, srome, iitp]
+
+- id: nrf_preview
+  agency: 한국연구재단
+  url: https://plan.nrf.re.kr/kor/html/sub01/0103.html
+  anchor: a[href*="mng_no"], a[onclick*="mng_no"]
+  detailTitle: .bbs--view--tit
+  pageParam: GotoPage
+  stage: preview
+  fallback: [msit, iris]
+  seed:
+    - https://plan.nrf.re.kr/site/kor/html/sub01/0103.html?mode=V&site_dvs_cd=kor&mng_no=10904
+
+- id: nrf
+  agency: 한국연구재단
+  url: https://www.nrf.re.kr/biz/notice/list?menuNo=361&bizNotGubn=notice
+  row: li:has(a.news-link[href*="postNo="]), li:has(a.notice-link[href*="postNo="])
+  anchor: a.news-link[href*="postNo="], a.notice-link[href*="postNo="]
+  stage: recruitment
+  fallback: [iris, msit, nrf_preview]
+
+- id: kiat_business
+  sourceId: kiat
+  agency: 한국산업기술진흥원
+  url: https://www.kiat.or.kr/front/board/boardContentsListAjax.do?board_id=90
+  row: tr
+  anchor: td a
+  detailTitle: '#content table th[colspan]'
+  pageParam: pageIndex
+  fallback: [motie_business, iris, ntis]
+  seed:
+    - https://www.kiat.or.kr/front/board/boardContentsView.do?board_id=90&contents_id=f511d776231a44d68e18a81b3079b7eb
+
+- id: iris
+  agency: 범부처통합연구지원시스템
+  url: https://www.iris.go.kr/contents/retrieveBsnsAncmListView.do
+  row: .dbody > li
+  anchor: a[onclick*="f_bsnsAncmListForm_view"]
+  detailBody: .tstyle_view
+  stage: recruitment
+  pageParam: pageIndex
+  fallback: [iitp, nipa, khidi]
+
+- id: iris_closed
+  sourceId: iris
+  agency: 범부처통합연구지원시스템
+  url: https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+  row: .dbody > li
+  anchor: a[onclick*="f_bsnsAncmBtinSituListForm_view"]
+  detailBody: .tstyle_view
+  stage: recruitment
+  pageParam: pageIndex
+  query: {ancmPrg: ancmEnd}
+  fallback: [iitp, nipa, khidi]
+
+- id: iris_upcoming
+  sourceId: iris
+  agency: 범부처통합연구지원시스템
+  url: https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+  row: .dbody > li
+  anchor: a[onclick*="f_bsnsAncmBtinSituListForm_view"]
+  detailBody: .tstyle_view
+  stage: preview
+  pageParam: pageIndex
+  query: {ancmPrg: ancmPre}
+  fallback: [iitp, nipa, khidi]
+
+- id: msit
+  agency: 과학기술정보통신부
+  url: https://www.msit.go.kr/bbs/list.do?sCode=user&mId=311&mPid=121
+  row: .toggle
+  anchor: a[href*="/bbs/view.do"]
+  detailTitle: .board_view h1
+  detailBody: .board_view
+  stage: recruitment
+  pageParam: pageIndex
+  fallback: [iris, iitp, nipa, msit_budget]
+
+- id: iitp
+  agency: 정보통신기획평가원
+  url: https://www.iitp.kr/web/lay1/bbs/S1T12C37/A/7/list.do
+  stage: policy
+  fallback: [iris, msit]
+
+- id: nipa
+  agency: 정보통신산업진흥원
+  url: https://www.nipa.kr/home/2-2
+  anchor: a[href^="/home/2-2/"]
+  stage: recruitment
+  pageParam: curPage
+  fallback: [iris]
+
+- id: khidi
+  agency: 한국보건산업진흥원
+  url: https://www.khidi.or.kr/board?menuId=MENU01108
+  anchor: a[href*="/board/view"]
+  stage: recruitment
+  pageParam: pageNum
+  fallback: [iris]
+
+- id: smart_factory
+  agency: 중소벤처기업부
+  url: https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbanc
+  stage: recruitment
+  fallback: [mss, bizinfo_public]
+  seed:
+    - https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2027-U-0001&pbancSn=0
+
+- id: smart_factory_closed
+  sourceId: smart_factory
+  agency: 중소벤처기업부
+  url: https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbanc
+  stage: recruitment
+  query: {rcptStts: END}
+  fallback: [mss, bizinfo_public]
+
+- id: smart_factory_event
+  agency: 중소벤처기업부
+  url: https://www.smart-factory.kr/usr/np/nm/ma/noticeMatter
+  fallback: [mss_policy, bizinfo_event, kiria_noti, korea_robot_assoc]
+  seed:
+    - https://www.smart-factory.kr/usr/np/nm/ma/noticeMatterDetail?bbsCd=00000002&bbsSn=1211&bizClsfCd=88888888
+
+- id: bizinfo
+  agency: 기업마당
+  url: https://www.bizinfo.go.kr/uss/rss/bizinfoApi.do
+  stage: recruitment
+  fallback: [bizinfo_public]
+- id: bizinfo_public
+  sourceId: bizinfo
+  agency: 기업마당
+  url: https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do?schPblancDiv=01
+  anchor: a[href*="selectSIIA200Detail"],a[onclick*="Detail"]
+  stage: recruitment
+  pageParam: cpage
+  detailTitle: h2.title
+  detailBody: .support_project_detail
+  seed:
+    - https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128085
+    - https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589
+    - https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128358
+
+- id: bizinfo_event
+  agency: 기업마당
+  url: https://www.bizinfo.go.kr/sie/siea/selectSIEA430View.do
+  anchor: a[href*="selectSIEA430Detail"]
+  detailTitle: h2.title
+  detailBody: .support_project_detail, .event_detail, .detail_view
+  stage: event
+  pageParam: cpage
+  fallback: [kiria_noti, korea_robot_assoc, smart_factory_event]
+  seed:
+    - https://www.bizinfo.go.kr/sie/siea/selectSIEA430Detail.do?eventInfoId=EVEN_000000000069945
+
+- id: daejeon_briefing
+  agency: 대전일자리경제진흥원
+  url: https://www.d-startup.kr/board.es?act=view&bid=0001&list_no=17481&mid=a10710000000
+  detailTitle: '#content strong.tit:not(:contains("북마크"))'
+  detailBody: '#content'
+  detailOnly: true
+  stage: event
+  seed:
+    - https://www.d-startup.kr/board.es?act=view&bid=0001&list_no=17481&mid=a10710000000
+
+- id: mss_policy
+  agency: 중소벤처기업부
+  url: https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=86
+  row: tr[onclick*="doBbsFView"]
+  anchor: a.pc-detail
+  detailTitle: "#sj"
+  detailBody: .board_view
+  stage: policy
+  pageParam: pageIndex
+  seed:
+    - https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1071025&cbIdx=86
+
+- id: msit_budget
+  agency: 과학기술정보통신부
+  url: https://m.korea.kr/briefing/policyBriefingView.do?newsId=156777277
+  detailTitle: .article_head h1, .view_title h1
+  detailBody: .article_body
+  detailDate: .article_head .info span
+  stage: policy
+  detailOnly: true
+  seed:
+    - https://m.korea.kr/briefing/policyBriefingView.do?newsId=156777277
+
+- id: welfare_policy
+  agency: 보건복지부
+  url: https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782423
+  detailTitle: .article_head h1, .view_title h1
+  detailBody: .article_body
+  detailDate: .article_head .info span
+  stage: policy
+  detailOnly: true
+  seed:
+    - https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782423

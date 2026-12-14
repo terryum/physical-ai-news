@@ -1,3 +1,5 @@
+import type { GovernmentNotice, GovernmentStage, GovernmentTopic } from "./government";
+
 export type SourceType = "gov" | "news" | "trending";
 export type Tier = "T0" | "T1" | "T2" | "T3";
 export type Priority = "P0" | "P1" | "P2";
@@ -21,6 +23,8 @@ export interface Item {
   title: string;
   publishedAt: string; // ISO
   deadlineAt?: string;
+  gov?: GovernmentNotice;
+  previousIds?: string[];
   budgetKrwOk?: number; // 억원
   sourceName: string;
   tier: Tier;
@@ -56,6 +60,8 @@ export interface Filters {
   sortBy: SortBy;
   companies: CompanyFilter[];
   includeExpired: boolean;
+  governmentStage?: GovernmentStage;
+  governmentTopic?: GovernmentTopic;
   trendingLang: "ko" | "en";
 }
 

@@ -24,58 +24,8 @@
       }
     ],
     "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x91quc",
-    "itemType": "gov",
-    "title": "2027년 스마트 제조혁신 지원사업 통합 공고",
-    "publishedAt": "2026-10-29T15:00:00.000Z",
-    "deadlineAt": "2027-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 75,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조",
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x917ke",
-    "itemType": "gov",
-    "title": "2027년 스마트공장 구축지원사업 모집 공고",
-    "publishedAt": "2026-11-23T15:00:00.000Z",
-    "deadlineAt": "2027-01-06",
-    "sourceName": "bizinfo",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 55,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128085",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x92g2t",
@@ -101,7 +51,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x95ja9",
@@ -127,7 +78,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x9162x",
@@ -165,182 +117,8 @@
       }
     ],
     "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x915et",
-    "itemType": "gov",
-    "title": "2027년 로봇활용 제조혁신 지원사업 공고",
-    "publishedAt": "2026-12-10T15:00:00.000Z",
-    "deadlineAt": "2027-01-21",
-    "sourceName": "bizinfo",
-    "tier": "T1",
-    "priority": "P0",
-    "score": 45,
-    "matchedKeywords": [
-      "로봇+제조",
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128358",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x91scr",
-    "itemType": "gov",
-    "title": "2026년 시설농업 AI로봇 실증기반 구축사업 기술지원(기술지도) 수혜기업 모집 공고",
-    "publishedAt": "2026-10-20T15:00:00.000Z",
-    "deadlineAt": "2026-12-20",
-    "sourceName": "bizinfo",
-    "tier": "T2",
-    "priority": "P1",
-    "score": 45,
-    "matchedKeywords": [
-      "로봇+제조",
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127373",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x92dwn",
-    "itemType": "gov",
-    "title": "2026년 산업혁신기반구축사업 제조 특화 온디바이스 AI 기반 자율제조 실증 기반 구축사업 기업지원 프로그램(애로기술 지원) 수혜기업 상시모집 공고",
-    "publishedAt": "2026-09-16T15:00:00.000Z",
-    "deadlineAt": "2026-12-20",
-    "sourceName": "bizinfo",
-    "tier": "T2",
-    "priority": "P1",
-    "score": 45,
-    "matchedKeywords": [
-      "로봇+제조",
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126552",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x934ps",
-    "itemType": "gov",
-    "title": "물류영역 서비스로봇 공통플랫폼구축 사업 기업 지원 모집 공고",
-    "publishedAt": "2026-08-02T15:00:00.000Z",
-    "deadlineAt": "2026-12-18",
-    "sourceName": "bizinfo",
-    "tier": "T2",
-    "priority": "P1",
-    "score": 45,
-    "matchedKeywords": [
-      "로봇+제조",
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125008",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x93rim",
-    "itemType": "gov",
-    "title": "2026년 중고로봇 재제조 로봇리퍼브센터 기반구축 기업지원사업(기술지도) 모집 공고",
-    "publishedAt": "2026-07-07T15:00:00.000Z",
-    "deadlineAt": "2026-12-18",
-    "sourceName": "bizinfo",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 45,
-    "matchedKeywords": [
-      "로봇+제조",
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124081",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x94xrz",
-    "itemType": "gov",
-    "title": "2026년 제조산업 공정작업용 로봇 엔드이펙터 실증 기반 구축 사업 지원 기업 모집 공고",
-    "publishedAt": "2026-05-28T15:00:00.000Z",
-    "deadlineAt": "2026-12-18",
-    "sourceName": "bizinfo",
-    "tier": "T2",
-    "priority": "P1",
-    "score": 45,
-    "matchedKeywords": [
-      "로봇+제조",
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122589",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x968n2",
-    "itemType": "gov",
-    "title": "2026년 로봇 재제조산업 기업지원사업(기술 자문) 공고",
-    "publishedAt": "2026-04-05T15:00:00.000Z",
-    "deadlineAt": "2026-12-20",
-    "sourceName": "bizinfo",
-    "tier": "T2",
-    "priority": "P1",
-    "score": 45,
-    "matchedKeywords": [
-      "로봇+제조",
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120423",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x915es",
@@ -365,7 +143,93 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "mss-cfyu5i",
+    "itemType": "gov",
+    "title": "2027년도 로봇활용 제조혁신 지원사업 공고",
+    "publishedAt": "2026-12-11",
+    "gov": {
+      "stage": "recruitment",
+      "agency": "중소벤처기업부",
+      "opensAt": "2026-12-11",
+      "noticeNumber": "2026-662",
+      "eligibility": "도입기업-공급기업 컨소시엄",
+      "eligibilityEvidence": [
+        "도입기업-공급기업 컨소시엄",
+        "◦ 중소·중견기업 제조공정에 로봇 도입을 지원하여 생산성 및 품질 향상, 산업재해 감소 등 제조산업의 디지털전환 기여",
+        "◦ (도입기업) 국내 제조기업 중「중소기업기본법」에 따른 중소기업 및 「중견기업 성장촉진 및 경쟁력 강화에 관한 특별법」에 따른 중견기업",
+        "중견기업, 중기업, 소기업, 소상공인 확인서(최근 3개월 이내) 중 1부",
+        "- 중소기업현황정보시스템: sminfo.mss.go.kr / 한국중견기업연합회: www.fomek.or.kr",
+        "◦ (최종선정) 발표평가, 현장평가 및 사업비 심의 결과를 종합하여 지원 우선순위 및 국비지원금 확정",
+        "◦ 협약 후 도입기업은 정부지원금에 대해 추진기관인 한국로봇산업진흥원을 피보험자로 이행(지급)보증보험증권 발행 필수(보험료 사업비 편성 불가)",
+        "◦ 중소·중견기업 제조공정에 로봇 도입을 지원하여 생산성 및 품질 향상 ,",
+        "「중견기업 성장촉진 및 경쟁력 강화에 관한 특별법」에 따른 중견기업",
+        "지원 우선순위 및 국비지원금 확정",
+        "◦ 협약 후 도입기업은 정부지원금에 대해 추진기관인 한국로봇산업",
+        "◦ 중소·중견기업 제조공정에 로봇 도입을 지원하여 생산성 및 품질 향상,"
+      ],
+      "cancelled": false,
+      "revision": false,
+      "programIds": [
+        "smart-factory",
+        "robot-manufacturing-innovation"
+      ],
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ]
+    },
+    "deadlineAt": "2027-01-21T17:00:00+09:00",
+    "sourceName": "mss",
+    "tier": "T2",
+    "priority": "P0",
+    "score": 45,
+    "matchedKeywords": [
+      "로봇+제조",
+      "정부지원",
+      "스마트공장 구축지원사업",
+      "스마트공장 지원사업",
+      "스마트 제조혁신 지원사업",
+      "제조AI특화",
+      "자율형공장",
+      "AX선도모델",
+      "로봇활용 제조혁신 지원사업",
+      "로봇 활용 제조혁신",
+      "제조로봇 도입"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073236&cbIdx=310&parentSeq=1073236",
+        "kind": "canonical"
+      },
+      {
+        "label": "공식 대체 원문",
+        "url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001277",
+        "kind": "mirror"
+      },
+      {
+        "label": "기업마당",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128358",
+        "kind": "mirror"
+      },
+      {
+        "url": "https://www.smart-factory.kr/",
+        "label": "신청",
+        "kind": "apply"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": [
+      "kiria-tcqogi",
+      "bizinfo-x915et",
+      "kiria-3ytdh7"
+    ]
   },
   {
     "id": "bizinfo-x9169s",
@@ -390,7 +254,264 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "kiria_noti-1ywpfa",
+    "itemType": "gov",
+    "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "sourceName": "kiria_noti",
+    "tier": "T2",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "로봇+제조",
+      "정부지원",
+      "로봇활용 제조혁신 지원사업",
+      "로봇 활용 제조혁신",
+      "제조로봇 도입"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.kiria.org/portal/info/portalInfoNotiDetail.do?notiSeq=NOTI_000000000001125",
+        "kind": "canonical"
+      },
+      {
+        "label": "공식 대체 원문",
+        "url": "https://www.korearobot.or.kr/information/notice_view.htm?idx=30909",
+        "kind": "mirror"
+      },
+      {
+        "label": "공식 대체 원문",
+        "url": "https://www.bizinfo.go.kr/sie/siea/selectSIEA430Detail.do?eventInfoId=EVEN_000000000069945",
+        "kind": "mirror"
+      },
+      {
+        "label": "공식 대체 원문",
+        "url": "https://www.d-startup.kr/board.es?act=view&bid=0001&list_no=17481&mid=a10710000000",
+        "kind": "mirror"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": [
+      "korea_robot_assoc-6kqwpp",
+      "bizinfo_event-jhpge6",
+      "daejeon_briefing-uq7dyj"
+    ],
+    "gov": {
+      "stage": "event",
+      "agency": "한국AI·로봇산업협회",
+      "opensAt": "2026-11-30",
+      "sessions": [
+        {
+          "date": "2026-12-14",
+          "location": "대구",
+          "startsAt": "2026-12-14T14:00:00+09:00",
+          "endsAt": "2026-12-14T16:00:00+09:00"
+        },
+        {
+          "date": "2026-12-15",
+          "location": "안산",
+          "startsAt": "2026-12-15T14:00:00+09:00",
+          "endsAt": "2026-12-15T16:00:00+09:00"
+        },
+        {
+          "date": "2026-12-16",
+          "location": "부산",
+          "startsAt": "2026-12-16T14:00:00+09:00",
+          "endsAt": "2026-12-16T16:00:00+09:00"
+        },
+        {
+          "date": "2026-12-17",
+          "location": "대전",
+          "startsAt": "2026-12-17T14:00:00+09:00",
+          "endsAt": "2026-12-17T16:00:00+09:00"
+        },
+        {
+          "date": "2026-12-18",
+          "location": "광주",
+          "startsAt": "2026-12-18T14:00:00+09:00",
+          "endsAt": "2026-12-18T16:00:00+09:00"
+        }
+      ],
+      "eligibilityEvidence": [
+        "로봇 도입을 희망하는 수요기업 및 사업 참여를 희망하는 공급기업의 이해를 돕기 위해 지역별 설명회를 개최합니다.",
+        ") (수요기업",
+        "(수요기업 )"
+      ],
+      "cancelled": false,
+      "revision": false,
+      "programIds": [
+        "robot-manufacturing-innovation"
+      ],
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ],
+      "eventStartsOn": "2026-12-14",
+      "eventEndsOn": "2026-12-18"
+    }
+  },
+  {
+    "id": "bizinfo-x91scr",
+    "itemType": "gov",
+    "title": "2026년 시설농업 AI로봇 실증기반 구축사업 기술지원(기술지도) 수혜기업 모집 공고",
+    "publishedAt": "2026-10-20T15:00:00.000Z",
+    "deadlineAt": "2026-12-20",
+    "sourceName": "bizinfo",
+    "tier": "T2",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "로봇+제조",
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127373",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x92dwn",
+    "itemType": "gov",
+    "title": "2026년 산업혁신기반구축사업 제조 특화 온디바이스 AI 기반 자율제조 실증 기반 구축사업 기업지원 프로그램(애로기술 지원) 수혜기업 상시모집 공고",
+    "publishedAt": "2026-09-16T15:00:00.000Z",
+    "deadlineAt": "2026-12-20",
+    "sourceName": "bizinfo",
+    "tier": "T2",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "로봇+제조",
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126552",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x934ps",
+    "itemType": "gov",
+    "title": "물류영역 서비스로봇 공통플랫폼구축 사업 기업 지원 모집 공고",
+    "publishedAt": "2026-08-02T15:00:00.000Z",
+    "deadlineAt": "2026-12-18",
+    "sourceName": "bizinfo",
+    "tier": "T2",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "로봇+제조",
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125008",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x93rim",
+    "itemType": "gov",
+    "title": "2026년 중고로봇 재제조 로봇리퍼브센터 기반구축 기업지원사업(기술지도) 모집 공고",
+    "publishedAt": "2026-07-07T15:00:00.000Z",
+    "deadlineAt": "2026-12-18",
+    "sourceName": "bizinfo",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 45,
+    "matchedKeywords": [
+      "로봇+제조",
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124081",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x94xrz",
+    "itemType": "gov",
+    "title": "2026년 제조산업 공정작업용 로봇 엔드이펙터 실증 기반 구축 사업 지원 기업 모집 공고",
+    "publishedAt": "2026-05-28T15:00:00.000Z",
+    "deadlineAt": "2026-12-18",
+    "sourceName": "bizinfo",
+    "tier": "T2",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "로봇+제조",
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122589",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x968n2",
+    "itemType": "gov",
+    "title": "2026년 로봇 재제조산업 기업지원사업(기술 자문) 공고",
+    "publishedAt": "2026-04-05T15:00:00.000Z",
+    "deadlineAt": "2026-12-20",
+    "sourceName": "bizinfo",
+    "tier": "T2",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "로봇+제조",
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120423",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x9mqf9",
@@ -415,56 +536,8 @@
       }
     ],
     "read": false,
-    "starred": false
-  },
-  {
-    "id": "kiria-tcqogi",
-    "itemType": "gov",
-    "title": "2027년도 로봇활용 제조혁신 지원사업 공고",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "deadlineAt": "2027-01-21",
-    "sourceName": "kiria",
-    "tier": "T2",
-    "priority": "P1",
-    "score": 45,
-    "matchedKeywords": [
-      "로봇+제조",
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoBusinessDetail.do?busiSeq=IBUS_000000000001277",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kiria_noti-1ywpfa",
-    "itemType": "gov",
-    "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
-    "publishedAt": "2026-11-30T00:00:00.000Z",
-    "sourceName": "kiria_noti",
-    "tier": "T2",
-    "priority": "P1",
-    "score": 45,
-    "matchedKeywords": [
-      "로봇+제조",
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoNotiDetail.do?notiSeq=NOTI_000000000001125",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x92cgs",
@@ -489,7 +562,112 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x93loi",
+    "itemType": "gov",
+    "title": "2026년 DXㆍAX 컨설팅 지원사업 모집 공고",
+    "publishedAt": "2026-07-28T15:00:00.000Z",
+    "deadlineAt": "2027-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T1",
+    "priority": "P1",
+    "score": 35,
+    "matchedKeywords": [
+      "정부지원",
+      "경기도"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124841",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x948ma",
+    "itemType": "gov",
+    "title": "[경기] 2026년 4차 자동차산업 신규입직자 고용ㆍ성장 지원사업 참여기업 및 참여자 모집 공고",
+    "publishedAt": "2026-07-01T15:00:00.000Z",
+    "deadlineAt": "2027-01-22",
+    "sourceName": "bizinfo",
+    "tier": "T2",
+    "priority": "P1",
+    "score": 35,
+    "matchedKeywords": [
+      "정부지원",
+      "경기도"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123862",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x949dt",
+    "itemType": "gov",
+    "title": "[경기] 안산시 2026년 특화역량 BI 육성지원사업 ICTㆍSW 창업 컨설팅 지원 참여기업 모집 공고",
+    "publishedAt": "2026-06-29T15:00:00.000Z",
+    "deadlineAt": "2026-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T2",
+    "priority": "P1",
+    "score": 35,
+    "matchedKeywords": [
+      "정부지원",
+      "경기도"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123753",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x94aro",
+    "itemType": "gov",
+    "title": "[서울ㆍ경기ㆍ인천ㆍ강원] 2026년 중소기업 AI활용 도입을 위한 AI훈련 참여기업 모집 공고",
+    "publishedAt": "2026-06-24T15:00:00.000Z",
+    "deadlineAt": "2026-12-23",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 35,
+    "matchedKeywords": [
+      "정부지원",
+      "경기도"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123596",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x94dy5",
@@ -522,107 +700,57 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
-    "id": "bizinfo-x948ma",
+    "id": "mss_policy-4sj82y",
     "itemType": "gov",
-    "title": "[경기] 2026년 4차 자동차산업 신규입직자 고용ㆍ성장 지원사업 참여기업 및 참여자 모집 공고",
-    "publishedAt": "2026-07-01T15:00:00.000Z",
-    "deadlineAt": "2027-01-22",
-    "sourceName": "bizinfo",
-    "tier": "T2",
-    "priority": "P1",
-    "score": 35,
+    "title": "중기부-과기정통부, “피지컬 AI로 중소제조 현장의 미래를 연다”",
+    "publishedAt": "2026-09-07",
+    "gov": {
+      "stage": "policy",
+      "agency": "중소벤처기업부",
+      "eligibilityEvidence": [
+        "- ‘모두의 AI 공장장’과 ‘스마트제조혁신’ 결합으로 중소 제조 피지컬 AI 도입·확산- 기술개발·실증·사업화로 신성장분야 대상 피지컬AI 활용까지 공동 지원- 피지컬 AI 얼라이언스 중심으로 기술 공급기업과 제조 수요기업 연결",
+        "중소벤처기업부(장관 직무대행 제1차관 노용석, 이하 &lsquo;중기부&rsquo;)와 과학기술정보통신부(부총리 겸 과기정통부 장관 배경훈, 이하 &lsquo;과기정통부&rsquo;)는 9월7일(월) 한국과학기술원(KAIST) 피지컬 AI 실증랩을 방문하고, 피지컬 AI 기술 공급기업과 제조 현장 수요기업이 참여하는 기업 간담회를 개최하여 중소 제조 현장의 피지컬 AI 전환과 확산을 위한 부처 간 협력 방안을 논의했다고 밝혔다.<br />",
+        "이번 방문은 중기부의 스마트제조혁신 지원정책과 과기정통부의 피지컬 AI 기술개발&middot;실증 역량을 연계하여, 기술개발에서 현장 적용, 확산까지 이어지는 협력체계를 구축하기 위해 마련됐다. 양 부처는 현장 수요를 반영한 피지컬 AI 기술개발과 실증을 지원하고, 피지컬 AI 얼라이언스 등 민관협력체계를 통해 기술 공급기업과 수요기업을 연결하여, 중소 제조기업의 피지컬 AI 도입을 지원해 나가기로 했다.<br />",
+        "현장방문에는 중기부 제1차관과 과기정통부 제2차관, 피지컬 AI 얼라이언스 민간의장&middot;분과위원장, 피지컬 AI 기술 공급기업&middot;수요기업 등이 참석했으며, ▲피지컬 AI 실증랩 시연, ▲양 부처 협업 방안 소개, ▲공급&middot;수요기업 간담회 순으로 진행되었다.<br />",
+        "이날 행사에 함께한 피지컬 AI 얼라이언스는 관계부처, 연구기관, 협&middot;단체 및 기업이 참여하는 민&middot;관 협력 플랫폼으로서 공급&middot;수요기업을 연결하고 현장 수요 기반의 기술 개발&middot;실증 과제를 발굴하는 역할을 수행한다.<br />",
+        "양 부처는 기업들의 의견을 정책에 적극 반영하고, 피지컬 AI 얼라이언스를 중심으로 기술 공급기업과 수요기업 간 협력을 확대해 나갈 계획이다. 특히 기술개발과 실증 성과가 실제 사업화와 현장 확산으로 이어질 수 있도록 부처 간 협업을 지속 강화할 방침이다.<br />",
+        "- 피지컬 AI 얼라이언스 중심으로 기술 공급기업과 제조 수요기업 연결 <‘모두의 AI 공장장’ + ‘스마트제조혁신’으로 중소 제조현장 피지컬 AI 확산>",
+        "AI 기술 공급기업과 제조 현장 수요기업이 참여하는 기업 간담회를 개최",
+        "협력체계를 통해 기술 공급기업과 수요기업을 연결하여, 중소 제조기업의",
+        "민간의장·분과위원장, 피지컬 AI 기술 공급기업·수요기업 등이 참석했으며, 마련하고, 실증 우수성과는 향후 구축될 ‘제조AI 24*’ 플랫폼을 통해 제공할",
+        "▲피지컬 AI 실증랩 시연, ▲양 부처 협업 방안 소개, ▲공급·수요기업 간담회 예정이다.",
+        "및 기업이 참여하는 민·관 협력 플랫폼으로서 공급·수요기업을 연결하고"
+      ],
+      "cancelled": false,
+      "revision": false,
+      "programIds": [],
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ]
+    },
+    "sourceName": "mss_policy",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 30,
     "matchedKeywords": [
-      "정부지원",
-      "경기도"
+      "피지컬AI직접"
     ],
     "matchedCompanies": [],
     "links": [
       {
         "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123862",
+        "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1071025&cbIdx=86",
         "kind": "canonical"
       }
     ],
     "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x949dt",
-    "itemType": "gov",
-    "title": "[경기] 안산시 2026년 특화역량 BI 육성지원사업 ICTㆍSW 창업 컨설팅 지원 참여기업 모집 공고",
-    "publishedAt": "2026-06-29T15:00:00.000Z",
-    "deadlineAt": "2026-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T2",
-    "priority": "P1",
-    "score": 35,
-    "matchedKeywords": [
-      "정부지원",
-      "경기도"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123753",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x94aro",
-    "itemType": "gov",
-    "title": "[서울ㆍ경기ㆍ인천ㆍ강원] 2026년 중소기업 AI활용 도입을 위한 AI훈련 참여기업 모집 공고",
-    "publishedAt": "2026-06-24T15:00:00.000Z",
-    "deadlineAt": "2026-12-23",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 35,
-    "matchedKeywords": [
-      "정부지원",
-      "경기도"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123596",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x93loi",
-    "itemType": "gov",
-    "title": "2026년 DXㆍAX 컨설팅 지원사업 모집 공고",
-    "publishedAt": "2026-07-28T15:00:00.000Z",
-    "deadlineAt": "2027-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T1",
-    "priority": "P1",
-    "score": 35,
-    "matchedKeywords": [
-      "정부지원",
-      "경기도"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124841",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x915fq",
@@ -646,579 +774,8 @@
       }
     ],
     "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x915gq",
-    "itemType": "gov",
-    "title": "2027년 일본 도쿄 K-ITㆍAI DX시장 전략진출 수출컨소시엄 일본 도쿄 춘계 IT 전시회 (IT Week Spring) 한국관 참가기업 모집 공고",
-    "publishedAt": "2026-12-09T15:00:00.000Z",
-    "deadlineAt": "2026-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128331",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x91628",
-    "itemType": "gov",
-    "title": "2027년 1차 농업과학기술 연구개발사업 신규과제 공고",
-    "publishedAt": "2026-12-07T15:00:00.000Z",
-    "deadlineAt": "2027-01-05",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128292",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x917qe",
-    "itemType": "gov",
-    "title": "AI융합 의료기기 신뢰성 강화 및 성능 평가ㆍ실증 통합지원 사업 재공고",
-    "publishedAt": "2026-11-18T15:00:00.000Z",
-    "deadlineAt": "2026-12-20",
-    "sourceName": "bizinfo",
-    "tier": "T2",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128016",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x91r0l",
-    "itemType": "gov",
-    "title": "2026년 글로벌 진출 스마트 휴머니제이션 사업 상시 공고",
-    "publishedAt": "2026-10-27T15:00:00.000Z",
-    "deadlineAt": "2026-12-20",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127511",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x92b1d",
-    "itemType": "gov",
-    "title": "AI기반 슬립테크 국제협력 실증 확산 지원사업 기업지원 공고(국제공인시험 지원)",
-    "publishedAt": "2026-09-30T15:00:00.000Z",
-    "deadlineAt": "2026-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T2",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126910",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x930vd",
-    "itemType": "gov",
-    "title": "[서울] 서초구 2026년 소상공인 대상 AI 홍보 컨텐츠 제작지원 신청자 모집 공고",
-    "publishedAt": "2026-08-18T15:00:00.000Z",
-    "deadlineAt": "2026-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125560",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x95k6z",
-    "itemType": "gov",
-    "title": "[광주] 2026년 스마트공장 지원계획 공고",
-    "publishedAt": "2026-05-05T15:00:00.000Z",
-    "deadlineAt": "2027-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T0",
-    "priority": "P1",
-    "score": 25,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121614",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x916xa",
-    "itemType": "gov",
-    "title": "2026년 1차 베트남 글로벌 로봇센터(GRC) 구축사업 지원과제 모집 공고",
-    "publishedAt": "2026-11-25T15:00:00.000Z",
-    "deadlineAt": "2026-12-24",
-    "sourceName": "bizinfo",
-    "tier": "T2",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128140",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x9mabm",
-    "itemType": "gov",
-    "title": "제조 DX멘토단 활용지원(2026년 스마트 제조혁신 지원사업 통합 공고)",
-    "publishedAt": "2025-10-30T15:00:00.000Z",
-    "deadlineAt": "2027-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T1",
-    "priority": "P1",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000116008",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x9mabq",
-    "itemType": "gov",
-    "title": "스마트 공장 수준 확인(2026년 스마트 제조혁신 지원사업 통합 공고)",
-    "publishedAt": "2025-10-30T15:00:00.000Z",
-    "deadlineAt": "2027-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T1",
-    "priority": "P1",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000116004",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x95n4u",
-    "itemType": "gov",
-    "title": "2026년 상생형 AX선도모델 주관기관(대기업 등) 모집 공고",
-    "publishedAt": "2026-04-23T15:00:00.000Z",
-    "deadlineAt": "2027-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T1",
-    "priority": "P1",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121226",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x9l0cm",
-    "itemType": "gov",
-    "title": "2026년 스마트공장 수준확인 사업 공고",
-    "publishedAt": "2026-01-28T15:00:00.000Z",
-    "deadlineAt": "2026-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T1",
-    "priority": "P1",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118006",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x9lnb7",
-    "itemType": "gov",
-    "title": "2026년 제조DX멘토단 활용지원사업 통합 공고",
-    "publishedAt": "2025-12-29T15:00:00.000Z",
-    "deadlineAt": "2027-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T2",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117019",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x948ny",
-    "itemType": "gov",
-    "title": "[서울] 2026년 하반기 중장년 소상공인 디지털 전환지원 사업 모집 공고",
-    "publishedAt": "2026-06-30T15:00:00.000Z",
-    "deadlineAt": "2027-02-26",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123844",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x94czw",
-    "itemType": "gov",
-    "title": "[전북] 군산시 2026년 2차 AX얼라이언스 산ㆍ학ㆍ연 종합프로그램 지원 수혜기업 모집 공고(군산국가산업단지 스마트그린 AX실증산단 구축사업)",
-    "publishedAt": "2026-06-16T15:00:00.000Z",
-    "deadlineAt": "2026-12-20",
-    "sourceName": "bizinfo",
-    "tier": "T0",
-    "priority": "P1",
-    "score": 25,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123291",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x96a59",
-    "itemType": "gov",
-    "title": "2026년 산업ㆍ일자리전환 컨설팅 참여기업 모집 공고",
-    "publishedAt": "2026-03-31T15:00:00.000Z",
-    "deadlineAt": "2026-12-23",
-    "sourceName": "bizinfo",
-    "tier": "T2",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120215",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "motie-66uc84",
-    "itemType": "gov",
-    "title": "2026년도 세계일류상품 및 생산기업 공고",
-    "publishedAt": "2026-12-08T00:00:00.000Z",
-    "sourceName": "motie",
-    "tier": "T2",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71460/view?mno=&pageIndex=1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "motie-hjmpxh",
-    "itemType": "gov",
-    "title": "2026년도 산업통상부 기간제 근로자(영문 에디터) 채용 공고",
-    "publishedAt": "2026-12-04T00:00:00.000Z",
-    "sourceName": "motie",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71458/view?mno=&pageIndex=1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "motie-wwdpmi",
-    "itemType": "gov",
-    "title": "2026년도 산업통상부 임기제 공무원 경력경쟁채용시험 최종결과 공고",
-    "publishedAt": "2026-12-04T00:00:00.000Z",
-    "sourceName": "motie",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71459/view?mno=&pageIndex=1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "motie-31gwho",
-    "itemType": "gov",
-    "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고",
-    "publishedAt": "2026-12-03T00:00:00.000Z",
-    "sourceName": "motie",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71457/view?mno=&pageIndex=1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "motie-68ca81",
-    "itemType": "gov",
-    "title": "저탄소철강기술 선정 공고",
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "sourceName": "motie",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71454/view?mno=&pageIndex=1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "motie-ecrc74",
-    "itemType": "gov",
-    "title": "사단법인 K-글로벌협력네트워크 설립허가 공고",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "sourceName": "motie",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71453/view?mno=&pageIndex=1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "motie-vshivt",
-    "itemType": "gov",
-    "title": "2026년 산업융합 혁신품목 및 산업융합 선도기업 선정 결과 공고",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "sourceName": "motie",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71449/view?mno=&pageIndex=1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "motie-fi5gxq",
-    "itemType": "gov",
-    "title": "산업통상부 임기제 공무원 경력경쟁채용시험 공고(노무행정)",
-    "publishedAt": "2026-11-30T00:00:00.000Z",
-    "sourceName": "motie",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71451/view?mno=&pageIndex=1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiat-5rnxba",
@@ -1242,7 +799,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiat-enubj4",
@@ -1266,7 +824,33 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x915gq",
+    "itemType": "gov",
+    "title": "2027년 일본 도쿄 K-ITㆍAI DX시장 전략진출 수출컨소시엄 일본 도쿄 춘계 IT 전시회 (IT Week Spring) 한국관 참가기업 모집 공고",
+    "publishedAt": "2026-12-09T15:00:00.000Z",
+    "deadlineAt": "2026-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128331",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiat-9g21y2",
@@ -1290,7 +874,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiat-fd8duv",
@@ -1321,7 +906,153 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "motie-66uc84",
+    "itemType": "gov",
+    "title": "2026년도 세계일류상품 및 생산기업 공고",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "sourceName": "motie",
+    "tier": "T2",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71460/view?mno=&pageIndex=1",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x91628",
+    "itemType": "gov",
+    "title": "2027년 1차 농업과학기술 연구개발사업 신규과제 공고",
+    "publishedAt": "2026-12-07T15:00:00.000Z",
+    "deadlineAt": "2027-01-05",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128292",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "motie-hjmpxh",
+    "itemType": "gov",
+    "title": "2026년도 산업통상부 기간제 근로자(영문 에디터) 채용 공고",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "sourceName": "motie",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71458/view?mno=&pageIndex=1",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "motie-wwdpmi",
+    "itemType": "gov",
+    "title": "2026년도 산업통상부 임기제 공무원 경력경쟁채용시험 최종결과 공고",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "sourceName": "motie",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71459/view?mno=&pageIndex=1",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "motie-31gwho",
+    "itemType": "gov",
+    "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고",
+    "publishedAt": "2026-12-03T00:00:00.000Z",
+    "sourceName": "motie",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71457/view?mno=&pageIndex=1",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "motie-68ca81",
+    "itemType": "gov",
+    "title": "저탄소철강기술 선정 공고",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "sourceName": "motie",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71454/view?mno=&pageIndex=1",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiat-bq2f38",
@@ -1345,7 +1076,105 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "motie-ecrc74",
+    "itemType": "gov",
+    "title": "사단법인 K-글로벌협력네트워크 설립허가 공고",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "sourceName": "motie",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71453/view?mno=&pageIndex=1",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "motie-vshivt",
+    "itemType": "gov",
+    "title": "2026년 산업융합 혁신품목 및 산업융합 선도기업 선정 결과 공고",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "sourceName": "motie",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71449/view?mno=&pageIndex=1",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "motie-fi5gxq",
+    "itemType": "gov",
+    "title": "산업통상부 임기제 공무원 경력경쟁채용시험 공고(노무행정)",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "sourceName": "motie",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71451/view?mno=&pageIndex=1",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x916xa",
+    "itemType": "gov",
+    "title": "2026년 1차 베트남 글로벌 로봇센터(GRC) 구축사업 지원과제 모집 공고",
+    "publishedAt": "2026-11-25T15:00:00.000Z",
+    "deadlineAt": "2026-12-24",
+    "sourceName": "bizinfo",
+    "tier": "T2",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128140",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiat-wcr77j",
@@ -1369,14 +1198,283 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "kiria-tcqogg",
+    "itemType": "gov",
+    "title": "2026년도 「베트남 글로벌 로봇센터(GRC) 구축사업 1차」 지원과제 모집 공고",
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "deadlineAt": "2026-12-24",
+    "sourceName": "kiria",
+    "tier": "T2",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001275",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "smart_factory_event-7rcpmu",
+    "itemType": "gov",
+    "title": "2027년도 스마트공장 지원사업 사업설명회 개최 안내",
+    "publishedAt": "2026-11-24",
+    "gov": {
+      "stage": "event",
+      "agency": "중소벤처기업부",
+      "eligibilityEvidence": [],
+      "cancelled": false,
+      "revision": false,
+      "programIds": [
+        "smart-factory"
+      ],
+      "topics": [
+        "factory"
+      ]
+    },
+    "sourceName": "smart_factory_event",
+    "tier": "T1",
+    "priority": "P1",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원",
+      "스마트공장 구축지원사업",
+      "스마트공장 지원사업",
+      "스마트 제조혁신 지원사업",
+      "제조AI특화",
+      "자율형공장",
+      "AX선도모델"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.smart-factory.kr/usr/np/nm/ma/noticeMatterDetail?bbsCd=00000002&bbsSn=1211&bizClsfCd=88888888",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "mss-1kr74m",
+    "itemType": "gov",
+    "title": "2027년 스마트공장 구축지원사업 모집공고",
+    "publishedAt": "2026-11-23",
+    "gov": {
+      "stage": "recruitment",
+      "agency": "중소벤처기업부",
+      "opensAt": "2026-12-07T09:00:00+09:00",
+      "noticeNumber": "2026-637",
+      "eligibility": "국내 중소ㆍ중견기업 중 스마트공장 구축이 필요한 제조기업",
+      "eligibilityEvidence": [
+        "디지털‧인공지능 전환을 통한 중소 중견기업의 경쟁력 제고를 위한 ·",
+        "◦ (지원 대상) 국내 중소 중견기업 중 스마트공장 구축이 필요한 제조기업",
+        "☞ ①, ② 단계를 연계 지원받는 경우에도 ①+② 단계 합산 정부지원금은 최대 2억원",
+        "※ 컨소시엄별 지원대상 및 지원한도, 현금·현물 비율이 상이하므로 반드시 [별첨 1] 컨소시엄별",
+        "- 중소·중견기업 확인서",
+        "* 중소기업현황정보시스템: sminfo.mss.go.kr / 한국중견기업연합회: www.fomek.or.kr",
+        "중견기업 성장촉진 및 경쟁력 강화에 관한 특별법 에 따른 중견기업",
+        "◦ 협약 후 도입기업은 정부지원금에 대해 추진기관인 중소기업기술",
+        "◦ (현물인정) 사업별로 현물인정 한도 및 항목이 별도로 정해져 있으며 ,",
+        "정산시 현물 지급 증빙자료 인건비 재직증명서 입금확인 증 등",
+        "◦ (현물편성) 기업부담금 중 이내 당해년도 사업비 기준 최대 천만원 에서",
+        "현물 편성이 가능하며 클라우드 서비스 이용료 도입기업 인건비만 편성 가능 ,"
+      ],
+      "cancelled": false,
+      "revision": false,
+      "programIds": [
+        "smart-factory",
+        "robot-manufacturing-innovation"
+      ],
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ]
+    },
+    "deadlineAt": "2027-01-06T17:00:00+09:00",
+    "sourceName": "mss",
+    "tier": "T1",
+    "priority": "P0",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원",
+      "스마트공장 구축지원사업",
+      "스마트공장 지원사업",
+      "스마트 제조혁신 지원사업",
+      "제조AI특화",
+      "자율형공장",
+      "AX선도모델",
+      "로봇활용 제조혁신 지원사업",
+      "로봇 활용 제조혁신",
+      "제조로봇 도입",
+      "피지컬AI직접"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1072666&cbIdx=310&parentSeq=1072666",
+        "kind": "canonical"
+      },
+      {
+        "url": "https://www.smart-factory.kr/",
+        "label": "신청",
+        "kind": "apply"
+      },
+      {
+        "label": "공식 대체 원문",
+        "url": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2027-U-0001&pbancSn=0",
+        "kind": "mirror"
+      },
+      {
+        "label": "기업마당",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128085",
+        "kind": "mirror"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": [
+      "smart_factory-73bf1c",
+      "bizinfo-x917ke"
+    ]
+  },
+  {
+    "id": "bizinfo-x917qe",
+    "itemType": "gov",
+    "title": "AI융합 의료기기 신뢰성 강화 및 성능 평가ㆍ실증 통합지원 사업 재공고",
+    "publishedAt": "2026-11-18T15:00:00.000Z",
+    "deadlineAt": "2026-12-20",
+    "sourceName": "bizinfo",
+    "tier": "T2",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128016",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "smtech-j2s7tw",
+    "itemType": "gov",
+    "title": "TIPA ValueUP 프로그램 20기 참여기업 모집 공고",
+    "publishedAt": "2026-11-17T00:00:00.000Z",
+    "sourceName": "smtech",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=YMAMvChzD1uvXg1ZbTNLNjOYsa6o7a4Y4upIbNVZP99OuVGrjpMbnFrTQXea37YJ.smwas3_servlet_engine2?buclYy=&ancmId=S02884&buclCd=S9141&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "kiria-tcqogf",
+    "itemType": "gov",
+    "title": "「2026년 모빌리티 혁신제품 시험평가 지원」 지원대상 기업 모집 연장 공고",
+    "publishedAt": "2026-11-13T00:00:00.000Z",
+    "deadlineAt": "2026-12-04",
+    "sourceName": "kiria",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001274",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "srome_demand-3mfcoo",
+    "itemType": "gov",
+    "title": "(기정원 연계) 2027년도 제조AX분야 산업기술R&D사업 과제기획을 위한 기술수요조사",
+    "publishedAt": "2026-11-13",
+    "gov": {
+      "stage": "survey",
+      "agency": "한국산업기술기획평가원",
+      "opensAt": "2026-11-16T09:00:00+09:00",
+      "eligibilityEvidence": [],
+      "cancelled": false,
+      "revision": false,
+      "programIds": [
+        "tacit-knowledge"
+      ],
+      "topics": [
+        "factory"
+      ]
+    },
+    "deadlineAt": "2026-11-27T18:00:00+09:00",
+    "sourceName": "srome_demand",
+    "tier": "T2",
+    "priority": "P1",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원",
+      "제조 암묵지 활용 AI솔루션 개발",
+      "제조암묵지",
+      "암묵지기반가상제조AX",
+      "제조AX분야 산업기술R&D사업 과제기획"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveRndPlnnDtlView.do?prgmId=XPG201010000&sbjtPlnnAncmId=001026",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiat-i2r7me",
     "itemType": "gov",
     "title": "미래자동차 부품 전문기업 지정 신청 공고 및 설명회 안내",
     "publishedAt": "2026-11-11T00:00:00.000Z",
-    "deadlineAt": "2026-12-21",
     "sourceName": "kiat",
     "tier": "T3",
     "priority": "P2",
@@ -1393,7 +1491,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiat-ams0g7",
@@ -1417,7 +1516,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiat-vb0vsc",
@@ -1441,7 +1541,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiat-548l8b",
@@ -1465,7 +1566,165 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "kiria-tcqogd",
+    "itemType": "gov",
+    "title": "2026년 한국로봇산업진흥원 연구장비 임대 운영 기업 모집 공고",
+    "publishedAt": "2026-11-02T00:00:00.000Z",
+    "deadlineAt": "2026-12-31",
+    "sourceName": "kiria",
+    "tier": "T2",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001272",
+        "kind": "canonical"
+      }
+    ],
+    "relatedArticles": [
+      {
+        "title": "2026년 한국로봇산업진흥원 연구장비 임대 운영 기업 모집 공고",
+        "url": "https://www.kiria.org/portal/info/portalInfoBusinessDetail.do?busiSeq=IBUS_000000000001264",
+        "sourceName": "kiria"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "kiria-tcqoge",
+    "itemType": "gov",
+    "title": "「2027년 공공분야 로봇 도입 및 실증지원 사업」 수요조사 공고",
+    "publishedAt": "2026-11-02T00:00:00.000Z",
+    "deadlineAt": "2026-11-30",
+    "sourceName": "kiria",
+    "tier": "T2",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001273",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x91quc",
+    "itemType": "gov",
+    "title": "2027년 스마트 제조혁신 지원사업 통합 공고",
+    "publishedAt": "2026-10-30",
+    "gov": {
+      "stage": "preview",
+      "agency": "중소벤처기업부",
+      "noticeNumber": "2026-620",
+      "eligibility": "국내 중소ㆍ중견 기업",
+      "eligibilityEvidence": [
+        "국내 중소ㆍ중견 기업",
+        "#중견기업",
+        "디지털‧인공지능 전환을 통한 중소·중견기업의 경쟁력 제고를 위해 󰡔2027년 스마트 제조혁신 지원사업󰡕을 다음과 같이 사전 안내합니다.",
+        "◦ 중소·중견기업의 디지털 제조혁신을 촉진하기 위하여 스마트공장,로봇 및 공정자동화, 데이터 인프라 구축, 기술개발(R&D) 등을 지원",
+        "◦ 국내 중소·중견기업",
+        "◦ (사업 목적) 중소‧중견기업의 제조 현장에 적합한 고도화 수준의 스마트공장을 지원하여 기업의 제조혁신 경쟁력 향상 도모",
+        "◦ (지원 대상) 국내 중소·중견기업 중 스마트공장 구축이 필요한 제조기업",
+        "◦ (지원 대상) 국내 중소·중견기업 중 AI 스마트공장 구축을 희망하는 기업",
+        "◦ (지원 대상) 국내 중소·중견기업",
+        "◦ (상생기관) 중소·중견기업과 협력하여 스마트공장 구축지원이 가능한 대기업·중견기업·공공기관·민간기관 (주관기관과 컨소시엄 필수)",
+        "◦ (주관기관) 정부지원금 위탁운영에 결격사유가 없고 스마트공장 보급·확산 역량을 소유한 공공·민간기관",
+        "- 상생기관이 중소·중견기업과 협력하여 스마트공장을 구축할 경우, 정부가 구축 비용의 30% 이내 지원"
+      ],
+      "cancelled": false,
+      "revision": false,
+      "programIds": [
+        "smart-factory",
+        "sme-physical-ai",
+        "robot-manufacturing-innovation"
+      ],
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ]
+    },
+    "deadlineAt": "2027-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T2",
+    "priority": "P0",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원",
+      "스마트공장 구축지원사업",
+      "스마트공장 지원사업",
+      "스마트 제조혁신 지원사업",
+      "제조AI특화",
+      "자율형공장",
+      "AX선도모델",
+      "중소제조기업 피지컬AI 실증사업",
+      "중소제조기업 피지컬AI 실증 지원",
+      "중소제조기업 Physical AI",
+      "로봇활용 제조혁신 지원사업",
+      "로봇 활용 제조혁신",
+      "제조로봇 도입",
+      "피지컬AI직접",
+      "로봇+제조"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589",
+        "kind": "canonical"
+      },
+      {
+        "url": "https://www.smart-factory.kr/",
+        "label": "신청",
+        "kind": "apply"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x91r0l",
+    "itemType": "gov",
+    "title": "2026년 글로벌 진출 스마트 휴머니제이션 사업 상시 공고",
+    "publishedAt": "2026-10-27T15:00:00.000Z",
+    "deadlineAt": "2026-12-20",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127511",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiat-a59ej",
@@ -1489,7 +1748,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiat-rjsm3e",
@@ -1513,7 +1773,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiat-jaomr",
@@ -1537,110 +1798,8 @@
       }
     ],
     "read": false,
-    "starred": false
-  },
-  {
-    "id": "kiria-tcqogg",
-    "itemType": "gov",
-    "title": "2026년도 「베트남 글로벌 로봇센터(GRC) 구축사업 1차」 지원과제 모집 공고",
-    "publishedAt": "2026-11-24T00:00:00.000Z",
-    "deadlineAt": "2026-12-24",
-    "sourceName": "kiria",
-    "tier": "T2",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoBusinessDetail.do?busiSeq=IBUS_000000000001275",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kiria-tcqogf",
-    "itemType": "gov",
-    "title": "「2026년 모빌리티 혁신제품 시험평가 지원」 지원대상 기업 모집 연장 공고",
-    "publishedAt": "2026-11-13T00:00:00.000Z",
-    "deadlineAt": "2026-12-04",
-    "sourceName": "kiria",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoBusinessDetail.do?busiSeq=IBUS_000000000001274",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kiria-tcqoge",
-    "itemType": "gov",
-    "title": "「2027년 공공분야 로봇 도입 및 실증지원 사업」 수요조사 공고",
-    "publishedAt": "2026-11-02T00:00:00.000Z",
-    "deadlineAt": "2026-11-30",
-    "sourceName": "kiria",
-    "tier": "T2",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoBusinessDetail.do?busiSeq=IBUS_000000000001273",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kiria-tcqogd",
-    "itemType": "gov",
-    "title": "2026년 한국로봇산업진흥원 연구장비 임대 운영 기업 모집 공고",
-    "publishedAt": "2026-11-02T00:00:00.000Z",
-    "deadlineAt": "2026-12-31",
-    "sourceName": "kiria",
-    "tier": "T2",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoBusinessDetail.do?busiSeq=IBUS_000000000001272",
-        "kind": "canonical"
-      }
-    ],
-    "relatedArticles": [
-      {
-        "title": "2026년 한국로봇산업진흥원 연구장비 임대 운영 기업 모집 공고",
-        "url": "https://www.kiria.org/portal/info/portalInfoBusinessDetail.do?busiSeq=IBUS_000000000001264",
-        "sourceName": "kiria"
-      }
-    ],
-    "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiria-tcqogb",
@@ -1659,20 +1818,21 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoBusinessDetail.do?busiSeq=IBUS_000000000001270",
+        "url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001270",
         "kind": "canonical"
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
-    "id": "kros-aje0wo",
+    "id": "smtech-ogjm2u",
     "itemType": "gov",
-    "title": "한국로봇학회 2027년도 수석부회장 입후보 등록 공고",
-    "publishedAt": "2026-05-08T00:00:00.000Z",
-    "sourceName": "kros",
-    "tier": "T2",
+    "title": "2026년 중소기업기술개발지원사업 모의평가 프로그램 접수 공고",
+    "publishedAt": "2026-10-19T00:00:00.000Z",
+    "sourceName": "smtech",
+    "tier": "T3",
     "priority": "P2",
     "score": 25,
     "matchedKeywords": [
@@ -1682,12 +1842,37 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://kros.org/board/board.asp?b_code=2517&Action=content&GotoPage=1&B_CATE=BBS1",
+        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=YMAMvChzD1uvXg1ZbTNLNjOYsa6o7a4Y4upIbNVZP99OuVGrjpMbnFrTQXea37YJ.smwas3_servlet_engine2?buclYy=&ancmId=S02882&buclCd=S9I01&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
         "kind": "canonical"
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "smtech-52u5i",
+    "itemType": "gov",
+    "title": "2026년 제7차 중소기업 R&D 전담은행 투자지원 추천기업(기술사업화 패키지 및 TIPA ValueUP) 모집 공고",
+    "publishedAt": "2026-10-14T00:00:00.000Z",
+    "sourceName": "smtech",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=YMAMvChzD1uvXg1ZbTNLNjOYsa6o7a4Y4upIbNVZP99OuVGrjpMbnFrTQXea37YJ.smwas3_servlet_engine2?buclYy=&ancmId=S02883&buclCd=S9171&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "smtech-jdqyd3",
@@ -1722,112 +1907,96 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
-    "id": "smtech-j2s7tw",
+    "id": "bizinfo-x92b1d",
     "itemType": "gov",
-    "title": "TIPA ValueUP 프로그램 20기 참여기업 모집 공고",
-    "publishedAt": "2026-11-17T00:00:00.000Z",
-    "sourceName": "smtech",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=YMAMvChzD1uvXg1ZbTNLNjOYsa6o7a4Y4upIbNVZP99OuVGrjpMbnFrTQXea37YJ.smwas3_servlet_engine2?buclYy=&ancmId=S02884&buclCd=S9141&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "smtech-rr38nn",
-    "itemType": "gov",
-    "title": "2026년도 딥테크 챌린지 프로젝트(DCP)생태계혁신형 시행계획 공고",
-    "publishedAt": "2026-01-08T00:00:00.000Z",
-    "sourceName": "smtech",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.smtech.go.kr/javascript:goMove()",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "smtech-52u5i",
-    "itemType": "gov",
-    "title": "2026년 제7차 중소기업 R&D 전담은행 투자지원 추천기업(기술사업화 패키지 및 TIPA ValueUP) 모집 공고",
-    "publishedAt": "2026-10-14T00:00:00.000Z",
-    "sourceName": "smtech",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=YMAMvChzD1uvXg1ZbTNLNjOYsa6o7a4Y4upIbNVZP99OuVGrjpMbnFrTQXea37YJ.smwas3_servlet_engine2?buclYy=&ancmId=S02883&buclCd=S9171&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "smtech-ogjm2u",
-    "itemType": "gov",
-    "title": "2026년 중소기업기술개발지원사업 모의평가 프로그램 접수 공고",
-    "publishedAt": "2026-10-19T00:00:00.000Z",
-    "sourceName": "smtech",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=YMAMvChzD1uvXg1ZbTNLNjOYsa6o7a4Y4upIbNVZP99OuVGrjpMbnFrTQXea37YJ.smwas3_servlet_engine2?buclYy=&ancmId=S02882&buclCd=S9I01&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x92xzt",
-    "itemType": "gov",
-    "title": "[경남] 창원시 2026년 강소특구 이노테크 기업육성 AI-CNC 기반 제품 실증 및 성능 검증 지원 사업 공고",
-    "publishedAt": "2026-08-27T15:00:00.000Z",
-    "deadlineAt": "2026-12-18",
+    "title": "AI기반 슬립테크 국제협력 실증 확산 지원사업 기업지원 공고(국제공인시험 지원)",
+    "publishedAt": "2026-09-30T15:00:00.000Z",
+    "deadlineAt": "2026-12-31",
     "sourceName": "bizinfo",
     "tier": "T2",
     "priority": "P2",
-    "score": 15,
+    "score": 25,
     "matchedKeywords": [
-      "로봇+제조",
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126910",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x930vd",
+    "itemType": "gov",
+    "title": "[서울] 서초구 2026년 소상공인 대상 AI 홍보 컨텐츠 제작지원 신청자 모집 공고",
+    "publishedAt": "2026-08-18T15:00:00.000Z",
+    "deadlineAt": "2026-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125560",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x948ny",
+    "itemType": "gov",
+    "title": "[서울] 2026년 하반기 중장년 소상공인 디지털 전환지원 사업 모집 공고",
+    "publishedAt": "2026-06-30T15:00:00.000Z",
+    "deadlineAt": "2027-02-26",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123844",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x94czw",
+    "itemType": "gov",
+    "title": "[전북] 군산시 2026년 2차 AX얼라이언스 산ㆍ학ㆍ연 종합프로그램 지원 수혜기업 모집 공고(군산국가산업단지 스마트그린 AX실증산단 구축사업)",
+    "publishedAt": "2026-06-16T15:00:00.000Z",
+    "deadlineAt": "2026-12-20",
+    "sourceName": "bizinfo",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 25,
+    "matchedKeywords": [
+      "피지컬AI직접",
       "정부지원",
       "비관련지역(감점)"
     ],
@@ -1835,12 +2004,249 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125928",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000123291",
         "kind": "canonical"
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x95k6z",
+    "itemType": "gov",
+    "title": "[광주] 2026년 스마트공장 지원계획 공고",
+    "publishedAt": "2026-05-05T15:00:00.000Z",
+    "deadlineAt": "2027-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 25,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121614",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x95n4u",
+    "itemType": "gov",
+    "title": "2026년 상생형 AX선도모델 주관기관(대기업 등) 모집 공고",
+    "publishedAt": "2026-04-23T15:00:00.000Z",
+    "deadlineAt": "2027-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T1",
+    "priority": "P1",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121226",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x96a59",
+    "itemType": "gov",
+    "title": "2026년 산업ㆍ일자리전환 컨설팅 참여기업 모집 공고",
+    "publishedAt": "2026-03-31T15:00:00.000Z",
+    "deadlineAt": "2026-12-23",
+    "sourceName": "bizinfo",
+    "tier": "T2",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000120215",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x9l0cm",
+    "itemType": "gov",
+    "title": "2026년 스마트공장 수준확인 사업 공고",
+    "publishedAt": "2026-01-28T15:00:00.000Z",
+    "deadlineAt": "2026-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T1",
+    "priority": "P1",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118006",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x9lnb7",
+    "itemType": "gov",
+    "title": "2026년 제조DX멘토단 활용지원사업 통합 공고",
+    "publishedAt": "2025-12-29T15:00:00.000Z",
+    "deadlineAt": "2027-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T2",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117019",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x9mabm",
+    "itemType": "gov",
+    "title": "제조 DX멘토단 활용지원(2026년 스마트 제조혁신 지원사업 통합 공고)",
+    "publishedAt": "2025-10-30T15:00:00.000Z",
+    "deadlineAt": "2027-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T1",
+    "priority": "P1",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000116008",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x9mabq",
+    "itemType": "gov",
+    "title": "스마트 공장 수준 확인(2026년 스마트 제조혁신 지원사업 통합 공고)",
+    "publishedAt": "2025-10-30T15:00:00.000Z",
+    "deadlineAt": "2027-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T1",
+    "priority": "P1",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000116004",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "nrf_preview-ta0b7l",
+    "itemType": "gov",
+    "title": "2027년도 수요기반 국산 자율실험실 원천기술개발사업 신규과제 제안요구서(RFP) 사전공고",
+    "publishedAt": "",
+    "gov": {
+      "stage": "preview",
+      "agency": "한국연구재단",
+      "eligibilityEvidence": [
+        "정부지원금",
+        "- (필요성) 내역1 사업의 자율실험실 공통플랫폼과 연계하여 국산 자동화 연동·오케스트레이션 기술을 확보하여 수요기업의 실제 연구문제를 반영한 SDL을 구축·실증하여, 확산 가능한 소재 자율실험실 참조모델을 마련할 필요가 있음",
+        "- (대상 분야) 반도체·디스플레이·고분자·박막·계면·화학조성·촉매·소재합성 등 소재 전 분야에 열어 두고, 수요기업의 병목에 근거한 대표 시나리오 1~2개를 연구단이 제안함. 단, 합성–구조·성능 분석–평가로 이어지는 폐루프는 반드시 포함해야 함",
+        "- (추진체계) 주관기관–수요기업–국산 장비·자동화 기술 기업이 1단계부터 참여하여, 수요기업 니즈를 워크플로우 설계의 출발점으로 삼고 자율실험실 공통 플랫폼과 연동함",
+        "ㅇ 과제 개요 : 주관기관에 신소재·촉매의 합성–구조·성능 분석–평가를 잇는 자율실험실 1식을 구축하고, 장비를 국산 표준 드라이버·자동화 모듈로 연결해 AI가 실험 결과를 학습해 다음 실험 조건을 정하고 재실험하는 폐루프를 고도자율(L4)로 반복 가동한 뒤, 2단계에 이를 수요기업이 제시한 실제 연구과제에 적용해 실증함",
+        "ㅇ 최종 목표 : 국산 자율실험 기술 기반 신소재·촉매 제조·성능분석 자율실험실 구축(L4, TRL 6) 및 수요기업 연계 실증·검증",
+        "⑤ 수요기업 연계 실증 1건 이상 및 표준 규격문서 3종 검증보고서",
+        "ㅇ 수요기업 실증 시나리오 확정 및 실증 협약(MOU) 체결",
+        "ㅇ 1단계에 구축한 SDL로 수요기업·외부 연구자가 함께 쓰는 공동활용 서비스 수행(AI 피드백 루프 완주율 70% 이상, 국산 장비 활용율 60% 이상)",
+        "ㅇ 검증된 모듈·드라이버로 구축기관 실험실에서 수요기업 니즈에 맞춘 실증 1건 이상 수행",
+        "수요기업 연계 실증·공개",
+        "구축기관 실험실에서 수요기업 니즈 맞춤 실증 1건 이상, 드라이버 명세·서브워크플로우 모듈 공개"
+      ],
+      "cancelled": false,
+      "revision": false,
+      "programIds": [
+        "autonomous-laboratory"
+      ],
+      "topics": [
+        "factory",
+        "laboratory",
+        "roboticsResearch"
+      ]
+    },
+    "sourceName": "nrf_preview",
+    "tier": "T3",
+    "priority": "P1",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원",
+      "자율실험실 연구개발 및 구축",
+      "자율실험실",
+      "연구실 자동화",
+      "실험실 자동화",
+      "바이오파운드리",
+      "수요기반 국산 자율실험실",
+      "가상공학플랫폼구축"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://plan.nrf.re.kr/site/kor/html/sub01/0103.html?mode=V&site_dvs_cd=kor&mng_no=10904",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x915gj",
@@ -1866,33 +2272,8 @@
       }
     ],
     "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x91rq7",
-    "itemType": "gov",
-    "title": "[대구] 2026년 대학ㆍ기업 공동 기술ㆍ제품 기획지원 과제기업 모집 공고 (지산학연 협업기반 시장선도 제품화 지원)",
-    "publishedAt": "2026-10-22T15:00:00.000Z",
-    "deadlineAt": "2027-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T2",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "로봇+제조",
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127429",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x91631",
@@ -1918,7 +2299,35 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x91rq7",
+    "itemType": "gov",
+    "title": "[대구] 2026년 대학ㆍ기업 공동 기술ㆍ제품 기획지원 과제기업 모집 공고 (지산학연 협업기반 시장선도 제품화 지원)",
+    "publishedAt": "2026-10-22T15:00:00.000Z",
+    "deadlineAt": "2027-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T2",
+    "priority": "P2",
+    "score": 15,
+    "matchedKeywords": [
+      "로봇+제조",
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127429",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x91sbz",
@@ -1944,7 +2353,80 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "welfare_policy-q7njun",
+    "itemType": "gov",
+    "title": "연구개발부터 수출까지, K-뷰티 전주기 지원 위해 청년 기업인 목소리 듣는다",
+    "publishedAt": "2026-09-18",
+    "gov": {
+      "stage": "policy",
+      "agency": "보건복지부",
+      "eligibilityEvidence": [],
+      "cancelled": false,
+      "revision": false,
+      "programIds": [
+        "k-beauty",
+        "skin-health"
+      ],
+      "topics": []
+    },
+    "sourceName": "welfare_policy",
+    "tier": "T3",
+    "priority": "P1",
+    "score": 15,
+    "matchedKeywords": [
+      "화장품제조",
+      "K-뷰티 AI 활용 기반 구축",
+      "K뷰티 AI",
+      "화장품 AI",
+      "피부특성 데이터",
+      "피부특성 빅데이터",
+      "피부건강 기술개발",
+      "피부건강 R&D",
+      "고기능·고부가 피부건강",
+      "차세대 피부건강"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782423",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x92xzt",
+    "itemType": "gov",
+    "title": "[경남] 창원시 2026년 강소특구 이노테크 기업육성 AI-CNC 기반 제품 실증 및 성능 검증 지원 사업 공고",
+    "publishedAt": "2026-08-27T15:00:00.000Z",
+    "deadlineAt": "2026-12-18",
+    "sourceName": "bizinfo",
+    "tier": "T2",
+    "priority": "P2",
+    "score": 15,
+    "matchedKeywords": [
+      "로봇+제조",
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125928",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x93q4h",
@@ -1970,7 +2452,34 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "kiria-tcqogc",
+    "itemType": "gov",
+    "title": "2027년 제22회 국제로봇콘테스트(IRC) 개최지 모집 공고",
+    "publishedAt": "2026-10-29T00:00:00.000Z",
+    "deadlineAt": "2026-11-27",
+    "sourceName": "kiria",
+    "tier": "T2",
+    "priority": "P2",
+    "score": 10,
+    "matchedKeywords": [
+      "정부지원",
+      "주가IR(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.kiria.org/portal/info/portalInfoBusinessWrite.do?mode=update&ibusCode=IBUS_000000000001271",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x93phg",
@@ -1995,32 +2504,8 @@
       }
     ],
     "read": false,
-    "starred": false
-  },
-  {
-    "id": "kiria-tcqogc",
-    "itemType": "gov",
-    "title": "2027년 제22회 국제로봇콘테스트(IRC) 개최지 모집 공고",
-    "publishedAt": "2026-10-29T00:00:00.000Z",
-    "deadlineAt": "2026-11-27",
-    "sourceName": "kiria",
-    "tier": "T2",
-    "priority": "P2",
-    "score": 10,
-    "matchedKeywords": [
-      "정부지원",
-      "주가IR(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoBusinessDetail.do?busiSeq=IBUS_000000000001271",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "motie-ee9a71",
@@ -2041,178 +2526,82 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
-    "id": "kiat-r4vgc",
+    "id": "motie_policy-9e8urw",
     "itemType": "gov",
-    "title": "2027년 가상공학플랫폼구축사업(자율실험실) 기업 수요조사",
-    "publishedAt": "2026-10-21T00:00:00.000Z",
-    "deadlineAt": "2026-11-04",
-    "sourceName": "kiat",
+    "title": "(참고자료)2027년 산업부 예산 역대 최대 규모 13조 4,281억원 확정",
+    "publishedAt": "2026-12-03",
+    "gov": {
+      "stage": "policy",
+      "agency": "산업통상부",
+      "eligibilityEvidence": [
+        "ㅇ (수출지원) 중소·중견기업 수출 부담 완화를 위한 수출바우처 등 제공"
+      ],
+      "budgetBasis": "확정 예산",
+      "cancelled": false,
+      "revision": false,
+      "programIds": [
+        "full-stack",
+        "tacit-knowledge",
+        "data-library",
+        "max-ecosystem",
+        "robot-deployment",
+        "robot-ecosystem",
+        "industrial-complex"
+      ],
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ]
+    },
+    "budgetKrwOk": 134281,
+    "sourceName": "motie_policy",
     "tier": "T3",
-    "priority": "P2",
+    "priority": "P1",
     "score": 0,
-    "matchedKeywords": [],
+    "matchedKeywords": [
+      "풀스택AI팩토리 및 제조AI파운데이션모델 개발",
+      "풀스택 AI 팩토리",
+      "제조AI 파운데이션모델",
+      "제조 암묵지 활용 AI솔루션 개발",
+      "제조암묵지",
+      "암묵지기반가상제조AX",
+      "제조AX분야 산업기술R&D사업 과제기획",
+      "국가 제조데이터 라이브러리 구축·운영",
+      "제조데이터 라이브러리",
+      "국가 제조데이터 라이브러리",
+      "M.AX 자율제조 생태계 구축",
+      "제조AX 생태계",
+      "제조AX설비구축",
+      "AI로봇공공보급",
+      "지능형 로봇보급 및 확산",
+      "지능형로봇 보급",
+      "로봇 도입 및 실증지원",
+      "제조로봇 실증",
+      "서비스로봇 실증",
+      "K-로봇산업생태계 고도화",
+      "로봇산업 생태계 고도화",
+      "로봇 대중소 상생프로젝트",
+      "K-휴머노이드",
+      "산업단지 AX",
+      "산단 AX",
+      "산업단지 AI 전환",
+      "AI 자율제조 산업단지"
+    ],
     "matchedCompanies": [],
     "links": [
       {
         "label": "원문",
-        "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?board_id=90&contents_id=f511d776231a44d68e18a81b3079b7eb",
+        "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172488/view",
         "kind": "canonical"
       }
     ],
     "read": false,
-    "starred": false
-  },
-  {
-    "id": "kiria-tcqofl",
-    "itemType": "gov",
-    "title": "한국로봇산업진흥원 2026 로보월드 K-로봇 공공프리마켓(가칭) 참여기업 모집 수요조사",
-    "publishedAt": "2026-09-07T00:00:00.000Z",
-    "deadlineAt": "2026-09-10",
-    "sourceName": "kiria",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoBusinessDetail.do?busiSeq=IBUS_000000000001265",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kiria-tcqofj",
-    "itemType": "gov",
-    "title": "로봇분야 예비창업자 및 재창업자를 위한 창업 성장 프로그램 참가자 모집",
-    "publishedAt": "2026-09-01T00:00:00.000Z",
-    "deadlineAt": "2026-09-30",
-    "sourceName": "kiria",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoBusinessDetail.do?busiSeq=IBUS_000000000001263",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kiria_noti-1ywouk",
-    "itemType": "gov",
-    "title": "실외이동로봇 운행안전인증 가이드북 배포 (2026년 7월 개정)",
-    "publishedAt": "2026-07-21T00:00:00.000Z",
-    "sourceName": "kiria_noti",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoNotiDetail.do?notiSeq=NOTI_000000000001093",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kiria_noti-1ywosz",
-    "itemType": "gov",
-    "title": "로봇활용 자동화시스템 구축 컨설팅 전문가 모집",
-    "publishedAt": "2026-04-30T00:00:00.000Z",
-    "sourceName": "kiria_noti",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoNotiDetail.do?notiSeq=NOTI_000000000001078",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kiria_noti-1yworz",
-    "itemType": "gov",
-    "title": "한국로봇산업진흥원 후원명칭 사용 및 상장발급 신청 안내",
-    "publishedAt": "2026-01-06T00:00:00.000Z",
-    "sourceName": "kiria_noti",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoNotiDetail.do?notiSeq=NOTI_000000000001063",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kiria_noti-1ywoqb",
-    "itemType": "gov",
-    "title": "한국로봇산업진흥원 기관 홍보 브로슈어(국,영문)",
-    "publishedAt": "2025-12-05T00:00:00.000Z",
-    "sourceName": "kiria_noti",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoNotiDetail.do?notiSeq=NOTI_000000000001045",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kiria_noti-1yw3vd",
-    "itemType": "gov",
-    "title": "[알림] 전문가(평가위원) 등록 신청",
-    "publishedAt": "2018-07-24T00:00:00.000Z",
-    "sourceName": "kiria_noti",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.kiria.org/portal/info/portalInfoNotiDetail.do?notiSeq=NOTI_000000000000303",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiria_noti-1ywpf9",
@@ -2233,70 +2622,8 @@
       }
     ],
     "read": false,
-    "starred": false
-  },
-  {
-    "id": "kros-i3ga6a",
-    "itemType": "gov",
-    "title": "2026년 연회비 납부 안내",
-    "publishedAt": "2026-01-02T00:00:00.000Z",
-    "sourceName": "kros",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://kros.org/board/board.asp?b_code=2489&Action=content&GotoPage=1&B_CATE=BBS1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kros-5jcxz1",
-    "itemType": "gov",
-    "title": "Intelligent Service Robotics 저널 Robotics 분야 Q2 랭크(+최근 게재 논문 목록)",
-    "publishedAt": "2025-06-23T00:00:00.000Z",
-    "sourceName": "kros",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://kros.org/board/board.asp?b_code=2462&Action=content&GotoPage=1&B_CATE=BBS1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kros-tputvk",
-    "itemType": "gov",
-    "title": "[ISR] 최근 게재 논문 목록 (2023-현재)",
-    "publishedAt": "2023-11-02T00:00:00.000Z",
-    "sourceName": "kros",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://kros.org/board/board.asp?b_code=2344&Action=content&GotoPage=1&B_CATE=BBS1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kros-53gpn",
@@ -2329,49 +2656,8 @@
       }
     ],
     "read": false,
-    "starred": false
-  },
-  {
-    "id": "kros-rt8mn6",
-    "itemType": "gov",
-    "title": "사무국 휴무 안내 - 9/9(수) 창립기념일",
-    "publishedAt": "2026-09-04T00:00:00.000Z",
-    "sourceName": "kros",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://kros.org/board/board.asp?b_code=2533&Action=content&GotoPage=1&B_CATE=BBS1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kros-59siu5",
-    "itemType": "gov",
-    "title": "한국로봇학회 2026년도 학회상/특별상 수상후보자 추천 안내 (기한: 8/3(월)까지)",
-    "publishedAt": "2026-04-03T00:00:00.000Z",
-    "sourceName": "kros",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://kros.org/board/board.asp?b_code=2512&Action=content&GotoPage=1&B_CATE=BBS1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kros_bbs2-f48uhx",
@@ -2392,119 +2678,59 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
-    "id": "kros_bbs2-ryj44e",
+    "id": "kiat-r4vgc",
     "itemType": "gov",
-    "title": "[서울대학교] 서울대학교 로보틱스연구소 개소식 개최",
-    "publishedAt": "2026-08-06T00:00:00.000Z",
-    "sourceName": "kros_bbs2",
+    "title": "2027년 가상공학플랫폼구축사업(자율실험실) 기업 수요조사",
+    "publishedAt": "2026-10-21",
+    "gov": {
+      "stage": "survey",
+      "agency": "한국산업기술진흥원",
+      "opensAt": "2026-10-21",
+      "eligibilityEvidence": [
+        "이전글2026년도 제4회 중견기업 혁신대상 장관표창 계획 연장 공고",
+        "② 중견기업",
+        "차세대 에너지소자용 기능성 코팅소재의 배합-코팅-평가를 연계하고, AI기반 학습으로 소재 조성과 공정조건을 최적화하는 기업 공동활용 자율실험 플랫폼 구축. 표준 데이터를 활용한 스케일업 지원"
+      ],
+      "cancelled": false,
+      "revision": false,
+      "programIds": [
+        "autonomous-laboratory"
+      ],
+      "topics": [
+        "factory",
+        "laboratory",
+        "roboticsResearch"
+      ]
+    },
+    "deadlineAt": "2026-11-04",
+    "sourceName": "kiat",
     "tier": "T3",
-    "priority": "P2",
+    "priority": "P1",
     "score": 0,
-    "matchedKeywords": [],
+    "matchedKeywords": [
+      "자율실험실 연구개발 및 구축",
+      "자율실험실",
+      "연구실 자동화",
+      "실험실 자동화",
+      "바이오파운드리",
+      "수요기반 국산 자율실험실",
+      "가상공학플랫폼구축"
+    ],
     "matchedCompanies": [],
     "links": [
       {
         "label": "원문",
-        "url": "https://kros.org/board/board.asp?b_code=2532&Action=content&GotoPage=1&B_CATE=BBS2",
+        "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?board_id=90&contents_id=f511d776231a44d68e18a81b3079b7eb",
         "kind": "canonical"
       }
     ],
     "read": false,
-    "starred": false
-  },
-  {
-    "id": "kros_bbs2-cp6swv",
-    "itemType": "gov",
-    "title": "[KAIST] 2026 Nature Conference : Autonomous Robotics",
-    "publishedAt": "2026-07-31T00:00:00.000Z",
-    "sourceName": "kros_bbs2",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://kros.org/board/board.asp?b_code=2531&Action=content&GotoPage=1&B_CATE=BBS2",
-        "kind": "canonical"
-      }
-    ],
-    "relatedArticles": [
-      {
-        "title": "[KAIST] 2026 Nature Conference : Autonomous Robotics",
-        "url": "https://kros.org/board/board.asp?b_code=2530&Action=content&GotoPage=1&B_CATE=BBS2",
-        "sourceName": "kros_bbs2"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kros_bbs2-bmaewr",
-    "itemType": "gov",
-    "title": "ASIA HAPTICS 2026",
-    "publishedAt": "2026-06-29T00:00:00.000Z",
-    "sourceName": "kros_bbs2",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://kros.org/board/board.asp?b_code=2524&Action=content&GotoPage=1&B_CATE=BBS2",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kros_bbs2-iwe7ib",
-    "itemType": "gov",
-    "title": "[한국햅틱스학회] Call for Participation; 제 4회 한국햅틱스학술대회",
-    "publishedAt": "2026-06-29T00:00:00.000Z",
-    "sourceName": "kros_bbs2",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://kros.org/board/board.asp?b_code=2522&Action=content&GotoPage=1&B_CATE=BBS2",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "kros_bbs2-lm181r",
-    "itemType": "gov",
-    "title": "KAIST 김재철AI대학원 & KAIST-KIST-AI로봇대학원프로그램",
-    "publishedAt": "2026-06-22T00:00:00.000Z",
-    "sourceName": "kros_bbs2",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 0,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://kros.org/board/board.asp?b_code=2520&Action=content&GotoPage=1&B_CATE=BBS2",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "smtech-cjhp7l",
@@ -2525,307 +2751,50 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
-    "id": "bizinfo-x915ia",
+    "id": "msit_budget-iv799m",
     "itemType": "gov",
-    "title": "[전남광주] 2026년 아태 AI 특화지구조성 올인원 AI 사업화지원(투자지원 및 해외수요처발굴지원 프로그램) 참여기업 추가모집 공고",
-    "publishedAt": "2026-12-08T15:00:00.000Z",
-    "deadlineAt": "2026-12-14",
-    "sourceName": "bizinfo",
+    "title": "2027년 과기정통부 예산안",
+    "publishedAt": "2026-09-02",
+    "gov": {
+      "stage": "policy",
+      "agency": "과학기술정보통신부",
+      "eligibilityEvidence": [],
+      "budgetBasis": "정부안",
+      "cancelled": false,
+      "revision": false,
+      "programIds": [
+        "physical-ai-core"
+      ],
+      "topics": [
+        "laboratory",
+        "roboticsResearch"
+      ]
+    },
+    "sourceName": "msit_budget",
     "tier": "T3",
-    "priority": "P2",
-    "score": -5,
+    "priority": "P1",
+    "score": 0,
     "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
+      "피지컬AI 핵심기술개발",
+      "피지컬 AI 선도기술개발",
+      "Physical AI 핵심기술",
+      "피지컬AI 파운데이션 모델"
     ],
     "matchedCompanies": [],
     "links": [
       {
         "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128317",
+        "url": "https://m.korea.kr/briefing/policyBriefingView.do?newsId=156777277",
         "kind": "canonical"
       }
     ],
     "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x9162a",
-    "itemType": "gov",
-    "title": "[전남광주] 순천시 AI 맞춤형 비즈니스 솔루션 보급사업 참여 소상공인 모집 공고",
-    "publishedAt": "2026-12-07T15:00:00.000Z",
-    "deadlineAt": "2027-01-13",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128290",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x9169v",
-    "itemType": "gov",
-    "title": "[충북] 2026년 AX 수준진단ㆍ컨설팅 수요기업 수시 모집 공고",
-    "publishedAt": "2026-11-30T15:00:00.000Z",
-    "deadlineAt": "2026-12-25",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128206",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x91nxe",
-    "itemType": "gov",
-    "title": "2026년 청년창업가 정주여건 지원 창업기업 모집 공고(대구 AI 활용 청년 기술창업 지원사업)",
-    "publishedAt": "2026-11-16T15:00:00.000Z",
-    "deadlineAt": "2026-12-17",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127965",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x92bmp",
-    "itemType": "gov",
-    "title": "[경남] 창원시 2026년 창원지능형의료기기지원센터 활성화 지원사업 수정 공고(AI 빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축사업)",
-    "publishedAt": "2026-09-29T15:00:00.000Z",
-    "deadlineAt": "2026-12-18",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126877",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x92cdf",
-    "itemType": "gov",
-    "title": "[전북] 인공지능 분야 기술지도 희망기업 모집 상시 공고(AI융합 지능형 농업 생태계 구축 사업)",
-    "publishedAt": "2026-09-27T15:00:00.000Z",
-    "deadlineAt": "2026-12-18",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126776",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x94vls",
-    "itemType": "gov",
-    "title": "[경북] 2026년 제조업AI융합기반조성사업 경북AX랩 활용기업 모집 공고",
-    "publishedAt": "2026-06-07T15:00:00.000Z",
-    "deadlineAt": "2026-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122863",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x93083",
-    "itemType": "gov",
-    "title": "[대구] 2026년 기업 성장단계별 맞춤형 기술 지원사업 (Track-1) 과제 기업 모집 공고(대구형 R&D 전주기 지원체계 구축)",
-    "publishedAt": "2026-08-19T15:00:00.000Z",
-    "deadlineAt": "2027-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125621",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x915ih",
-    "itemType": "gov",
-    "title": "[전남광주] 2026년 3차 지역특화형 스마트공장(식품ㆍ바이오) 구축지원사업(기초) 공고",
-    "publishedAt": "2026-12-08T15:00:00.000Z",
-    "deadlineAt": "2026-12-18",
-    "sourceName": "bizinfo",
-    "tier": "T1",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128310",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x9163t",
-    "itemType": "gov",
-    "title": "[경북] 2026년 2차 지역특화형(방산ㆍ모빌리티) 스마트공장 보급확산 사업(기초단계) 참여기업 모집 공고",
-    "publishedAt": "2026-12-06T15:00:00.000Z",
-    "deadlineAt": "2027-01-31",
-    "sourceName": "bizinfo",
-    "tier": "T1",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128277",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x916tn",
-    "itemType": "gov",
-    "title": "[경남] 2026년 2차 ICT 중소기업 정보보호 지원 사업 정보보호 컨설팅 수요기업 추가 모집 공고",
-    "publishedAt": "2026-11-29T15:00:00.000Z",
-    "deadlineAt": "2026-12-18",
-    "sourceName": "bizinfo",
-    "tier": "T1",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128187",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x92b1c",
-    "itemType": "gov",
-    "title": "[경북] 포항시 2026년 3차 경북형(포항) 스마트공장(기초단계) 구축지원사업 모집 공고",
-    "publishedAt": "2026-09-30T15:00:00.000Z",
-    "deadlineAt": "2026-12-17",
-    "sourceName": "bizinfo",
-    "tier": "T1",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126911",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x915fv",
@@ -2850,7 +2819,215 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x915ia",
+    "itemType": "gov",
+    "title": "[전남광주] 2026년 아태 AI 특화지구조성 올인원 AI 사업화지원(투자지원 및 해외수요처발굴지원 프로그램) 참여기업 추가모집 공고",
+    "publishedAt": "2026-12-08T15:00:00.000Z",
+    "deadlineAt": "2026-12-14",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128317",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x915ih",
+    "itemType": "gov",
+    "title": "[전남광주] 2026년 3차 지역특화형 스마트공장(식품ㆍ바이오) 구축지원사업(기초) 공고",
+    "publishedAt": "2026-12-08T15:00:00.000Z",
+    "deadlineAt": "2026-12-18",
+    "sourceName": "bizinfo",
+    "tier": "T1",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128310",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x9162a",
+    "itemType": "gov",
+    "title": "[전남광주] 순천시 AI 맞춤형 비즈니스 솔루션 보급사업 참여 소상공인 모집 공고",
+    "publishedAt": "2026-12-07T15:00:00.000Z",
+    "deadlineAt": "2027-01-13",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128290",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x9163t",
+    "itemType": "gov",
+    "title": "[경북] 2026년 2차 지역특화형(방산ㆍ모빌리티) 스마트공장 보급확산 사업(기초단계) 참여기업 모집 공고",
+    "publishedAt": "2026-12-06T15:00:00.000Z",
+    "deadlineAt": "2027-01-31",
+    "sourceName": "bizinfo",
+    "tier": "T1",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128277",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "motie-yxuym9",
+    "itemType": "gov",
+    "title": "울산미포국가산업단지 구조고도화사업 일부 준공인가 공고",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "sourceName": "motie",
+    "tier": "T3",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71452/view?mno=&pageIndex=1",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x9169v",
+    "itemType": "gov",
+    "title": "[충북] 2026년 AX 수준진단ㆍ컨설팅 수요기업 수시 모집 공고",
+    "publishedAt": "2026-11-30T15:00:00.000Z",
+    "deadlineAt": "2026-12-25",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128206",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x916tn",
+    "itemType": "gov",
+    "title": "[경남] 2026년 2차 ICT 중소기업 정보보호 지원 사업 정보보호 컨설팅 수요기업 추가 모집 공고",
+    "publishedAt": "2026-11-29T15:00:00.000Z",
+    "deadlineAt": "2026-12-18",
+    "sourceName": "bizinfo",
+    "tier": "T1",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128187",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x91nxe",
+    "itemType": "gov",
+    "title": "2026년 청년창업가 정주여건 지원 창업기업 모집 공고(대구 AI 활용 청년 기술창업 지원사업)",
+    "publishedAt": "2026-11-16T15:00:00.000Z",
+    "deadlineAt": "2026-12-17",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127965",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x91nxh",
@@ -2875,7 +3052,112 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x92b1c",
+    "itemType": "gov",
+    "title": "[경북] 포항시 2026년 3차 경북형(포항) 스마트공장(기초단계) 구축지원사업 모집 공고",
+    "publishedAt": "2026-09-30T15:00:00.000Z",
+    "deadlineAt": "2026-12-17",
+    "sourceName": "bizinfo",
+    "tier": "T1",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126911",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x92bmp",
+    "itemType": "gov",
+    "title": "[경남] 창원시 2026년 창원지능형의료기기지원센터 활성화 지원사업 수정 공고(AI 빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축사업)",
+    "publishedAt": "2026-09-29T15:00:00.000Z",
+    "deadlineAt": "2026-12-18",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126877",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x92cdf",
+    "itemType": "gov",
+    "title": "[전북] 인공지능 분야 기술지도 희망기업 모집 상시 공고(AI융합 지능형 농업 생태계 구축 사업)",
+    "publishedAt": "2026-09-27T15:00:00.000Z",
+    "deadlineAt": "2026-12-18",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126776",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x93083",
+    "itemType": "gov",
+    "title": "[대구] 2026년 기업 성장단계별 맞춤형 기술 지원사업 (Track-1) 과제 기업 모집 공고(대구형 R&D 전주기 지원체계 구축)",
+    "publishedAt": "2026-08-19T15:00:00.000Z",
+    "deadlineAt": "2027-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125621",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x93lk8",
@@ -2900,7 +3182,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x947yx",
@@ -2925,113 +3208,14 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
-    "id": "bizinfo-x95n44",
+    "id": "bizinfo-x94vls",
     "itemType": "gov",
-    "title": "[광주] 2026년 소상공인 SNSㆍ블로그 홍보지원 참여업체 모집 공고(디지털콘텐츠 홍보지원사업)",
-    "publishedAt": "2026-04-23T15:00:00.000Z",
-    "deadlineAt": "2027-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121231",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x9kbrf",
-    "itemType": "gov",
-    "title": "[전남] 2026년 소상공인 디지털 전환 지원사업 신청ㆍ접수 공고",
-    "publishedAt": "2026-03-08T15:00:00.000Z",
-    "deadlineAt": "2027-01-13",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119255",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x9kuf2",
-    "itemType": "gov",
-    "title": "[경남] 사천시ㆍ진주시 2026년 디지털전환(DX) 컨설팅 및 인력양성 지원 사업 수요기업 모집 공고",
-    "publishedAt": "2026-02-23T15:00:00.000Z",
-    "deadlineAt": "2026-12-22",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118806",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x9kvvk",
-    "itemType": "gov",
-    "title": "[충북] 지능형첨단부품산업의 디지털전환 거점 구축 사업 오픈랩 AI 개발플랫폼 활용 지원 수혜기업 모집 공고",
-    "publishedAt": "2026-02-18T15:00:00.000Z",
-    "deadlineAt": "2027-12-31",
-    "sourceName": "bizinfo",
-    "tier": "T3",
-    "priority": "P2",
-    "score": -5,
-    "matchedKeywords": [
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118617",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "bizinfo-x9kwiu",
-    "itemType": "gov",
-    "title": "2026년 디지털커머스 전문기관(소담스퀘어 in 광주) 모집 공고",
-    "publishedAt": "2026-02-12T15:00:00.000Z",
+    "title": "[경북] 2026년 제조업AI융합기반조성사업 경북AX랩 활용기업 모집 공고",
+    "publishedAt": "2026-06-07T15:00:00.000Z",
     "deadlineAt": "2026-12-31",
     "sourceName": "bizinfo",
     "tier": "T3",
@@ -3045,12 +3229,13 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118556",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122863",
         "kind": "canonical"
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x95jg6",
@@ -3075,14 +3260,16 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
-    "id": "motie-yxuym9",
+    "id": "bizinfo-x95n44",
     "itemType": "gov",
-    "title": "울산미포국가산업단지 구조고도화사업 일부 준공인가 공고",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "sourceName": "motie",
+    "title": "[광주] 2026년 소상공인 SNSㆍ블로그 홍보지원 참여업체 모집 공고(디지털콘텐츠 홍보지원사업)",
+    "publishedAt": "2026-04-23T15:00:00.000Z",
+    "deadlineAt": "2027-12-31",
+    "sourceName": "bizinfo",
     "tier": "T3",
     "priority": "P2",
     "score": -5,
@@ -3094,12 +3281,117 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71452/view?mno=&pageIndex=1",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121231",
         "kind": "canonical"
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x9kbrf",
+    "itemType": "gov",
+    "title": "[전남] 2026년 소상공인 디지털 전환 지원사업 신청ㆍ접수 공고",
+    "publishedAt": "2026-03-08T15:00:00.000Z",
+    "deadlineAt": "2027-01-13",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000119255",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x9kuf2",
+    "itemType": "gov",
+    "title": "[경남] 사천시ㆍ진주시 2026년 디지털전환(DX) 컨설팅 및 인력양성 지원 사업 수요기업 모집 공고",
+    "publishedAt": "2026-02-23T15:00:00.000Z",
+    "deadlineAt": "2026-12-22",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118806",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x9kvvk",
+    "itemType": "gov",
+    "title": "[충북] 지능형첨단부품산업의 디지털전환 거점 구축 사업 오픈랩 AI 개발플랫폼 활용 지원 수혜기업 모집 공고",
+    "publishedAt": "2026-02-18T15:00:00.000Z",
+    "deadlineAt": "2027-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118617",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x9kwiu",
+    "itemType": "gov",
+    "title": "2026년 디지털커머스 전문기관(소담스퀘어 in 광주) 모집 공고",
+    "publishedAt": "2026-02-12T15:00:00.000Z",
+    "deadlineAt": "2026-12-31",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": -5,
+    "matchedKeywords": [
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000118556",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x92cee",
@@ -3126,7 +3418,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kiria_noti-1ywpfc",
@@ -3161,30 +3454,8 @@
       }
     ],
     "read": false,
-    "starred": false
-  },
-  {
-    "id": "kros_bbs2-4pyaaw",
-    "itemType": "gov",
-    "title": "AsiaHaptics 2026 First Call for Participation",
-    "publishedAt": "2026-04-24T00:00:00.000Z",
-    "sourceName": "kros_bbs2",
-    "tier": "T3",
-    "priority": "P2",
-    "score": -15,
-    "matchedKeywords": [
-      "주가IR(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://kros.org/board/board.asp?b_code=2516&Action=content&GotoPage=1&B_CATE=BBS2",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x9kcgj",
@@ -3210,7 +3481,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x9kd8x",
@@ -3236,7 +3508,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "bizinfo-x9kuap",
@@ -3262,7 +3535,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kros_bbs2-udl5pg",
@@ -3285,7 +3559,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "kros_bbs2-a4u9um",
@@ -3308,7 +3583,8 @@
       }
     ],
     "read": false,
-    "starred": false
+    "starred": false,
+    "previousIds": []
   },
   {
     "id": "naver_news-3q8upp",

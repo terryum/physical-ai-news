@@ -24,6 +24,7 @@ export const htmlGovAdapter: CrawlerAdapter = {
       });
 
       if (!res.ok) {
+        if (config.type === "gov") throw new Error(`HTTP ${res.status}`);
         console.log(`[${config.id}] HTTP ${res.status} — 스킵`);
         return [];
       }
@@ -46,6 +47,7 @@ export const htmlGovAdapter: CrawlerAdapter = {
       console.log(`[${config.id}] 범용파서 → ${items.length}건`);
       return items;
     } catch (err) {
+      if (config.type === "gov") throw err;
       console.log(`[${config.id}] 파싱 에러:`, (err as Error).message);
       return [];
     }
@@ -53,20 +55,7 @@ export const htmlGovAdapter: CrawlerAdapter = {
 };
 
 /** 사이트별 올바른 URL과 베이스 설정 */
-/** SROME과 KEIT의 입찰은 다름 — SROME은 R&D 과제공고 */
 const SITE_CONFIGS: Record<string, { url: string; base: string; encoding?: string }> = {
-  srome: {
-    url: "https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveTaskAnncmListView.do?prgmId=XPG201040000",
-    base: "https://srome.keit.re.kr",
-  },
-  srome_demand: {
-    url: "https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveDmndSrvyLstView.do?prgmId=XPG201010000",
-    base: "https://srome.keit.re.kr",
-  },
-  kiria: {
-    url: "https://www.kiria.org/portal/info/portalInfoBusinessList.do",
-    base: "https://www.kiria.org",
-  },
   kiria_noti: {
     url: "https://www.kiria.org/portal/info/portalInfoNotiList.do",
     base: "https://www.kiria.org",
@@ -89,17 +78,9 @@ const SITE_CONFIGS: Record<string, { url: string; base: string; encoding?: strin
     url: "https://www.kiat.or.kr/front/board/boardContentsListAjax.do?board_id=90",
     base: "https://www.kiat.or.kr",
   },
-  motie: {
-    url: "https://www.motir.go.kr/kor/article/ATCLc01b2801b",
-    base: "https://www.motir.go.kr",
-  },
   keit: {
     url: "https://www.keit.re.kr/menu.es?mid=a10305010000",
     base: "https://www.keit.re.kr",
-  },
-  msit: {
-    url: "https://www.msit.go.kr/bbs/list.do?sCode=user&mId=113&mPid=112",
-    base: "https://www.msit.go.kr",
   },
   nia: {
     url: "https://www.nia.or.kr/site/nia_kor/ex/bbs/List.do?cbIdx=39485",
@@ -115,101 +96,6 @@ type SiteParser = (
 
 /** 사이트별 전용 파서 */
 const siteSpecificParsers: Record<string, SiteParser> = {
-  // SROME: KEIT R&D 과제공고
-  // a태그 onclick="f_detail('I20594', '2026')" 에서 ID 추출
-  // 접수기간은 페이지 텍스트에서 "접수기간YYYY-MM-DD HH:MM ~ YYYY-MM-DD HH:MM" 패턴
-  srome: ($, baseUrl, config) => {
-    const items: RawItem[] = [];
-
-    // 공고 제목 + ID 추출
-    $("a[onclick*='f_detail']").each((_, el) => {
-      const $a = $(el);
-      const title = $a.text().trim();
-      if (!title || title.length < 10) return;
-
-      const onclick = $a.attr("onclick") ?? "";
-      const idMatch = onclick.match(/f_detail\(\s*'([^']+)'\s*,\s*'([^']+)'/);
-      const taskId = idMatch ? idMatch[1] : "";
-      const year = idMatch ? idMatch[2] : "";
-
-      const url = taskId
-        ? `${baseUrl}/srome/biz/perform/opnnPrpsl/retrieveTaskAnncmDetailView.do?taskAnncmSeq=${taskId}&bsnsYear=${year}`
-        : baseUrl;
-
-      items.push({
-        sourceId: config.id,
-        title,
-        url,
-        agency: "KEIT/SROME",
-      });
-    });
-
-    // 접수기간/등록일 추출 (텍스트에서 순서대로 매칭)
-    const bodyText = $("body").text();
-    const deadlineMatches = [...bodyText.matchAll(/접수기간(\d{4}-\d{2}-\d{2})\s*\d{2}:\d{2}\s*~\s*(\d{4}-\d{2}-\d{2})/g)];
-    const regDateMatches = [...bodyText.matchAll(/등록일(\d{4}-\d{2}-\d{2})/g)];
-
-    deadlineMatches.forEach((m, i) => {
-      if (i < items.length) {
-        items[i].deadlineAt = m[2]; // 끝 날짜 = 마감일
-      }
-    });
-    regDateMatches.forEach((m, i) => {
-      if (i < items.length) {
-        items[i].publishedAt = new Date(m[1]).toISOString();
-      }
-    });
-
-    return items;
-  },
-
-  // SROME 수요조사 (같은 HTML 구조)
-  srome_demand: (...args) => siteSpecificParsers.srome(...args),
-
-  // KIRIA: 테이블에 접수기간 컬럼 포함
-  kiria: ($, baseUrl, config) => {
-    const items: RawItem[] = [];
-    $("table tbody tr").each((_, tr) => {
-      const $tr = $(tr);
-      const cells = $tr.find("td");
-      if (cells.length < 3) return;
-
-      const $a = cells.find("a").first();
-      const title = $a.text().trim();
-      if (!title) return;
-
-      // href="javascript:fn_update('IBUS_000000000001246')" 또는 onclick 동일 형태에서 ID 추출
-      const linkAttr = $a.attr("href") ?? $a.attr("onclick") ?? "";
-      const idMatch = linkAttr.match(/['"]([A-Za-z0-9_-]+)['"]/);
-      const url = idMatch
-        ? `${baseUrl}/portal/info/portalInfoBusinessDetail.do?busiSeq=${idMatch[1]}`
-        : baseUrl;
-
-      // 접수기간 컬럼 (YYYY-MM-DD ~ YYYY-MM-DD)
-      let deadlineAt: string | undefined;
-      cells.each((_, td) => {
-        const text = $(td).text().trim();
-        const rangeMatch = text.match(/(\d{4}-\d{2}-\d{2})\s*~\s*(\d{4}-\d{2}-\d{2})/);
-        if (rangeMatch) {
-          deadlineAt = rangeMatch[2];
-        }
-      });
-
-      // 작성일
-      const dateText = cells.last().prev().text().trim();
-
-      items.push({
-        sourceId: config.id,
-        title,
-        url,
-        publishedAt: parseDateGeneric(dateText),
-        deadlineAt,
-        agency: "KIRIA",
-      });
-    });
-    return items;
-  },
-
   // KIRIA 공지사항: 사업공고와 같은 portal CMS, ID prefix만 NOTI_*
   kiria_noti: ($, baseUrl, config) => {
     const items: RawItem[] = [];
@@ -381,47 +267,6 @@ const siteSpecificParsers: Record<string, SiteParser> = {
         publishedAt: publishedAt ? new Date(publishedAt).toISOString() : undefined,
         deadlineAt,
         agency: "KIAT",
-      });
-    });
-    return items;
-  },
-
-  // 산업부 (motir.go.kr)
-  motie: ($, baseUrl, config) => {
-    const items: RawItem[] = [];
-    $("table tbody tr, .board-list tbody tr, tr").each((_, tr) => {
-      const $tr = $(tr);
-      const cells = $tr.find("td");
-      if (cells.length < 3) return;
-
-      const $a = cells.find("a").first();
-      const title = $a.text().trim();
-      if (!title || title.length < 5) return;
-
-      const onclick = $a.attr("onclick") ?? "";
-      const idMatch = onclick.match(/['"]([^'"]+)['"]/);
-      const href = $a.attr("href");
-      const url = href && href !== "#"
-        ? resolveUrl(href, baseUrl)
-        : idMatch
-          ? `${baseUrl}/kor/article/ATCLc01b2801b/${idMatch[1]}`
-          : baseUrl;
-
-      let publishedAt: string | undefined;
-      cells.each((_, td) => {
-        const text = $(td).text().trim();
-        const dateMatch = text.match(/(\d{4}-\d{2}-\d{2})/);
-        if (dateMatch && !publishedAt) {
-          publishedAt = dateMatch[1];
-        }
-      });
-
-      items.push({
-        sourceId: config.id,
-        title,
-        url,
-        publishedAt: publishedAt ? new Date(publishedAt).toISOString() : undefined,
-        agency: "산업부",
       });
     });
     return items;

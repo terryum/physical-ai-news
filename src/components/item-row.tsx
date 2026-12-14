@@ -2,6 +2,7 @@
 
 import type { Item } from "@/data/types";
 import { TrendingThumb } from "@/components/trending-thumb";
+import { classifyGovernmentTitle, formatGovernmentDate, governmentStages, governmentStatus } from "@/data/government";
 
 const priorityLabel: Record<string, string> = {
   P0: "필독",
@@ -17,9 +18,10 @@ const tierLabel: Record<string, string> = {
 };
 
 const statusLabel: Record<string, string> = {
-  open: "접수중",
-  upcoming: "예정",
+  open: "접수 중",
+  upcoming: "접수 예정",
   closed: "마감",
+  cancelled: "취소",
 };
 
 interface ItemRowProps {
@@ -27,6 +29,7 @@ interface ItemRowProps {
   onToggleRead: (id: string) => void;
   onToggleStar: (id: string) => void;
   trendingLang?: "ko" | "en";
+  now: number;
 }
 
 function formatDate(iso: string) {
@@ -34,25 +37,17 @@ function formatDate(iso: string) {
   return `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, "0")}.${String(d.getDate()).padStart(2, "0")}`;
 }
 
-function daysUntil(iso: string): number {
-  const now = new Date();
-  now.setHours(0, 0, 0, 0);
-  const target = new Date(iso);
-  target.setHours(0, 0, 0, 0);
-  return Math.ceil((target.getTime() - now.getTime()) / (1000 * 60 * 60 * 24));
-}
-
-export function ItemRow({ item, onToggleRead, onToggleStar, trendingLang = "ko" }: ItemRowProps) {
-  const canonicalUrl = item.links?.[0]?.url ?? "#";
+export function ItemRow({ item, onToggleRead, onToggleStar, trendingLang = "ko", now }: ItemRowProps) {
+  const canonicalUrl = item.links.find(({ kind }) => kind === "canonical")?.url ?? item.links[0]?.url ?? "#";
   const isGov = item.itemType === "gov";
   const isTrending = item.itemType === "trending";
-  const daysLeft = item.deadlineAt ? daysUntil(item.deadlineAt) : null;
-  const typeLabel = isGov ? "공고" : isTrending ? "트렌딩" : "뉴스";
+  const stage = isGov ? item.gov?.stage ?? classifyGovernmentTitle(item.title) : undefined;
+  const status = stage === "recruitment" || stage === "survey" ? governmentStatus(item, now) : undefined;
+  const typeLabel = stage ? governmentStages[stage] : isGov ? "정부 소식" : isTrending ? "트렌딩" : "뉴스";
   const displayTitle =
     isTrending && trendingLang === "ko" && item.titleKo ? item.titleKo : item.title;
 
   const isP0 = item.priority === "P0";
-  const deadlineUrgent = daysLeft !== null && daysLeft >= 0 && daysLeft <= 7;
 
   return (
     <div
@@ -124,33 +119,62 @@ export function ItemRow({ item, onToggleRead, onToggleStar, trendingLang = "ko" 
             <span>·</span>
             <span>{tierLabel[item.tier] ?? item.tier}</span>
             <span>·</span>
-            <span>{item.sourceName}</span>
-            <span>·</span>
-            <span>게시 {formatDate(item.publishedAt)}</span>
+            <span>{item.gov?.agency ?? item.sourceName}</span>
+            {item.publishedAt && <span>게시 {isGov ? formatGovernmentDate(item.publishedAt.slice(0, 10)) : formatDate(item.publishedAt)}</span>}
+            {item.gov?.noticeNumber && <span>공고번호 {item.gov.noticeNumber}</span>}
+            {item.gov?.rfpId && <span>RFP {item.gov.rfpId}</span>}
 
             {isTrending && item.points ? <span>▲ {item.points}</span> : null}
             {isTrending && item.commentCount ? <span>💬 {item.commentCount}</span> : null}
 
-            {isGov && item.deadlineAt && (
-              <span className={deadlineUrgent ? "font-semibold text-accent" : ""}>
-                마감 {formatDate(item.deadlineAt)}
-                {daysLeft !== null && daysLeft >= 0 && (
-                  <span className="ml-1">
-                    ({daysLeft === 0 ? "오늘" : `D-${daysLeft}`})
-                  </span>
-                )}
-                {daysLeft !== null && daysLeft < 0 && <span className="ml-1">(종료)</span>}
+            {(stage === "recruitment" || stage === "survey" || stage === "preview") && item.deadlineAt && (
+              <span>
+                {item.gov?.opensAt
+                  ? `접수 ${formatGovernmentDate(item.gov.opensAt)} ~ ${formatGovernmentDate(item.deadlineAt)}`
+                  : `마감 ${formatGovernmentDate(item.deadlineAt)}`}
               </span>
             )}
-
-            {item.budgetKrwOk && <span>{item.budgetKrwOk}억원</span>}
-            {item.status && <span>{statusLabel[item.status]}</span>}
+            {status && <span className="font-semibold text-text-secondary">{statusLabel[status]}</span>}
+            {(item.gov?.budgetBasis || item.budgetKrwOk) && (
+              <span>{[item.gov?.budgetBasis, item.budgetKrwOk ? `${item.budgetKrwOk.toLocaleString("ko-KR")}억원` : ""].filter(Boolean).join(" · ")}</span>
+            )}
             {item.matchedCompanies.map((c) => (
               <span key={c} className="text-accent">
                 #{c}
               </span>
             ))}
           </div>
+
+          {item.gov?.eligibility && (
+            <p className="mt-1 text-xs text-text-secondary">지원 대상 {item.gov.eligibility}</p>
+          )}
+          {stage === "event" && item.gov?.opensAt && (
+            <p className="mt-1 text-xs text-text-secondary">참가 신청 시작 {formatGovernmentDate(item.gov.opensAt)}</p>
+          )}
+          {stage === "event" && Boolean(item.gov?.sessions?.length) && (
+            <ul className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-xs text-text-secondary">
+              {item.gov?.sessions?.map((session) => (
+                <li key={`${session.date}:${session.location}:${session.startsAt}`}>
+                  {formatGovernmentDate(session.startsAt ?? session.date)} {session.location}
+                </li>
+              ))}
+            </ul>
+          )}
+          {isGov && item.links.some(({ kind }) => kind === "apply" || kind === "mirror") && (
+            <div className="mt-2 flex flex-wrap gap-3">
+              {item.links.filter(({ kind }) => kind === "apply" || kind === "mirror").map((link) => (
+                <a
+                  key={`${link.kind}:${link.url}`}
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs text-text-secondary hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/40 transition-colors"
+                >
+                  {link.label}
+                </a>
+              ))}
+            </div>
+          )}
 
           {item.relatedArticles && item.relatedArticles.length > 0 && (
             <div className="mt-2 pl-3 border-l border-line-default space-y-0.5">
