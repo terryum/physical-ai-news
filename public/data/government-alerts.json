@@ -1,26 +1,71 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T01:44:44.868Z",
+  "generatedAt": "2026-12-14T01:47:25.962Z",
   "identities": {
+    "bizinfo-x91t7n": "bizinfo-x91t7n",
     "mss-cfyu5i": "kiria-tcqogi",
     "kiria-tcqogi": "kiria-tcqogi",
     "bizinfo-x915et": "kiria-tcqogi",
     "kiria-3ytdh7": "kiria-tcqogi",
+    "mss-nwmeug": "mss-nwmeug",
     "kiria_noti-1ywpfa": "kiria_noti-1ywpfa",
     "korea_robot_assoc-6kqwpp": "kiria_noti-1ywpfa",
     "bizinfo_event-jhpge6": "kiria_noti-1ywpfa",
     "daejeon_briefing-uq7dyj": "kiria_noti-1ywpfa",
-    "mss_policy-4sj82y": "mss_policy-4sj82y",
+    "motie_policy-yk41ht": "motie_policy-yk41ht",
+    "motie_policy-xo59p3": "motie_policy-xo59p3",
+    "motie_policy-izqzh2": "motie_policy-izqzh2",
+    "motie_policy-5qub9k": "motie_policy-5qub9k",
+    "motie_policy-cpwy41": "motie_policy-cpwy41",
+    "motie-tyra72": "motie-tyra72",
+    "kiria-3ytdh9": "kiria-tcqogg",
+    "kiria-tcqogg": "kiria-tcqogg",
     "smart_factory_event-7rcpmu": "smart_factory_event-7rcpmu",
     "mss-1kr74m": "mss-1kr74m",
     "smart_factory-73bf1c": "mss-1kr74m",
     "bizinfo-x917ke": "mss-1kr74m",
     "srome_demand-3mfcoo": "srome_demand-3mfcoo",
+    "keit_itech-3mfcoo": "srome_demand-3mfcoo",
+    "motie-rbozih": "motie-rbozih",
+    "motie-qund4a": "motie-qund4a",
+    "kiria-3ytdhb": "kiria-tcqoge",
+    "kiria-tcqoge": "kiria-tcqoge",
     "bizinfo-x91quc": "bizinfo-x91quc",
+    "motie-6c9wn2": "motie-6c9wn2",
+    "srome-hgxjdf": "srome-hgxjdf",
+    "motie-1qkli9": "motie-1qkli9",
+    "kiria-3ytdhe": "kiria-tcqogb",
+    "kiria-tcqogb": "kiria-tcqogb",
+    "motie-3icx3u": "motie-3icx3u",
+    "motie-3zeji1": "motie-3zeji1",
+    "nrf_preview-ta0ans": "nrf_preview-ta0ans",
     "nrf_preview-ta0b7l": "nrf_preview-ta0b7l",
+    "nrf_preview-ta0rmb": "nrf_preview-ta0rmb",
+    "motie_policy-9vah63": "motie_policy-9vah63",
+    "motie_policy-5k45gm": "motie_policy-5k45gm",
+    "motie_policy-8g5lzi": "motie_policy-8g5lzi",
     "motie_policy-9e8urw": "motie_policy-9e8urw",
+    "motie_policy-7z3zlb": "motie_policy-7z3zlb",
+    "motie_policy-4t3t1y": "motie_policy-4t3t1y",
+    "motie_policy-7ndjf4": "motie_policy-7ndjf4",
+    "motie_policy-mbrtn5": "motie_policy-mbrtn5",
+    "motie_policy-wlt2xd": "motie_policy-wlt2xd",
+    "motie_policy-473r9p": "motie_policy-473r9p",
+    "motie_policy-3q24vi": "motie_policy-3q24vi",
+    "motie_policy-75z66z": "motie_policy-75z66z",
+    "motie_policy-7kjl0q": "motie_policy-7kjl0q",
     "kiat-r4vgc": "kiat-r4vgc",
-    "msit_budget-iv799m": "msit_budget-iv799m"
+    "motie_policy-jf0vpj": "motie_policy-jf0vpj",
+    "motie_policy-gmvmc1": "motie_policy-gmvmc1",
+    "bizinfo-x915ih": "bizinfo-x915ih",
+    "bizinfo-x91631": "bizinfo-x91631",
+    "bizinfo-x9163t": "bizinfo-x9163t",
+    "bizinfo-x916tn": "bizinfo-x916tn",
+    "bizinfo-x91sbz": "bizinfo-x91sbz",
+    "bizinfo-x92b1c": "bizinfo-x92b1c",
+    "motie_policy-zg2taj": "motie_policy-zg2taj",
+    "motie_policy-66478v": "motie_policy-66478v",
+    "motie_policy-hkyv4f": "motie_policy-hkyv4f"
   },
   "sources": [
     {
@@ -28,36 +73,128 @@
       "status": "degraded"
     },
     {
+      "id": "motie",
+      "status": "degraded"
+    },
+    {
       "id": "motie_policy",
+      "status": "degraded"
+    },
+    {
+      "id": "motie_business",
+      "status": "degraded"
+    },
+    {
+      "id": "srome",
+      "status": "degraded"
+    },
+    {
+      "id": "srome_open",
+      "status": "ok"
+    },
+    {
+      "id": "srome_upcoming",
+      "status": "empty"
+    },
+    {
+      "id": "srome_closed",
       "status": "ok"
     },
     {
       "id": "srome_demand",
+      "status": "degraded"
+    },
+    {
+      "id": "srome_demand_closed",
       "status": "ok"
+    },
+    {
+      "id": "keit_itech",
+      "status": "degraded"
     },
     {
       "id": "kiria",
-      "status": "ok"
+      "status": "degraded"
+    },
+    {
+      "id": "kiria_noti",
+      "status": "degraded"
     },
     {
       "id": "korea_robot_assoc",
-      "status": "ok"
+      "status": "failed"
+    },
+    {
+      "id": "korea_robot_assoc_other",
+      "status": "failed"
+    },
+    {
+      "id": "kiro",
+      "status": "failed"
+    },
+    {
+      "id": "kiro_notice",
+      "status": "failed"
+    },
+    {
+      "id": "ntis",
+      "status": "degraded"
     },
     {
       "id": "nrf_preview",
-      "status": "ok"
+      "status": "degraded"
+    },
+    {
+      "id": "nrf",
+      "status": "degraded"
     },
     {
       "id": "kiat_business",
-      "status": "ok"
+      "status": "degraded"
+    },
+    {
+      "id": "iris",
+      "status": "degraded"
+    },
+    {
+      "id": "iris_closed",
+      "status": "failed"
+    },
+    {
+      "id": "iris_upcoming",
+      "status": "degraded"
+    },
+    {
+      "id": "msit",
+      "status": "degraded"
+    },
+    {
+      "id": "iitp",
+      "status": "failed"
+    },
+    {
+      "id": "nipa",
+      "status": "degraded"
+    },
+    {
+      "id": "khidi",
+      "status": "degraded"
     },
     {
       "id": "smart_factory",
-      "status": "ok"
+      "status": "failed"
+    },
+    {
+      "id": "smart_factory_closed",
+      "status": "failed"
     },
     {
       "id": "smart_factory_event",
-      "status": "ok"
+      "status": "failed"
+    },
+    {
+      "id": "bizinfo",
+      "status": "degraded"
     },
     {
       "id": "bizinfo_public",
@@ -65,32 +202,123 @@
     },
     {
       "id": "bizinfo_event",
-      "status": "ok"
+      "status": "failed"
     },
     {
       "id": "daejeon_briefing",
-      "status": "ok"
+      "status": "failed"
     },
     {
       "id": "mss_policy",
-      "status": "ok"
+      "status": "failed"
     },
     {
       "id": "msit_budget",
-      "status": "ok"
+      "status": "failed"
     },
     {
       "id": "welfare_policy",
+      "status": "failed"
+    },
+    {
+      "id": "kiat",
       "status": "ok"
+    },
+    {
+      "id": "kros",
+      "status": "ok"
+    },
+    {
+      "id": "kros_bbs2",
+      "status": "ok"
+    },
+    {
+      "id": "smtech",
+      "status": "failed"
     }
   ],
   "alerts": [
+    {
+      "id": "01f2813b8705e6557907",
+      "noticeId": "motie-tyra72",
+      "kind": "new",
+      "title": "산업통상부 「제조 AX 확산 담당」(공모 직위) 모집 최종 합격자 공고",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
+      "topics": [
+        "factory"
+      ],
+      "evidence": [],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71443/view",
+          "kind": "canonical"
+        }
+      ]
+    },
+    {
+      "id": "2216ec7e28ba7e532dd2",
+      "noticeId": "bizinfo-x91quc",
+      "kind": "changed",
+      "title": "2027년 스마트 제조혁신 지원사업 통합 공고",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
+      "deadlineAt": "2027-12-31",
+      "noticeNumber": "2026-620",
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ],
+      "eligibility": "제조업",
+      "evidence": [
+        "국내 중소ㆍ중견 기업",
+        "#중견기업",
+        "디지털‧인공지능 전환을 통한 중소·중견기업의 경쟁력 제고를 위해 󰡔2027년 스마트 제조혁신 지원사업󰡕을 다음과 같이 사전 안내합니다.",
+        "◦ 중소·중견기업의 디지털 제조혁신을 촉진하기 위하여 스마트공장,로봇 및 공정자동화, 데이터 인프라 구축, 기술개발(R&D) 등을 지원",
+        "◦ 국내 중소·중견기업",
+        "◦ (사업 목적) 중소‧중견기업의 제조 현장에 적합한 고도화 수준의 스마트공장을 지원하여 기업의 제조혁신 경쟁력 향상 도모",
+        "◦ (지원 대상) 국내 중소·중견기업 중 스마트공장 구축이 필요한 제조기업",
+        "◦ (지원 대상) 국내 중소·중견기업 중 AI 스마트공장 구축을 희망하는 기업"
+      ],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589",
+          "kind": "canonical"
+        },
+        {
+          "label": "신청",
+          "kind": "apply",
+          "url": "https://www.smart-factory.kr/"
+        }
+      ],
+      "previousDeadlineAt": "2027-12-31"
+    },
+    {
+      "id": "389bc11b0f04477d842f",
+      "noticeId": "mss-nwmeug",
+      "kind": "new",
+      "title": "2027년 제조기반기업 공정자동화 구축 지원사업 공고",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
+      "deadlineAt": "2027-01-21",
+      "noticeNumber": "2026-663",
+      "topics": [
+        "factory"
+      ],
+      "evidence": [],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073237&cbIdx=310&parentSeq=1073237",
+          "kind": "canonical"
+        }
+      ]
+    },
     {
       "id": "44f32888645507e56c2e",
       "noticeId": "kiria_noti-1ywpfa",
       "kind": "briefing",
       "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
-      "occurredAt": "2026-12-14T01:44:44.868Z",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
       "topics": [
         "factory",
         "roboticsResearch"
@@ -110,6 +338,195 @@
       "dueDate": "2026-12-14",
       "location": "대구",
       "startsAt": "2026-12-14T14:00:00+09:00"
+    },
+    {
+      "id": "452a88b91fc8d1ae652e",
+      "noticeId": "motie-6c9wn2",
+      "kind": "new",
+      "title": "산업통상부 「제조 AX 확산 담당」(공모 직위) 모집 서류전형 합격자 및 면접시험 일정 공고",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
+      "noticeNumber": "2026-678",
+      "topics": [
+        "factory"
+      ],
+      "evidence": [],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71399/view",
+          "kind": "canonical"
+        }
+      ]
+    },
+    {
+      "id": "483e4f76b202464fe44f",
+      "noticeId": "motie-1qkli9",
+      "kind": "new",
+      "title": "2026년도 제3차 기계장비산업기술개발사업 신규지원 대상과제 공고",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
+      "noticeNumber": "2026-661",
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ],
+      "evidence": [
+        "산업통상부사업심의위원회전 문 기 관(한국산업기술기획평가원)연구개발과제평가단주관연구개발기관(연구책임자)…공동연구개발기관 1(공동연구책임자)공동연구개발기관 2(공동연구책임자)…공동연구개발기관 N(공동연구책임자)",
+        "주관연구개발기관",
+        "공동연구개발기관 1",
+        "공동연구개발기관 2",
+        "공동연구개발기관 N",
+        "- “주관연구개발기관”이라 함은 해당 연구개발과제를 주도적으로 수행하는 기관",
+        "- “공동연구개발기관”이라 함은 해당 연구개발과제에 참여하여 주관연구개발기관과 공동으로 수행하는 기관",
+        "□ 정부지원연구개발비 지원 및 기관부담연구개발비 부담 조건"
+      ],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71384/view",
+          "kind": "canonical"
+        }
+      ]
+    },
+    {
+      "id": "a9dfc537ec9a58b5e5df",
+      "noticeId": "motie-3icx3u",
+      "kind": "new",
+      "title": "산업통상부 「산업단지 AX 확산 담당」(공모 직위) 공개모집",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
+      "noticeNumber": "2026-627",
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ],
+      "evidence": [],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71348/view",
+          "kind": "canonical"
+        }
+      ]
+    },
+    {
+      "id": "accb446b27dcc18d63e5",
+      "noticeId": "nrf_preview-ta0rmb",
+      "kind": "preview",
+      "title": "2027년도 바이오·의료기술개발사업 내 신규 세부사업(임상·인체유래물 연계 AI 정밀의료 연구거점 구축) 사전공고 및 연구자의견수렴 안내(차세대바이오단 소관)",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
+      "deadlineAt": "2026-12-20T13:00:00+09:00",
+      "topics": [
+        "laboratory",
+        "roboticsResearch"
+      ],
+      "evidence": [
+        "지원기간 2027.04 ~ 2030.12 정부지원금 77,000백만원",
+        "☞ 출연연이 총괄주관연구개발기관으로서 인프라 중점 기관 역할을 수행하는 경우에 한하여 참여 가능",
+        "- (공동활용 범위) 여러 Main loop 사이 검체 관리·품질 확인·결과 환류 등의 공통 기반 기능 및 기술적",
+        "- (공동활용) 합성신약·차세대신약 거점과 모델·인프라를 상호 연계하고, 적법한 제공 범위에서 외부 연구기관·기업",
+        "실증 및 권역 외 병원·타 거점과 데이터·모델·인프라 공동활용체계 마련",
+        "(총괄주관연구개발기관의 연구개발내용)",
+        "- 합성신약·차세대신약 거점 및 외부 수요기관과 공동연구·인프라 활용을 촉진하고, 멤버십 등",
+        "1건 이상 포함하여 기술별 수요기관·후속 검증 경로와 증빙을 관리"
+      ],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://plan.nrf.re.kr/site/kor/html/sub01/0103.html?mode=V&site_dvs_cd=kor&mng_no=11044",
+          "kind": "canonical"
+        }
+      ]
+    },
+    {
+      "id": "caa44af6079fafd37f66",
+      "noticeId": "bizinfo-x915ih",
+      "kind": "new",
+      "title": "[전남광주] 2026년 3차 지역특화형 스마트공장(식품ㆍ바이오) 구축지원사업(기초) 공고",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
+      "deadlineAt": "2026-12-18",
+      "topics": [
+        "factory"
+      ],
+      "eligibility": "중소기업",
+      "evidence": [],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128310",
+          "kind": "canonical"
+        },
+        {
+          "label": "신청",
+          "kind": "apply",
+          "url": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0232&amp;pbancSn=1"
+        }
+      ]
+    },
+    {
+      "id": "d2a3cd8d861416e29694",
+      "noticeId": "motie-3zeji1",
+      "kind": "new",
+      "title": "산업통상부 「제조 AX 확산 담당 」(공모 직위) 공개모집",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
+      "topics": [
+        "factory"
+      ],
+      "evidence": [],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71349/view",
+          "kind": "canonical"
+        }
+      ]
+    },
+    {
+      "id": "e2d534cf0a1bac8d6c61",
+      "noticeId": "bizinfo-x91631",
+      "kind": "new",
+      "title": "[전북] 2027년 전북 지역특화형(농ㆍ식품기업) 스마트공장 구축지원 사업 공고",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
+      "deadlineAt": "2027-01-06",
+      "topics": [
+        "factory"
+      ],
+      "eligibility": "중소기업",
+      "evidence": [],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128284",
+          "kind": "canonical"
+        },
+        {
+          "label": "신청",
+          "kind": "apply",
+          "url": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0230&amp;pbancSn=1"
+        }
+      ]
+    },
+    {
+      "id": "ea5ebce4ba036836fe43",
+      "noticeId": "motie-rbozih",
+      "kind": "new",
+      "title": "AX실증밸리 조성사업 운영관리규정 제정안 행정예고",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
+      "noticeNumber": "2026-682",
+      "topics": [
+        "roboticsResearch"
+      ],
+      "evidence": [
+        "3. 주관연구개발기관과의 과제협약",
+        "⑥ 제재부가금 및 연구개발비 환수금은 각 주무부처 및 지방자치단체의 정부지원연구개발비 비율에 따라 국고 및 지방재정에 납입한다.",
+        "② 전문기관은 공동으로 정산잔액을 산출하여야 하며, 전문기관별 정산잔액은 해당 전문기관의 지원금액 비율에 해당하는 금액으로 한다.",
+        "- 주무부처, 지자체, 전문기관, 연구기관, 기업, 수요기관 간 협력체계 구축 역량이 우수한가"
+      ],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71406/view",
+          "kind": "canonical"
+        }
+      ]
     },
     {
       "id": "f50dc84b7ec6fc1601ba",
@@ -152,7 +569,7 @@
       "noticeId": "kiria_noti-1ywpfa",
       "kind": "briefing",
       "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
-      "occurredAt": "2026-12-14T01:44:44.868Z",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
       "topics": [
         "factory",
         "roboticsResearch"
@@ -178,7 +595,7 @@
       "noticeId": "kiria_noti-1ywpfa",
       "kind": "briefing",
       "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
-      "occurredAt": "2026-12-14T01:44:44.868Z",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
       "topics": [
         "factory",
         "roboticsResearch"
@@ -204,7 +621,7 @@
       "noticeId": "kiria_noti-1ywpfa",
       "kind": "briefing",
       "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
-      "occurredAt": "2026-12-14T01:44:44.868Z",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
       "topics": [
         "factory",
         "roboticsResearch"
@@ -230,7 +647,7 @@
       "noticeId": "kiria_noti-1ywpfa",
       "kind": "briefing",
       "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
-      "occurredAt": "2026-12-14T01:44:44.868Z",
+      "occurredAt": "2026-12-14T01:47:25.962Z",
       "topics": [
         "factory",
         "roboticsResearch"
