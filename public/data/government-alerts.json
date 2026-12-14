@@ -1,7 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T01:58:58.977Z",
+  "generatedAt": "2026-12-14T09:47:19.471Z",
   "identities": {
+    "mss-i23696": "mss-i23696",
     "mss-cfyu5i": "kiria-tcqogi",
     "kiria-tcqogi": "kiria-tcqogi",
     "bizinfo-x915et": "kiria-tcqogi",
@@ -248,31 +249,33 @@
   ],
   "alerts": [
     {
-      "id": "44f32888645507e56c2e",
-      "noticeId": "kiria_noti-1ywpfa",
-      "kind": "briefing",
-      "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
-      "occurredAt": "2026-12-14T02:05:35.310Z",
-      "publishedAt": "2026-11-30",
+      "id": "d2be062eee8dd3c055c8",
+      "noticeId": "mss-i23696",
+      "kind": "new",
+      "title": "2027년 제조기반기업 공정자동화 구축 지원사업 수정 공고",
+      "occurredAt": "2026-12-14T09:47:19.471Z",
+      "publishedAt": "2026-12-14",
+      "deadlineAt": "2027-01-21",
+      "noticeNumber": "2026-677",
       "topics": [
         "factory",
         "roboticsResearch"
       ],
+      "eligibility": "도입기업-공급기업 컨소시엄",
       "evidence": [
-        "로봇 도입을 희망하는 수요기업 및 사업 참여를 희망하는 공급기업의 이해를 돕기 위해 지역별 설명회를 개최합니다.",
-        ") (수요기업",
-        "(수요기업 )"
+        "도입기업-공급기업 컨소시엄",
+        "** 민간부담금이 정부지원금보다 낮을 경우, 본 사업은 신청할 수 없음",
+        "◦ (최종선정) 서면평가, 기술성평가, 현장확인 및 원가계산 결과를 종합하여 지원 우선순위 및 국비 지원금 확정",
+        "종합하여 지원 우선순위 및 국비 지원금 확정",
+        "종합하여 지원 우선순위 및 국비 지원금 확정 - 8 -"
       ],
       "links": [
         {
           "label": "원문",
-          "url": "https://www.kiria.org/portal/info/portalInfoNotiDetail.do?notiSeq=NOTI_000000000001125",
+          "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073326&cbIdx=310&parentSeq=1073326",
           "kind": "canonical"
         }
-      ],
-      "dueDate": "2026-12-14",
-      "location": "대구",
-      "startsAt": "2026-12-14T14:00:00+09:00"
+      ]
     },
     {
       "id": "07a1ab66b469d82c6cb6",
@@ -356,36 +359,6 @@
         }
       ],
       "previousDeadlineAt": "2027-01-06"
-    },
-    {
-      "id": "4168cf516b1357b0861b",
-      "noticeId": "nrf_preview-ta0beh",
-      "kind": "preview",
-      "title": "(수정)2027년도 바이오·의료기술개발사업 내 신규 세부사업 사전공고 및 연구자의견수렴 안내(차세대바이오단 소관)",
-      "occurredAt": "2026-12-14T01:58:58.977Z",
-      "deadlineAt": "2026-12-14T13:00:00+09:00",
-      "topics": [
-        "factory",
-        "laboratory",
-        "roboticsResearch"
-      ],
-      "evidence": [
-        "지원기간 2027.04 ~ 2030.12 정부지원금 81,500백만원",
-        "☞ 출연연이 총괄주관연구개발기관으로서 인프라 중점 기관 역할을 수행하는 경우에 한하여 참여 가능",
-        "연구인력·실험장비·데이터의 집적 및 공동활용을 통해 통합 연구거점을 구축해야",
-        "[총괄주관연구개발기관의 연구개발내용]",
-        "ㅇ 총괄주관연구개발기관을 포함하여 2개 이상의 주관연구개발기관을 필수로 구성하는 연구개발과제(컨소시엄)",
-        "※ 총괄주관연구개발기관과 각 주관연구개발기관의 역할 및 책임을 명확히 구분하고, AI모델 개발, 인프라 구축, 데이터",
-        "생산·활용체계 구축 등 3개 중점 기능을 모두 수행할 수 있도록 협력체계를 구성하여야 함. 각 주관연구개발기관은",
-        "3개 중점 기능 중 하나 이상을 담당하여야 하며, 총괄주관연구개발기관은 인프라 거점 역할을 필수로 수행하여야 함"
-      ],
-      "links": [
-        {
-          "label": "원문",
-          "url": "https://plan.nrf.re.kr/site/kor/html/sub01/0103.html?mode=V&site_dvs_cd=kor&mng_no=10984",
-          "kind": "canonical"
-        }
-      ]
     },
     {
       "id": "d827d3abe6f3e6f552de",
@@ -511,7 +484,7 @@
       "noticeId": "kiria_noti-1ywpfa",
       "kind": "briefing",
       "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
-      "occurredAt": "2026-12-14T02:05:35.310Z",
+      "occurredAt": "2026-12-14T09:47:19.471Z",
       "publishedAt": "2026-11-30",
       "topics": [
         "factory",
@@ -538,7 +511,7 @@
       "noticeId": "kiria_noti-1ywpfa",
       "kind": "briefing",
       "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
-      "occurredAt": "2026-12-14T02:05:35.310Z",
+      "occurredAt": "2026-12-14T09:47:19.471Z",
       "publishedAt": "2026-11-30",
       "topics": [
         "factory",
@@ -565,7 +538,7 @@
       "noticeId": "kiria_noti-1ywpfa",
       "kind": "briefing",
       "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
-      "occurredAt": "2026-12-14T02:05:35.310Z",
+      "occurredAt": "2026-12-14T09:47:19.471Z",
       "publishedAt": "2026-11-30",
       "topics": [
         "factory",
@@ -592,7 +565,7 @@
       "noticeId": "kiria_noti-1ywpfa",
       "kind": "briefing",
       "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
-      "occurredAt": "2026-12-14T02:05:35.310Z",
+      "occurredAt": "2026-12-14T09:47:19.471Z",
       "publishedAt": "2026-11-30",
       "topics": [
         "factory",

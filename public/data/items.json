@@ -128,6 +128,65 @@
     "previousIds": []
   },
   {
+    "id": "mss-i23696",
+    "itemType": "gov",
+    "title": "2027년 제조기반기업 공정자동화 구축 지원사업 수정 공고",
+    "publishedAt": "2026-12-14",
+    "gov": {
+      "stage": "recruitment",
+      "agency": "중소벤처기업부",
+      "opensAt": "2026-12-14",
+      "noticeNumber": "2026-677",
+      "cancelled": false,
+      "revision": false,
+      "programIds": [
+        "smart-factory",
+        "robot-manufacturing-innovation"
+      ],
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ],
+      "eligibility": "도입기업-공급기업 컨소시엄",
+      "eligibilityEvidence": [
+        "도입기업-공급기업 컨소시엄",
+        "** 민간부담금이 정부지원금보다 낮을 경우, 본 사업은 신청할 수 없음",
+        "◦ (최종선정) 서면평가, 기술성평가, 현장확인 및 원가계산 결과를 종합하여 지원 우선순위 및 국비 지원금 확정",
+        "종합하여 지원 우선순위 및 국비 지원금 확정",
+        "종합하여 지원 우선순위 및 국비 지원금 확정 - 8 -"
+      ]
+    },
+    "deadlineAt": "2027-01-21",
+    "sourceName": "mss",
+    "tier": "T2",
+    "priority": "P0",
+    "score": 45,
+    "matchedKeywords": [
+      "로봇+제조",
+      "정부지원",
+      "스마트공장 구축지원사업",
+      "스마트공장 지원사업",
+      "스마트 제조혁신 지원사업",
+      "제조AI특화",
+      "자율형공장",
+      "AX선도모델",
+      "로봇활용 제조혁신 지원사업",
+      "로봇 활용 제조혁신",
+      "제조로봇 도입"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073326&cbIdx=310&parentSeq=1073326",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
     "id": "mss-cfyu5i",
     "itemType": "gov",
     "title": "2027년도 로봇활용 제조혁신 지원사업 공고",
@@ -503,6 +562,60 @@
       {
         "label": "원문",
         "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000115994",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "motie_policy-oa2s7l",
+    "itemType": "gov",
+    "title": "공장은 AI를, AI는 투자를 만나다… 판교서 기술·제조·VC 묶은 M.AX 컨퍼런스",
+    "publishedAt": "2026-12-14",
+    "gov": {
+      "stage": "policy",
+      "agency": "산업통상부",
+      "cancelled": false,
+      "revision": false,
+      "programIds": [
+        "full-stack",
+        "tacit-knowledge",
+        "max-ecosystem"
+      ],
+      "topics": [
+        "factory"
+      ],
+      "eligibilityEvidence": [
+        "※ M.AX 지원센터 : 기업의 AI 도입을 위한 상담, 수요기업-AI 공급기업 매칭, 교육, 컨설팅, 사업화 기획, 우수사례 확산 등을 지원하는 협업지원센터",
+        "※ M.AX 지원센터 : 기업의 AI 도입을 위한 상담, 수요기업-AI 공급기업 매칭, 교육,"
+      ]
+    },
+    "sourceName": "motie_policy",
+    "tier": "T2",
+    "priority": "P1",
+    "score": 40,
+    "matchedKeywords": [
+      "M.AX",
+      "경기도",
+      "풀스택AI팩토리 및 제조AI파운데이션모델 개발",
+      "풀스택 AI 팩토리",
+      "제조AI 파운데이션모델",
+      "제조 암묵지 활용 AI솔루션 개발",
+      "제조암묵지",
+      "암묵지기반가상제조AX",
+      "제조AX분야 산업기술R&D사업 과제기획",
+      "M.AX 자율제조 생태계 구축",
+      "제조AX 생태계",
+      "제조AX설비구축",
+      "AI로봇공공보급"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172540/view",
         "kind": "canonical"
       }
     ],
@@ -915,6 +1028,7 @@
       ],
       "eligibilityEvidence": [
         "이날 회의에는 이민우 산업성장실장을 비롯해, 제조 현장의 데이터를 수집하고 AI 모델을 개발하여 다시 제조 현장에 구현하는 일련의 M.AX 밸류체인에 속한 제조 AI 모델 개발기업, AI 로봇 개발기업, AI 수요기업, 데이터센터 기업, AI 솔루션 기업 등이 참석하였다.",
+        "▲M.AX수요기업 HD한국조선해양(조선),",
         "체인에 속한 제조 AI 모델 개발기업, AI 로봇 개발기업, AI 수요기업, 데이터",
         "▲M.AX수요기업"
       ]
@@ -1613,6 +1727,147 @@
     "previousIds": []
   },
   {
+    "id": "bizinfo-x915d6",
+    "itemType": "gov",
+    "title": "2027년 국산의료기기 사용자(의료기관) 임상평가 지원 사업 모집 공고",
+    "publishedAt": "2026-12-14",
+    "gov": {
+      "stage": "recruitment",
+      "agency": "보건복지부",
+      "opensAt": "2026-12-09",
+      "noticeNumber": "2026-310",
+      "cancelled": false,
+      "revision": false,
+      "programIds": [],
+      "topics": [],
+      "eligibility": "사업선정․최종평가 결과◇이의신청 절차신청서 작성⇒접 수⇒조사・검토⇒결과통지신청기관 및 수행기관관리기관관리기관 및 평가위원회관리기관◇이의신청 기한 : 이의신청의 원인이 되는 결과를 통보받은 날부터 업무일 기준 3일 이내",
+      "eligibilityEvidence": [
+        "사업선정․최종평가 결과◇이의신청 절차신청서 작성⇒접 수⇒조사・검토⇒결과통지신청기관 및 수행기관관리기관관리기관 및 평가위원회관리기관◇이의신청 기한 : 이의신청의 원인이 되는 결과를 통보받은 날부터 업무일 기준 3일 이내",
+        "- (주관기업) 정부지원금의 최소 30% 이상을 기업부담금(현금)으로 매칭",
+        "- 지원제품은 기업이 평가기관에 별도로 현물 제공이 원칙으로, 의료기관에서는 사업비로 계상은 불가함",
+        "- 주관기업은 참여기관에 총 사업비(정부지원금+기업 부담금)의 80%",
+        "* 제품 평가에 필요한 참여기업 제품은 주관기업에 현물로 제공하고,",
+        "기업부담금(현금)으로 정부지원금의 30%에 해당하는 금액을 매칭 부담",
+        "ㅇ (사업비 집행) 정부지원금은 2회 분할(7:3) 지급하며, 1차분은 사업",
+        "­ 주관기업은 사업비(정부지원금과 민간부담금)를 별도의 계정으로 집행·관리하여야 하며, 사업비 집행 및",
+        "되면 사업 중단 또는 지원금 삭감 및 환수 조치가 가능함",
+        "* 정부지원금과 기업부담금을 포함한 총 사업비를 대상으로 회계정산보고서 제출 요함",
+        "□ 협약 체결 및 지원금 지급 절차",
+        "* 정부지원금과 기업부담금은 기업부담금 우선집행(최소 동일비율)을 원칙으로 함"
+      ]
+    },
+    "deadlineAt": "2027-01-27T18:00:00+09:00",
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128375",
+        "kind": "canonical"
+      },
+      {
+        "url": "https://www.khidi.or.kr/mdtis",
+        "label": "신청",
+        "kind": "apply"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "bizinfo-x915da",
+    "itemType": "gov",
+    "title": "2027년 해양수산연구개발사업 신규과제 통합 공고",
+    "publishedAt": "2026-12-14",
+    "gov": {
+      "stage": "preview",
+      "agency": "해양수산부",
+      "noticeNumber": "2026-1592",
+      "cancelled": false,
+      "revision": false,
+      "programIds": [],
+      "topics": [
+        "roboticsResearch"
+      ],
+      "eligibilityEvidence": [
+        "총 정부지원연구개발비",
+        "’27년정부지원연구개발비",
+        "* 연구개발기간, 정부지원연구개발비는 정부 예산상황 및 정책방향, 평가결과 등에 따라 조정될 수 있음",
+        "ㅇ 연구개발과제 내 주관연구개발기관, 공동연구개발기관, 위탁연구개발기관은 모두 다른 기관*으로 구성해야 함",
+        "• 평가실시: 주관연구개발기관 연구책임자 발표 및 연구개발과제평가단의 평가",
+        "• 협약 체결 후 정부지원연구개발비 지급"
+      ]
+    },
+    "sourceName": "bizinfo",
+    "tier": "T3",
+    "priority": "P1",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128371",
+        "kind": "canonical"
+      },
+      {
+        "url": "https://www.iris.go.kr/main.do",
+        "label": "신청",
+        "kind": "apply"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "mss-tiqqy4",
+    "itemType": "gov",
+    "title": "｢소상공인 경영안정 바우처 지원사업｣ 시행 수정 공고",
+    "publishedAt": "2026-12-14",
+    "gov": {
+      "stage": "recruitment",
+      "agency": "중소벤처기업부",
+      "opensAt": "2026-02-09T09:00:00+09:00",
+      "noticeNumber": "2026-673",
+      "cancelled": false,
+      "revision": false,
+      "programIds": [],
+      "topics": [
+        "factory"
+      ],
+      "eligibilityEvidence": []
+    },
+    "deadlineAt": "2026-12-31T18:00:00+09:00",
+    "sourceName": "mss",
+    "tier": "T3",
+    "priority": "P1",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1073327&cbIdx=310&parentSeq=1073327",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
     "id": "bizinfo-x915fq",
     "itemType": "gov",
     "title": "2027년 미국 라스베가스 국제방송장비전시회 (NAB 2027) 한국관 참가기업 모집 공고",
@@ -2105,7 +2360,7 @@
     "previousIds": []
   },
   {
-    "id": "smtech-ax0ss9",
+    "id": "smtech-1t3yi9",
     "itemType": "gov",
     "title": "2027년 신성장 분야 혁신기업 육성 \"바이오소재 생산기술\" 참여기업 모집공고",
     "publishedAt": "2026-12-07T00:00:00.000Z",
@@ -2127,16 +2382,18 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=LFnEMOFavoc5QH07rvraKYa2vmpEvlSTVU575qaxf6EDhsxOjA0agA53TFKav6Sm.smwas1_servlet_engine3?buclYy=&ancmId=S02888&buclCd=S9J04&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=bwsMRvYcfTvCpAygmNOlXDvjTTBdcj93Vsz5X11gL8boWFa3j81Zsrri1bLLTmVU.smwas4_servlet_engine4?buclYy=&ancmId=S02888&buclCd=S9J04&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
         "kind": "canonical"
       }
     ],
     "read": false,
     "starred": false,
-    "previousIds": []
+    "previousIds": [
+      "smtech-ax0ss9"
+    ]
   },
   {
-    "id": "smtech-d53rdy",
+    "id": "smtech-m90lny",
     "itemType": "gov",
     "title": "2027년 신성장 분야 혁신기업 육성 \"제약바이오-디지털헬스 의료기기\" 참여기업 모집공고",
     "publishedAt": "2026-12-07T00:00:00.000Z",
@@ -2158,47 +2415,18 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=LFnEMOFavoc5QH07rvraKYa2vmpEvlSTVU575qaxf6EDhsxOjA0agA53TFKav6Sm.smwas1_servlet_engine3?buclYy=&ancmId=S02886&buclCd=S9J03&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=bwsMRvYcfTvCpAygmNOlXDvjTTBdcj93Vsz5X11gL8boWFa3j81Zsrri1bLLTmVU.smwas4_servlet_engine4?buclYy=&ancmId=S02886&buclCd=S9J03&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
         "kind": "canonical"
       }
     ],
     "read": false,
     "starred": false,
-    "previousIds": []
+    "previousIds": [
+      "smtech-d53rdy"
+    ]
   },
   {
-    "id": "smtech-fa7bpk",
-    "itemType": "gov",
-    "title": "2027년 신성장 분야 혁신기업 육성 \"신약개발\" 참여기업 모집공고",
-    "publishedAt": "2026-12-07T00:00:00.000Z",
-    "gov": {
-      "stage": "recruitment",
-      "agency": "SMTECH",
-      "programIds": [],
-      "topics": [],
-      "eligibilityEvidence": []
-    },
-    "sourceName": "smtech",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=LFnEMOFavoc5QH07rvraKYa2vmpEvlSTVU575qaxf6EDhsxOjA0agA53TFKav6Sm.smwas1_servlet_engine3?buclYy=&ancmId=S02887&buclCd=S9J02&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false,
-    "previousIds": []
-  },
-  {
-    "id": "smtech-vos63d",
+    "id": "smtech-mkvbtd",
     "itemType": "gov",
     "title": "2027년 신성장 분야 혁신기업 육성 \"신안보 분야\" 참여기업 모집공고",
     "publishedAt": "2026-12-07T00:00:00.000Z",
@@ -2220,13 +2448,48 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=LFnEMOFavoc5QH07rvraKYa2vmpEvlSTVU575qaxf6EDhsxOjA0agA53TFKav6Sm.smwas1_servlet_engine3?buclYy=&ancmId=S02885&buclCd=S9J01&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=bwsMRvYcfTvCpAygmNOlXDvjTTBdcj93Vsz5X11gL8boWFa3j81Zsrri1bLLTmVU.smwas4_servlet_engine4?buclYy=&ancmId=S02885&buclCd=S9J01&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
         "kind": "canonical"
       }
     ],
     "read": false,
     "starred": false,
-    "previousIds": []
+    "previousIds": [
+      "smtech-vos63d"
+    ]
+  },
+  {
+    "id": "smtech-oe45zk",
+    "itemType": "gov",
+    "title": "2027년 신성장 분야 혁신기업 육성 \"신약개발\" 참여기업 모집공고",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "gov": {
+      "stage": "recruitment",
+      "agency": "SMTECH",
+      "programIds": [],
+      "topics": [],
+      "eligibilityEvidence": []
+    },
+    "sourceName": "smtech",
+    "tier": "T3",
+    "priority": "P2",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=bwsMRvYcfTvCpAygmNOlXDvjTTBdcj93Vsz5X11gL8boWFa3j81Zsrri1bLLTmVU.smwas4_servlet_engine4?buclYy=&ancmId=S02887&buclCd=S9J02&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": [
+      "smtech-fa7bpk"
+    ]
   },
   {
     "id": "motie-hjmpxh",
@@ -2311,7 +2574,7 @@
     "previousIds": []
   },
   {
-    "id": "motie-c1uwx2",
+    "id": "motie-ohrzz9",
     "itemType": "gov",
     "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고",
     "publishedAt": "2026-12-03",
@@ -2353,19 +2616,19 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71457/view",
+        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71457/view",
         "kind": "canonical"
       },
       {
         "label": "공식 대체 원문",
-        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71457/view",
+        "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71457/view",
         "kind": "mirror"
       }
     ],
     "read": false,
     "starred": false,
     "previousIds": [
-      "motie-ohrzz9",
+      "motie-c1uwx2",
       "motie-31gwho"
     ]
   },
@@ -3086,7 +3349,7 @@
     "previousIds": []
   },
   {
-    "id": "smtech-s3x3kt",
+    "id": "smtech-j009at",
     "itemType": "gov",
     "title": "TIPA ValueUP 프로그램 20기 참여기업 모집 공고",
     "publishedAt": "2026-11-17T00:00:00.000Z",
@@ -3108,13 +3371,14 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=LFnEMOFavoc5QH07rvraKYa2vmpEvlSTVU575qaxf6EDhsxOjA0agA53TFKav6Sm.smwas1_servlet_engine3?buclYy=&ancmId=S02884&buclCd=S9141&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=bwsMRvYcfTvCpAygmNOlXDvjTTBdcj93Vsz5X11gL8boWFa3j81Zsrri1bLLTmVU.smwas4_servlet_engine4?buclYy=&ancmId=S02884&buclCd=S9141&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
         "kind": "canonical"
       }
     ],
     "read": false,
     "starred": false,
     "previousIds": [
+      "smtech-s3x3kt",
       "smtech-j2s7tw"
     ]
   },
@@ -4350,7 +4614,7 @@
     ]
   },
   {
-    "id": "smtech-mq5pbv",
+    "id": "smtech-dm8v1v",
     "itemType": "gov",
     "title": "2026년 중소기업기술개발지원사업 모의평가 프로그램 접수 공고",
     "publishedAt": "2026-10-19T00:00:00.000Z",
@@ -4372,13 +4636,14 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=LFnEMOFavoc5QH07rvraKYa2vmpEvlSTVU575qaxf6EDhsxOjA0agA53TFKav6Sm.smwas1_servlet_engine3?buclYy=&ancmId=S02882&buclCd=S9I01&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=bwsMRvYcfTvCpAygmNOlXDvjTTBdcj93Vsz5X11gL8boWFa3j81Zsrri1bLLTmVU.smwas4_servlet_engine4?buclYy=&ancmId=S02882&buclCd=S9I01&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
         "kind": "canonical"
       }
     ],
     "read": false,
     "starred": false,
     "previousIds": [
+      "smtech-mq5pbv",
       "smtech-ogjm2u"
     ]
   },
@@ -4438,9 +4703,9 @@
         "roboticsResearch"
       ],
       "eligibilityEvidence": [
-        "□ 대기업 □ 중견기업 □ 중소기업 □ 개인사업자 □ 기타( )",
         "및 지원금 회수 등의 불이익 조치에 동의하십니까? [ ] 아니오",
-        "및 지원금 회수 등의 불이익 조치에 동의하십니까?"
+        "및 지원금 회수 등의 불이익 조치에 동의하십니까?",
+        "□ 대기업 □ 중견기업 □ 중소기업 □ 개인사업자 □ 기타( )"
       ]
     },
     "sourceName": "motie",
@@ -4470,7 +4735,7 @@
     ]
   },
   {
-    "id": "smtech-nzhkpx",
+    "id": "smtech-x3eezx",
     "itemType": "gov",
     "title": "2026년 제7차 중소기업 R&D 전담은행 투자지원 추천기업(기술사업화 패키지 및 TIPA ValueUP) 모집 공고",
     "publishedAt": "2026-10-14T00:00:00.000Z",
@@ -4492,13 +4757,14 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=LFnEMOFavoc5QH07rvraKYa2vmpEvlSTVU575qaxf6EDhsxOjA0agA53TFKav6Sm.smwas1_servlet_engine3?buclYy=&ancmId=S02883&buclCd=S9171&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=bwsMRvYcfTvCpAygmNOlXDvjTTBdcj93Vsz5X11gL8boWFa3j81Zsrri1bLLTmVU.smwas4_servlet_engine4?buclYy=&ancmId=S02883&buclCd=S9171&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
         "kind": "canonical"
       }
     ],
     "read": false,
     "starred": false,
     "previousIds": [
+      "smtech-nzhkpx",
       "smtech-52u5i"
     ]
   },
@@ -4606,7 +4872,7 @@
     "previousIds": []
   },
   {
-    "id": "motie-r56cjm",
+    "id": "motie-vg0mdb",
     "itemType": "gov",
     "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 공고 (공정·응용 솔루션 AX R&D, 응용 제품 AX R&D)",
     "publishedAt": "2026-10-13",
@@ -4649,19 +4915,19 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71365/view",
+        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71365/view",
         "kind": "canonical"
       },
       {
         "label": "공식 대체 원문",
-        "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71365/view",
+        "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71365/view",
         "kind": "mirror"
       }
     ],
     "read": false,
     "starred": false,
     "previousIds": [
-      "motie-vg0mdb"
+      "motie-r56cjm"
     ]
   },
   {
@@ -4691,6 +4957,48 @@
       {
         "label": "원문",
         "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024397",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "mss-s9xwjy",
+    "itemType": "gov",
+    "title": "2026년 납품대금 연동 우수기업 포상 모집 수정공고(연장)",
+    "publishedAt": "2026-10-08",
+    "gov": {
+      "stage": "recruitment",
+      "agency": "중소벤처기업부",
+      "noticeNumber": "2026-582",
+      "cancelled": false,
+      "revision": false,
+      "programIds": [],
+      "topics": [
+        "factory"
+      ],
+      "eligibilityEvidence": [
+        "②중견기업/그 밖의 공공기관 : 1.5배, ③중소기업/지방공공기관 : 2배",
+        "∙(상생협약 참여) 플라스틱 업계 – 수요 대‧중견기업 간",
+        "②중견기업/그 밖의 공공기관 : 1.5배, ③중소기업/지방공공기관 : 2배 - 5 -",
+        "※ (가중치 부여) ①대기업집단/공기업형 공공기관 : 1배, ②중견기업/그 밖의 공공기관 : 1.5배, ③중소기업/지방공공기관 : 2배",
+        "∙(상생협약 참여) 플라스틱 업계 – 수요 대‧중견기업 간 상생협약(26.4.9) 참여한 경우"
+      ]
+    },
+    "sourceName": "mss",
+    "tier": "T3",
+    "priority": "P1",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1071647&cbIdx=310&parentSeq=1071647",
         "kind": "canonical"
       }
     ],
@@ -4825,7 +5133,7 @@
     "previousIds": []
   },
   {
-    "id": "smtech-4us4qh",
+    "id": "smtech-33lzg1",
     "itemType": "gov",
     "title": "2026년 중소기업 연구인력지원사업(파견) 11월 공고",
     "publishedAt": "2026-10-01T00:00:00.000Z",
@@ -4847,16 +5155,18 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=LFnEMOFavoc5QH07rvraKYa2vmpEvlSTVU575qaxf6EDhsxOjA0agA53TFKav6Sm.smwas1_servlet_engine3?buclYy=&ancmId=S02847&buclCd=S6041&dtlAncmSn=11&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=bwsMRvYcfTvCpAygmNOlXDvjTTBdcj93Vsz5X11gL8boWFa3j81Zsrri1bLLTmVU.smwas4_servlet_engine4?buclYy=&ancmId=S02847&buclCd=S6041&dtlAncmSn=11&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
         "kind": "canonical"
       }
     ],
     "read": false,
     "starred": false,
-    "previousIds": []
+    "previousIds": [
+      "smtech-4us4qh"
+    ]
   },
   {
-    "id": "smtech-mrsrs8",
+    "id": "smtech-oiyx2o",
     "itemType": "gov",
     "title": "2026년 중소기업 연구인력지원사업(파견) 12월 공고",
     "publishedAt": "2026-10-01T00:00:00.000Z",
@@ -4878,18 +5188,19 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=LFnEMOFavoc5QH07rvraKYa2vmpEvlSTVU575qaxf6EDhsxOjA0agA53TFKav6Sm.smwas1_servlet_engine3?buclYy=&ancmId=S02847&buclCd=S6041&dtlAncmSn=12&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=bwsMRvYcfTvCpAygmNOlXDvjTTBdcj93Vsz5X11gL8boWFa3j81Zsrri1bLLTmVU.smwas4_servlet_engine4?buclYy=&ancmId=S02847&buclCd=S6041&dtlAncmSn=12&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
         "kind": "canonical"
       }
     ],
     "read": false,
     "starred": false,
     "previousIds": [
+      "smtech-mrsrs8",
       "smtech-jdqyd3"
     ]
   },
   {
-    "id": "smtech-whd196",
+    "id": "smtech-uq6vyq",
     "itemType": "gov",
     "title": "2026년 중소기업 연구인력지원사업(파견) 10월 공고",
     "publishedAt": "2026-10-01T00:00:00.000Z",
@@ -4911,13 +5222,15 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=LFnEMOFavoc5QH07rvraKYa2vmpEvlSTVU575qaxf6EDhsxOjA0agA53TFKav6Sm.smwas1_servlet_engine3?buclYy=&ancmId=S02847&buclCd=S6041&dtlAncmSn=10&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=bwsMRvYcfTvCpAygmNOlXDvjTTBdcj93Vsz5X11gL8boWFa3j81Zsrri1bLLTmVU.smwas4_servlet_engine4?buclYy=&ancmId=S02847&buclCd=S6041&dtlAncmSn=10&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
         "kind": "canonical"
       }
     ],
     "read": false,
     "starred": false,
-    "previousIds": []
+    "previousIds": [
+      "smtech-whd196"
+    ]
   },
   {
     "id": "bizinfo-x92b1d",
@@ -5124,6 +5437,44 @@
     "previousIds": []
   },
   {
+    "id": "msit-azh0ho",
+    "itemType": "gov",
+    "title": "2026년 3차 국민생활안전 긴급대응연구(2단계) 기술개발 및 실증 신규과제 선정결과 공고",
+    "publishedAt": "2026-09-30",
+    "gov": {
+      "stage": "policy",
+      "agency": "과학기술정보통신부",
+      "noticeNumber": "2026-0987",
+      "cancelled": false,
+      "revision": false,
+      "programIds": [],
+      "topics": [
+        "roboticsResearch"
+      ],
+      "eligibilityEvidence": [
+        "주관연구개발기관명"
+      ]
+    },
+    "sourceName": "msit",
+    "tier": "T3",
+    "priority": "P1",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&mId=311&mPid=121&bbsSeqNo=100&nttSeqNo=3186885",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
     "id": "smart_factory-gw8ah5",
     "itemType": "gov",
     "title": "2026년 대중소 상생형(고도화) 포스코 도입기업 모집공고(중소기업중앙회)",
@@ -5267,6 +5618,57 @@
       {
         "label": "원문",
         "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1071418&cbIdx=310&parentSeq=1071418",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
+    "id": "mss-jxt5nm",
+    "itemType": "gov",
+    "title": "2026년 4분기 협업기업 신청 공고",
+    "publishedAt": "2026-09-22",
+    "gov": {
+      "stage": "recruitment",
+      "agency": "중소벤처기업부",
+      "opensAt": "2026-09-21",
+      "noticeNumber": "2026-560",
+      "cancelled": false,
+      "revision": false,
+      "programIds": [],
+      "topics": [
+        "factory"
+      ],
+      "eligibilityEvidence": [
+        "- 「중견기업 성장촉진 및 경쟁력 강화에 관한 특별법」 제2조제1호에 따른 중견기업",
+        "⑭ 중진공 정책자금 누적 지원금액이 운전자금 기준으로 25억원을 초과하는 기업은 운전자금 지원 제외",
+        "⑭ 중진공 정책자금 누적 지원금액이 운전자금 기준으로 25억원을 초",
+        "* 주5) 평가방법은 ①공인 시험․인증기관, ②외부기관 의뢰, ③수요기업 평가 중 하나를 기재하되, ①∼③이 모두 불가 (단계별로 구분하여 기술개발내용 서술)",
+        "( 기업명 자체 정부지원금 자체 정부지원금 자체 정부지원금",
+        "정부지원금 자금 자금 자금",
+        "기타 지원금 (C)*",
+        "* 비율은 정부지원금/총사업비 계",
+        "구 분 규 모 정부지원금",
+        "협업자금융자 기타 지원금",
+        "* 주5) 평가방법은 ①공인시험․인증기관, ②외부기관의뢰, ③수요기업평가중하나를기재하되, ①∼③이모두불가",
+        "정부지원금"
+      ]
+    },
+    "deadlineAt": "2026-10-06",
+    "sourceName": "mss",
+    "tier": "T3",
+    "priority": "P1",
+    "score": 25,
+    "matchedKeywords": [
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1071373&cbIdx=310&parentSeq=1071373",
         "kind": "canonical"
       }
     ],
@@ -8559,11 +8961,11 @@
       "agency": "산업통상부",
       "cancelled": false,
       "revision": false,
-      "eligibilityEvidence": [],
       "programIds": [],
       "topics": [
         "roboticsResearch"
-      ]
+      ],
+      "eligibilityEvidence": []
     },
     "sourceName": "motie_policy",
     "tier": "T3",
@@ -9304,7 +9706,7 @@
     "previousIds": []
   },
   {
-    "id": "smtech-bax1cu",
+    "id": "smtech-ketvmu",
     "itemType": "gov",
     "title": "2026년도 제2차 한국무역보험공사 연계 수출지원프로그램 시행계획 안내",
     "publishedAt": "2026-10-01T00:00:00.000Z",
@@ -9324,13 +9726,14 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=LFnEMOFavoc5QH07rvraKYa2vmpEvlSTVU575qaxf6EDhsxOjA0agA53TFKav6Sm.smwas1_servlet_engine3?buclYy=&ancmId=S02881&buclCd=S9121&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
+        "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do;jsessionid=bwsMRvYcfTvCpAygmNOlXDvjTTBdcj93Vsz5X11gL8boWFa3j81Zsrri1bLLTmVU.smwas4_servlet_engine4?buclYy=&ancmId=S02881&buclCd=S9121&dtlAncmSn=1&schdSe=MO5005&aplySn=1&searchCondition=&searchKeyword=&pageIndex=1",
         "kind": "canonical"
       }
     ],
     "read": false,
     "starred": false,
     "previousIds": [
+      "smtech-bax1cu",
       "smtech-cjhp7l"
     ]
   },
@@ -11984,6 +12387,43 @@
     "previousIds": []
   },
   {
+    "id": "keit_itech-3mfcpl",
+    "itemType": "gov",
+    "title": "2027년 디자인산업기술개발사업 신규 기획과제 인터넷공시",
+    "publishedAt": "2026-12-14",
+    "gov": {
+      "stage": "preview",
+      "agency": "한국산업기술기획평가원",
+      "opensAt": "2026-12-14T09:00:00+09:00",
+      "cancelled": false,
+      "revision": false,
+      "programIds": [],
+      "topics": [
+        "roboticsResearch"
+      ],
+      "eligibilityEvidence": []
+    },
+    "deadlineAt": "2026-12-20T18:00:00+09:00",
+    "sourceName": "keit_itech",
+    "tier": "T3",
+    "priority": "P1",
+    "score": -15,
+    "matchedKeywords": [
+      "주가IR(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveRndPlnnDtlView.do?prgmId=XPG201010000&sbjtPlnnAncmId=001038",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false,
+    "previousIds": []
+  },
+  {
     "id": "keit_itech-3mfcpi",
     "itemType": "gov",
     "title": "2027년 소재부품기술개발사업 신규기획과제(1차) 인터넷 공시 및 공청회",
@@ -12656,7 +13096,8 @@
         "roboticsResearch"
       ],
       "eligibilityEvidence": [
-        "※ M.AX 지원센터 : 기업의 AI 도입을 위한 상담, 수요기업-AI 공급기업 매칭, 교육, 컨설팅, 사업화 기획, 우수사례 확산 등을 지원하는 협력지원센터"
+        "※ M.AX 지원센터 : 기업의 AI 도입을 위한 상담, 수요기업-AI 공급기업 매칭, 교육, 컨설팅, 사업화 기획, 우수사례 확산 등을 지원하는 협력지원센터",
+        "※ M.AX 지원센터 : 기업의 AI 도입을 위한 상담, 수요기업-AI 공급기업 매칭, 교육,"
       ]
     },
     "sourceName": "motie_policy",
@@ -12799,8 +13240,8 @@
       "revision": false,
       "programIds": [],
       "topics": [
-        "factory",
-        "roboticsResearch"
+        "roboticsResearch",
+        "factory"
       ],
       "eligibilityEvidence": [
         "ㅇ 중소·중견기업 대상 年 1천대 이상 로봇 도입 지원 (50% 보조, 산업·중기부)",
@@ -12949,88 +13390,51 @@
     ]
   },
   {
-    "id": "naver_news-re2j93",
+    "id": "naver_news-hesbzh",
     "itemType": "news",
-    "title": "[CEO인사이트] 삼성·SK는 반도체, 현대차·LG는 로봇…4대 그룹 미래 투...",
-    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "title": "최재원 SK 부회장, 6.2조 실탄 들고 내년 CES서 숨은 보석 찾는다",
+    "publishedAt": "2026-12-14T08:32:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
-    "score": 95,
+    "score": 115,
     "matchedKeywords": [
       "피지컬AI직접",
       "로봇+제조",
       "기업+생산",
-      "정부지원",
-      "비관련지역(감점)"
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2",
+      "크로스소스+4"
     ],
     "matchedCompanies": [],
     "links": [
       {
         "label": "원문",
-        "url": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005983239",
+        "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261307",
         "kind": "canonical"
       }
     ],
     "relatedArticles": [
       {
-        "title": "현대차, 협력사 미래차 전환 지원에 8조 5천억 투입",
-        "url": "https://www.handmk.com/news/articleView.html?idxno=46021",
-        "sourceName": "naver_news"
+        "title": "Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search",
+        "url": "https://arxiv.org/abs/2612.17692",
+        "sourceName": "arxiv_cs_ai"
       },
       {
-        "title": "현대차·기아에 적용한 E8 '넥시스', 방산·원자력 AI 시장 공략",
-        "url": "https://www.popcornnews.net/news/articleView.html?idxno=143998",
-        "sourceName": "naver_news"
+        "title": "Beyond Task Success in Language-Conditioned Robotics",
+        "url": "https://arxiv.org/abs/2612.18169",
+        "sourceName": "arxiv_cs_ai"
       }
     ],
     "read": false,
     "starred": false
   },
   {
-    "id": "naver_news-6qjhnu",
+    "id": "naver_news-xou4sj",
     "itemType": "news",
-    "title": "자동차 넘어 반도체·물류까지…현대차그룹, 로봇 사업 수익화 공략 [휴...",
-    "publishedAt": "2026-12-13T20:02:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 95,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조",
-      "기업+생산",
-      "정부지원",
-      "비관련지역(감점)"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.etoday.co.kr/news/view/2659828",
-        "kind": "canonical"
-      }
-    ],
-    "relatedArticles": [
-      {
-        "title": "현대차그룹, 8조5000억원 규모 상생협력 추진…협력사 미래차·AX 전환 돕...",
-        "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411113",
-        "sourceName": "naver_news"
-      },
-      {
-        "title": "현대차그룹, 울산 미래차 전환 힘싣는다",
-        "url": "https://www.ujeil.com/news/articleView.html?idxno=396856",
-        "sourceName": "naver_news"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-fxzwy9",
-    "itemType": "news",
-    "title": "ARM연구소, 美 방위산업 리쇼어링 노력에 로봇·피지컬AI 도입",
-    "publishedAt": "2026-12-13T14:16:00.000Z",
+    "title": "[마켓 24시] 애드바이오텍, 카자흐스탄 세제 혜택 기반 K뷰티 유통 강화...",
+    "publishedAt": "2026-12-14T08:06:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -13039,13 +13443,13 @@
       "피지컬AI직접",
       "로봇+제조",
       "정부지원",
-      "크로스소스+2"
+      "화장품제조"
     ],
     "matchedCompanies": [],
     "links": [
       {
         "label": "원문",
-        "url": "https://www.irobotnews.com/news/articleView.html?idxno=50079",
+        "url": "https://news.dealsitetv.com/articles/180027",
         "kind": "canonical"
       }
     ],
@@ -13079,62 +13483,37 @@
     "starred": false
   },
   {
-    "id": "naver_news-1be6h5",
+    "id": "naver_news-pcq7fd",
     "itemType": "news",
-    "title": "[식품] CJ제일제당 'M.AX 얼라이언스' 참여·식품 제조용 피지컬 AI 기술...",
-    "publishedAt": "2026-12-13T12:34:00.000Z",
+    "title": "LG전자, 로봇 AI 안전인증 'UL 3115' 획득…글로벌 로봇업계 첫 사례",
+    "publishedAt": "2026-12-14T07:34:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
     "score": 85,
     "matchedKeywords": [
       "피지컬AI직접",
-      "정부지원",
-      "M.AX"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2407318",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-gpb2ta",
-    "itemType": "news",
-    "title": "LG전자, 글로벌 로봇 기업 최초 '피지컬 AI' 안전 인증…상용화 속도 낸...",
-    "publishedAt": "2026-12-14T01:02:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 75,
-    "matchedKeywords": [
-      "피지컬AI직접",
       "로봇+제조",
-      "정부지원",
-      "기업+생산"
+      "기업+생산",
+      "크로스소스+2"
     ],
     "matchedCompanies": [],
     "links": [
       {
         "label": "원문",
-        "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91407",
+        "url": "https://www.thepowernews.co.kr/view.php?ud=202612141633146428de3f0aa1be_7",
         "kind": "canonical"
       }
     ],
     "relatedArticles": [
       {
-        "title": "LG전자, 로봇 AI 첫 국제 안전인증…“상용화 문턱 넘었다”",
-        "url": "https://www.ekn.kr/web/view.php?key=20261214023102796",
+        "title": "하루 만에 3.5% 뛰었다…LG전자 주가 끌어올린 뜻밖의 소식",
+        "url": "https://www.wikitree.co.kr/articles/1183095",
         "sourceName": "naver_news"
       },
       {
-        "title": "LG전자, 피지컬 AI 기술 글로벌 안전 인증 취득",
-        "url": "https://www.donga.com/news/Economy/article/all/20261214/135194143/1",
+        "title": "LG전자, 피지컬 AI 안전 인증 세계 최초 획득… 로봇 상용화 속도",
+        "url": "https://www.biztribune.co.kr/news/articleView.html?idxno=364337",
         "sourceName": "naver_news"
       }
     ],
@@ -13142,10 +13521,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-ezqt76",
+    "id": "naver_news-t7m8qp",
     "itemType": "news",
-    "title": "크라우드웍스, 전주 피지컬AI 간담회서 데이터 플라이휠 시연",
-    "publishedAt": "2026-12-14T01:44:00.000Z",
+    "title": "크라우드웍스, 전주서 피지컬 AI 특화 데이터 플라이휠 시연",
+    "publishedAt": "2026-12-14T09:25:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -13159,7 +13538,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=893605",
+        "url": "https://www.etnews.com/20261214000489",
         "kind": "canonical"
       }
     ],
@@ -13167,10 +13546,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-m4ct4n",
+    "id": "naver_news-363qfi",
     "itemType": "news",
-    "title": "디자이노블, 포스텍 근전도 동작 인식 기술 이전받아… 피지컬 AI 기반 ...",
-    "publishedAt": "2026-12-12T03:22:00.000Z",
+    "title": "크라우드웍스, ‘데이터 플라이휠’ 시연",
+    "publishedAt": "2026-12-14T08:02:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -13184,40 +13563,97 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.fashionbiz.co.kr/article/231825",
+        "url": "https://byline.network/?p=9004111222631894",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-uopepl",
+    "itemType": "news",
+    "title": "폴라리스그룹, 삼성동 시대 개막…계열사 AX 역량 결집",
+    "publishedAt": "2026-12-14T06:39:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 75,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조",
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://zdnet.co.kr/view?no=20261214153828",
+        "kind": "canonical"
+      }
+    ],
+    "relatedArticles": [
+      {
+        "title": "폴라리스그룹, 삼성동 시대 개막…'폴라리스서클'서 AX 역량 결집",
+        "url": "https://www.mt.co.kr/stock/2026/12/14/2026121415274547490",
+        "sourceName": "naver_news"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-gpb2qw",
+    "itemType": "news",
+    "title": "크라우드웍스, 전주 피지컬AI 기업 간담회서 '데이터 플라이휠' 시연",
+    "publishedAt": "2026-12-14T06:06:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 75,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조",
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91430",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-27p296",
+    "itemType": "news",
+    "title": "디자이노블, 포스텍 근전도 동작 인식 기술 이전받아… 피지컬 AI 기반 ...",
+    "publishedAt": "2026-12-14T00:01:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 75,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조",
+      "정부지원"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.etnews.com/20261211000351",
         "kind": "canonical"
       }
     ],
     "relatedArticles": [
       {
         "title": "디자이노블, 포스텍 근전도 동작 인식 기술 이전받아… 피지컬 AI 기반 ...",
-        "url": "https://www.etnews.com/20261211000351",
+        "url": "https://www.fashionbiz.co.kr/article/231825",
         "sourceName": "naver_news"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-76irdq",
-    "itemType": "news",
-    "title": "크라우드웍스, 로봇의 실패를 학습 데이터로…전주서 피지컬AI ‘데이터...",
-    "publishedAt": "2026-12-13T23:10:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 75,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조",
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.venturesquare.net/1136803",
-        "kind": "canonical"
       }
     ],
     "read": false,
@@ -13274,10 +13710,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-a3xmi",
+    "id": "naver_news-v3ohxk",
     "itemType": "news",
-    "title": "[산업보고서] AI 활용 기업 58%·에이전트 전면 도입 8%…2027년 폐쇄망 ...",
-    "publishedAt": "2026-12-14T00:54:00.000Z",
+    "title": "“2m 넘는 높이 선반작업도 척척”…로봇 기대감 커지는 CES",
+    "publishedAt": "2026-12-14T08:35:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -13291,7 +13727,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://theviewers.co.kr/View.aspx?No=4356562",
+        "url": "https://www.mk.co.kr/article/12233891",
         "kind": "canonical"
       }
     ],
@@ -13299,10 +13735,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-bf5n1h",
+    "id": "naver_news-kl3vuk",
     "itemType": "news",
-    "title": "[더벨][thebell desk]  이봐, 해봤어?  정주영의 질문, 정의선의 정면돌파",
-    "publishedAt": "2026-12-13T22:52:00.000Z",
+    "title": "삼성 파운드리 ‘8나노 승부수’…로봇칩 정조준",
+    "publishedAt": "2026-12-14T07:24:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -13316,7 +13752,32 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612091742192120103467",
+        "url": "https://www.newstomato.com/ReadNews.aspx?no=1324063&inflow=N",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-lby80x",
+    "itemType": "news",
+    "title": "'세계 최초' 6G 시대 전환 속도전…차세대 통신 주도권 누가 잡나",
+    "publishedAt": "2026-12-14T08:16:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 70,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조",
+      "기업+생산"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.srtimes.kr/news/articleView.html?idxno=220297",
         "kind": "canonical"
       }
     ],
@@ -13355,31 +13816,6 @@
         "title": "현대차그룹, '8조5천억 상생 드라이브'…미래차·AI 전환에 협력사 총결...",
         "url": "https://www.newsroad.co.kr/news/articleView.html?idxno=69391",
         "sourceName": "naver_news"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-y5pz17",
-    "itemType": "news",
-    "title": "삼성전자·SK하이닉스부터 현대차·LG·두산까지…엔비디아, 한국 산업계...",
-    "publishedAt": "2026-12-10T06:02:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 70,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조",
-      "기업+생산"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.joongangenews.com/news/articleView.html?idxno=570284",
-        "kind": "canonical"
       }
     ],
     "read": false,
@@ -13452,218 +13888,6 @@
     "starred": false
   },
   {
-    "id": "naver_news-fxzwzr",
-    "itemType": "news",
-    "title": "브릴스, 카타르 제조 AI 전환 시장 공략… 현지 제조업체와 자동화 협력...",
-    "publishedAt": "2026-12-14T01:42:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 65,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조",
-      "크로스소스+2"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.irobotnews.com/news/articleView.html?idxno=50091",
-        "kind": "canonical"
-      }
-    ],
-    "relatedArticles": [
-      {
-        "title": "브릴스, 카타르 제조 AI 시장 공략…중동 로봇 사업 확대",
-        "url": "https://www.hellot.net/news/article.html?no=117127",
-        "sourceName": "naver_news"
-      },
-      {
-        "title": "브릴스, 카타르 제조 AI 전환 시장 공략…중동 로봇 사업 확대",
-        "url": "https://www.newspim.com/news/view/20261214000099",
-        "sourceName": "naver_news"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-fxzwzt",
-    "itemType": "news",
-    "title": "휴머노이드 로봇 50년 기술 진화…보행에서 피지컬 AI 시대로",
-    "publishedAt": "2026-12-14T01:26:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 65,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조",
-      "크로스소스+2"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.irobotnews.com/news/articleView.html?idxno=50093",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-fxzwz3",
-    "itemType": "news",
-    "title": "日 후지쯔, 다중 로봇 통합 운영하는 '피지컬 AI 플랫폼' 개발",
-    "publishedAt": "2026-12-14T00:00:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 65,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조",
-      "크로스소스+2"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.irobotnews.com/news/articleView.html?idxno=50088",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-fxzwz2",
-    "itemType": "news",
-    "title": "가트너  2027년 글로벌 스마트 로봇 시장 540억 달러…전년대비 28.6% 성...",
-    "publishedAt": "2026-12-13T23:54:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 65,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조",
-      "크로스소스+2"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.irobotnews.com/news/articleView.html?idxno=50087",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-fxzwz0",
-    "itemType": "news",
-    "title": "美 테라다인 로보틱스, 中 두봇 상대 협동로봇 특허소송 제기",
-    "publishedAt": "2026-12-13T15:32:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 65,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조",
-      "크로스소스+2"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.irobotnews.com/news/articleView.html?idxno=50085",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-fxzwy7",
-    "itemType": "news",
-    "title": "美 버로, 애그테크 로봇 일변도 탈피",
-    "publishedAt": "2026-12-13T13:56:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 65,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조",
-      "크로스소스+2"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.irobotnews.com/news/articleView.html?idxno=50077",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-fxzwy6",
-    "itemType": "news",
-    "title": "美 노블 머신즈, 차세대 산업현장용 범용 로봇 '모비' 공개",
-    "publishedAt": "2026-12-13T13:50:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 65,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조",
-      "크로스소스+2"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.irobotnews.com/news/articleView.html?idxno=50076",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-fxzwy5",
-    "itemType": "news",
-    "title": "美 텐서, 베트남 빈패스트 공장서 엔비디아 기반 자율차 생산개시",
-    "publishedAt": "2026-12-13T13:44:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 65,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조",
-      "크로스소스+2"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.irobotnews.com/news/articleView.html?idxno=50075",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
     "id": "naver_news-wdazky",
     "itemType": "news",
     "title": "[헬로즈업] “휴머노이드 쇼는 끝났다”… 2027년 스마트팩토리 바꿀 ‘...",
@@ -13714,6 +13938,31 @@
       {
         "label": "원문",
         "url": "https://www.newspim.com/news/view/20261208000531",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-m9sc83",
+    "itemType": "news",
+    "title": "산업부, 판교서 '제5차 M.AX 지역 확산 컨퍼런스' 개최…제조·AI·VC 한자...",
+    "publishedAt": "2026-12-14T02:02:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T2",
+    "priority": "P1",
+    "score": 65,
+    "matchedKeywords": [
+      "정부지원",
+      "M.AX",
+      "경기도"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.dailian.co.kr/news/view/1726913?sc=Naver",
         "kind": "canonical"
       }
     ],
@@ -13822,31 +14071,6 @@
     "starred": false
   },
   {
-    "id": "naver_news-dtkino",
-    "itemType": "news",
-    "title": "마더스제약·인터엑스 등 4곳 청약…엔키화이트햇 상장[증시캘린더]",
-    "publishedAt": "2026-12-06T00:02:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T2",
-    "priority": "P1",
-    "score": 60,
-    "matchedKeywords": [
-      "로봇+제조",
-      "정부지원",
-      "화장품제조"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.edaily.co.kr/News/Read?newsId=01210326645675896&mediaCodeNo=257",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
     "id": "google_news_physicalai-r3dnyp",
     "itemType": "news",
     "title": "스마트팩토리 넘어 공정 예측·피지컬AI 공장 구현…CJ제일제당, 민관 합동 ‘M.AX 얼라이언스’ 합류 - 더페어",
@@ -13871,10 +14095,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-ezqt71",
+    "id": "naver_news-l47i4t",
     "itemType": "news",
-    "title": "딥파인, K-DEX 2026서 산업 AI 솔루션 DAO 선보여",
-    "publishedAt": "2026-12-14T01:42:00.000Z",
+    "title": "삼성증권, AI 기업 제논 IPO 주관…공모주 청약 진행",
+    "publishedAt": "2026-12-14T08:10:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -13887,25 +14111,18 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=893600",
+        "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=242838",
         "kind": "canonical"
-      }
-    ],
-    "relatedArticles": [
-      {
-        "title": "딥파인, K-DEX 2026서 산업 AI 솔루션 'DAO' 공개…방산·MRO 시장 공략",
-        "url": "https://www.public25.com/news/articleView.html?idxno=60187",
-        "sourceName": "naver_news"
       }
     ],
     "read": false,
     "starred": false
   },
   {
-    "id": "naver_news-pd8807",
+    "id": "naver_news-rqb783",
     "itemType": "news",
-    "title": "조이팩토리, 중기부 ‘스마트제조기술전문기업’ 지정… 스마트공장 구...",
-    "publishedAt": "2026-12-14T00:06:00.000Z",
+    "title": "[비전 동서남북] 인천 물류 AX·글로벌 AI 허브, 선언을 넘어 현장으로",
+    "publishedAt": "2026-12-14T08:00:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -13918,7 +14135,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.dt.co.kr/article/12100420",
+        "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339331",
         "kind": "canonical"
       }
     ],
@@ -13926,10 +14143,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-h4md2q",
+    "id": "naver_news-ezquq8",
     "itemType": "news",
-    "title": "제논, 공모가 8000원 확정…연내 코스닥 입성 추진",
-    "publishedAt": "2026-12-14T00:00:00.000Z",
+    "title": "심플랫폼, 최대주주 측 자사주 장내매수… 지분율 37.74%",
+    "publishedAt": "2026-12-14T06:50:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -13942,7 +14159,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411121",
+        "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=893823",
         "kind": "canonical"
       }
     ],
@@ -13950,34 +14167,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-ib7blc",
+    "id": "naver_news-pyusex",
     "itemType": "news",
-    "title": "[사설] 중소기업 AI 소외 심각, 방치하면 격차 더 벌어질 것",
-    "publishedAt": "2026-12-13T10:21:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 55,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "정부지원"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.fnnews.com/news/202612131919204495",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-gm0uht",
-    "itemType": "news",
-    "title": "LG전자서 독립한 스펙트라브레인, 네이버·메가존 업고 사업 확장",
-    "publishedAt": "2026-12-10T07:36:00.000Z",
+    "title": "[코스닥 외국인] 알테오젠·디앤디파마텍 담았다…로보티즈는 폭풍매도",
+    "publishedAt": "2026-12-14T07:02:00.000Z",
     "sourceName": "naver_news",
     "tier": "T1",
     "priority": "P0",
@@ -13985,21 +14178,39 @@
     "matchedKeywords": [
       "로봇+제조",
       "기업+생산",
-      "크로스소스+2"
+      "화장품제조"
     ],
     "matchedCompanies": [],
     "links": [
       {
         "label": "원문",
-        "url": "https://www.newsway.co.kr/news/view?ud=2026121015495021545",
+        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513923",
         "kind": "canonical"
       }
     ],
-    "relatedArticles": [
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-l73u97",
+    "itemType": "news",
+    "title": "중국 찾은 中企 2세 경영인들, 로봇기업·화장품기업 탐방",
+    "publishedAt": "2026-12-14T02:32:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T2",
+    "priority": "P1",
+    "score": 55,
+    "matchedKeywords": [
+      "로봇+제조",
+      "기업+생산",
+      "화장품제조"
+    ],
+    "matchedCompanies": [],
+    "links": [
       {
-        "title": "[코리아 테크 페스티벌] 가전 대신 '제조 솔루션' 꺼냈다…LG전자 스마트팩토리 승부수 - 파이낸셜포스트",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zZUhVSlNHS0lNOUZvZ29hc3JOUlZhOHZ0MWRBMnJqSmhPMmNWaTZYOE9GNU0wTmJtdUp1ajh1WGd3dHZFVTlxeWw0NklZMHI2VkZvUWx2ZXhWX1o3T1RCdFg2TElBQnl5SHNQdlpzUWJ1Rl9D?oc=5",
-        "sourceName": "google_news_physicalai"
+        "label": "원문",
+        "url": "https://www.kbiznews.co.kr/news/articleView.html?idxno=200044",
+        "kind": "canonical"
       }
     ],
     "read": false,
@@ -14156,86 +14367,23 @@
     "starred": false
   },
   {
-    "id": "naver_news-xk4sqx",
+    "id": "naver_news-7qj8cl",
     "itemType": "news",
-    "title": "중기 2세 경영인들, 中 로봇기업·코스맥스 방문...로봇 기술 살피고 기...",
-    "publishedAt": "2026-12-06T05:36:00.000Z",
+    "title": "공장 AI 도입하니 생산성 37% 늘고 비용·불량 감소…'풀스택 AI 팩토리...",
+    "publishedAt": "2026-12-14T02:00:00.000Z",
     "sourceName": "naver_news",
     "tier": "T2",
     "priority": "P1",
     "score": 55,
     "matchedKeywords": [
-      "로봇+제조",
-      "기업+생산",
-      "화장품제조"
+      "정부지원",
+      "M.AX"
     ],
     "matchedCompanies": [],
     "links": [
       {
         "label": "원문",
-        "url": "https://www.fnnews.com/news/202612061422321606",
-        "kind": "canonical"
-      }
-    ],
-    "relatedArticles": [
-      {
-        "title": "이경수 코스맥스 회장, 금탑산업훈장 수훈 … K뷰티 세계화 이끌었다",
-        "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750033.html",
-        "sourceName": "naver_news"
-      },
-      {
-        "title": "코스맥스, 이경수 회장 금탑산업훈장 수훈...코스맥스 '3억달러 수출의...",
-        "url": "https://hbnpress.com/news/view/1065569266454661",
-        "sourceName": "naver_news"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-e0xt9x",
-    "itemType": "news",
-    "title": "중기중앙회, 차세대 CEO와 기업승계 금융애로 해소 논의",
-    "publishedAt": "2026-12-06T03:01:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T2",
-    "priority": "P1",
-    "score": 55,
-    "matchedKeywords": [
-      "로봇+제조",
-      "기업+생산",
-      "화장품제조"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.sidae.com/article/2026120609140383353",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-aoyco9",
-    "itemType": "news",
-    "title": "김기문 중기중앙회장, 中企 2세들과 중국 찾아…“기술혁신 벤치마킹해...",
-    "publishedAt": "2026-12-06T03:01:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T2",
-    "priority": "P1",
-    "score": 55,
-    "matchedKeywords": [
-      "로봇+제조",
-      "기업+생산",
-      "화장품제조"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://biz.heraldcorp.com/article/10960262",
+        "url": "https://www.mt.co.kr/economy/2026/12/14/2026121410260130841",
         "kind": "canonical"
       }
     ],
@@ -14796,10 +14944,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-76iqm9",
+    "id": "naver_news-uo52ue",
     "itemType": "news",
-    "title": "갤럭시코퍼레이션, 로봇 공연도 유료 콘텐츠 시대…도쿄 ‘로봇 아레나...",
-    "publishedAt": "2026-12-14T01:53:00.000Z",
+    "title": "씨메스로보틱스, 내년 피킹 중심 물류 다크 팩토리 솔루션 출시",
+    "publishedAt": "2026-12-14T09:25:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -14812,7 +14960,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.venturesquare.net/1136910",
+        "url": "https://zdnet.co.kr/view?no=20261214164320",
         "kind": "canonical"
       }
     ],
@@ -14820,10 +14968,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-v3oes4",
+    "id": "naver_news-19aev9",
     "itemType": "news",
-    "title": "내년 CES에 中 휴머노이드 로봇 대거 출격 “피지컬 AI 화두”",
-    "publishedAt": "2026-12-14T01:45:00.000Z",
+    "title": "한국의 다음 20년 먹거리는…AI·에너지 융합에 미래 달렸다",
+    "publishedAt": "2026-12-14T09:16:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -14836,7 +14984,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.mk.co.kr/article/12233419",
+        "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17765",
         "kind": "canonical"
       }
     ],
@@ -14844,10 +14992,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-kwzlb9",
+    "id": "naver_news-xoumb4",
     "itemType": "news",
-    "title": "AI가 현실로 들어온다…미래 산업 바꿀 CES 2027 기술 트렌드 미리보기",
-    "publishedAt": "2026-12-14T01:44:00.000Z",
+    "title": "[기고] 피지컬 AI는 현장에서 완성된다",
+    "publishedAt": "2026-12-14T09:14:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -14860,7 +15008,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245579",
+        "url": "https://www.fnnews.com/news/202612141813546029",
         "kind": "canonical"
       }
     ],
@@ -14868,10 +15016,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-aywkcs",
+    "id": "naver_news-nf0m28",
     "itemType": "news",
-    "title": "中 샤오펑, 홍콩에 '피지컬 AI 전진기지' 세운다…본토 밖 최대 R D 거점...",
-    "publishedAt": "2026-12-14T01:12:00.000Z",
+    "title": "휴머노이드 넘어 거미·타워·뱀…산업용 로봇의 진화",
+    "publishedAt": "2026-12-14T09:04:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -14884,7 +15032,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722318",
+        "url": "https://www.hankyung.com/article/2026121492201",
         "kind": "canonical"
       }
     ],
@@ -14892,10 +15040,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-w0d9dg",
+    "id": "naver_news-zhcz1k",
     "itemType": "news",
-    "title": "핑거·리모, AX 혁신 프로젝트로 정보통신산업진흥원장상 최우수상 수상",
-    "publishedAt": "2026-12-14T00:49:00.000Z",
+    "title": "업무에 바로 쓰는 AI 전환… 핑거·리모, 해커톤 성과로 NIPA 최우수상 수...",
+    "publishedAt": "2026-12-14T08:44:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -14908,7 +15056,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.newspim.com/news/view/20261214000263",
+        "url": "https://kr.aving.net/news/articleView.html?idxno=1818148",
         "kind": "canonical"
       }
     ],
@@ -14916,10 +15064,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-w0d9eh",
+    "id": "naver_news-jkd8rm",
     "itemType": "news",
-    "title": "아이엘, 스텔란티스 램프 수주…2027년 자동차·로봇 '쌍끌이 성장' 본격...",
-    "publishedAt": "2026-12-14T00:45:00.000Z",
+    "title": "휴머노이드, 공장 대신 무대 위로...79억달러 엔터시장 정조준",
+    "publishedAt": "2026-12-14T08:38:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -14932,7 +15080,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.newspim.com/news/view/20261214000279",
+        "url": "https://news.mtn.co.kr/article/2026121416145181685",
         "kind": "canonical"
       }
     ],
@@ -14940,10 +15088,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-gokxgg",
+    "id": "naver_news-8be9ep",
     "itemType": "news",
-    "title": "브릴스, 카타르 거점으로 중동 제조 AI 시장 공략",
-    "publishedAt": "2026-12-14T00:34:00.000Z",
+    "title": "돌봄로봇 어디까지 왔나-①",
+    "publishedAt": "2026-12-14T08:28:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -14956,7 +15104,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.edaily.co.kr/News/Read?newsId=01672806645678520&mediaCodeNo=257",
+        "url": "https://www.ablenews.co.kr/news/articleView.html?idxno=235262",
         "kind": "canonical"
       }
     ],
@@ -14964,10 +15112,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-5y295g",
+    "id": "naver_news-94nn38",
     "itemType": "news",
-    "title": "핑거, 직원들이 직접 'AI 업무툴' 45개 개발…전사 AX 속도",
-    "publishedAt": "2026-12-14T00:24:00.000Z",
+    "title": "지드래곤 소속사, 1월 CES에서 ‘로봇 아이돌’ 데뷔 시킨다",
+    "publishedAt": "2026-12-14T08:26:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -14980,7 +15128,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.fnnews.com/news/202612140920238687",
+        "url": "https://www.chosun.com/international/international_general/2026/12/14/IP4KA6YK5RHTJKBDTX3J66SGGE",
         "kind": "canonical"
       }
     ],
@@ -14988,10 +15136,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-yq79e1",
+    "id": "naver_news-tojwly",
     "itemType": "news",
-    "title": "박정원 두산그룹 회장, 위기 극복하고 AI·원전·반도체 기업으로 도약...",
-    "publishedAt": "2026-12-14T00:22:00.000Z",
+    "title": "[인터뷰] 킨제이 파브리치오 CTA 회장 “韓, AI 발전 이끄는 시장”",
+    "publishedAt": "2026-12-14T08:08:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -15004,7 +15152,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55876",
+        "url": "https://www.dizzotv.com/site/data/html_dir/2026/12/14/2026121480180.html",
         "kind": "canonical"
       }
     ],
@@ -15012,10 +15160,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-lvsstj",
+    "id": "naver_news-6ast59",
     "itemType": "news",
-    "title": "[전문가에 듣는다②-피지컬 AI 패권 경쟁] 로봇만으론 못 이긴다…승부...",
-    "publishedAt": "2026-12-13T23:58:00.000Z",
+    "title": "반도체 섬에서 'AI 섬'으로…대만, 132조원 투자 승부수",
+    "publishedAt": "2026-12-14T07:50:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -15028,7 +15176,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103145",
+        "url": "https://www.4th.kr/news/articleView.html?idxno=2124147",
         "kind": "canonical"
       }
     ],
@@ -15036,10 +15184,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-w0d7ui",
+    "id": "naver_news-2mpn2b",
     "itemType": "news",
-    "title": "[모닝 리포트] 그로쓰리서치  대기업 AI 전환 가속…폐쇄망 AI 구축 기업...",
-    "publishedAt": "2026-12-13T23:30:00.000Z",
+    "title": "한국투자공사, 20조원대 전략형 국부펀드 추진…글로벌 자본 유치로 미...",
+    "publishedAt": "2026-12-14T07:46:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -15052,7 +15200,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.newspim.com/news/view/20261214000049",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283677",
         "kind": "canonical"
       }
     ],
@@ -15060,10 +15208,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-psfcfv",
+    "id": "naver_news-uo51bz",
     "itemType": "news",
-    "title": "[박정식의 국내 주식시황] 美 반도체주 다시 살아났다…코스피 5000선 반...",
-    "publishedAt": "2026-12-13T23:18:00.000Z",
+    "title": "[최경진 未來法道] FDE, AI 전방에 선 전문가",
+    "publishedAt": "2026-12-14T07:46:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -15076,7 +15224,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307000",
+        "url": "https://zdnet.co.kr/view?no=20261214164536",
         "kind": "canonical"
       }
     ],
@@ -15084,10 +15232,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-1nnxwj",
+    "id": "naver_news-95v762",
     "itemType": "news",
-    "title": "북미·유럽 이어 중동 영토 확장…브릴스, 카타르 14개사와 로봇 자동화...",
-    "publishedAt": "2026-12-13T23:16:00.000Z",
+    "title": "스페이스뱅크, 로봇 통합관제 플랫폼 '로보뷰엑스' GS인증 1등급 획득",
+    "publishedAt": "2026-12-14T07:30:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -15100,7 +15248,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97485",
+        "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301223",
         "kind": "canonical"
       }
     ],
@@ -15108,10 +15256,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-pyuwrh",
+    "id": "naver_news-hu9tg8",
     "itemType": "news",
-    "title": "[현장] K-중후장대, 미래 산업 선점 나선다…'2026 코리아 테크 페스티벌...",
-    "publishedAt": "2026-12-13T22:46:00.000Z",
+    "title": "[더벨][i-point] 폴라리스그룹, 신사옥에 계열사 결집  삼성동 시대",
+    "publishedAt": "2026-12-14T07:28:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -15124,7 +15272,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513369",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141615015800102971",
         "kind": "canonical"
       }
     ],
@@ -15132,10 +15280,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-ii65kg",
+    "id": "naver_news-aiwpz3",
     "itemType": "news",
-    "title": "중국엔 로봇 학교만 100개...中 수출 차단에 美 긴장[김창영의 실리콘밸...",
-    "publishedAt": "2026-12-13T22:25:00.000Z",
+    "title": "폴리텍대학-카이스트 협력 지속… 피지컬 AI 현장인재 육성",
+    "publishedAt": "2026-12-14T07:16:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -15148,7 +15296,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.sedaily.com/article/20126179",
+        "url": "https://www.fnnews.com/news/202612141604240915",
         "kind": "canonical"
       }
     ],
@@ -15156,10 +15304,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-246z37",
+    "id": "naver_news-1pc0i8",
     "itemType": "news",
-    "title": "[스타트업 메이커스] 정보통신산업진흥원, 글로벌 한인 기술창업 인재 ...",
-    "publishedAt": "2026-12-13T21:01:00.000Z",
+    "title": "CES 2027 앞둔 삼성·LG, 휴머노이드 데이터 확보전",
+    "publishedAt": "2026-12-14T07:16:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -15172,7 +15320,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://biz.chosun.com/industry/business-venture/2026/12/14/GNFXPM7HU5GX3A6IYSP47ZRXII",
+        "url": "https://www.metroseoul.co.kr/article/20261214501147",
         "kind": "canonical"
       }
     ],
@@ -15180,10 +15328,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-mbi4p6",
+    "id": "naver_news-wow7b9",
     "itemType": "news",
-    "title": "[스타트UP] 폴라리스쓰리디, 식당서 검증한 로봇 기술…글로벌 생산라인...",
-    "publishedAt": "2026-12-13T21:01:00.000Z",
+    "title": "[2026 재계 성적표⑪] 박정원의 두산, 에너지 더해 반도체까지...미래 경...",
+    "publishedAt": "2026-12-14T07:12:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -15196,7 +15344,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://biz.chosun.com/industry/business-venture/2026/12/14/QBTWO2Z22BD5ZGR5PXVKO4XMX4",
+        "url": "https://www.popcornnews.net/news/articleView.html?idxno=144064",
         "kind": "canonical"
       }
     ],
@@ -15204,10 +15352,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-pd88lk",
+    "id": "naver_news-wdazhj",
     "itemType": "news",
-    "title": "[기고] 지능을 연결하는 6G 시대, 한국이 연다",
-    "publishedAt": "2026-12-13T09:14:00.000Z",
+    "title": "[봇규가 간다] 로봇, 씨앗을 찾아라 ④ | “그래서 넌 뭘 만들 건데?” ...",
+    "publishedAt": "2026-12-14T07:08:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -15220,7 +15368,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.dt.co.kr/article/12100386",
+        "url": "https://www.hellot.net/news/article.html?no=117161",
         "kind": "canonical"
       }
     ],
@@ -15228,10 +15376,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-yd9k86",
+    "id": "naver_news-6n1vkh",
     "itemType": "news",
-    "title": "CES가 당긴 투자 시계… 연말 증시 달군 휴머노이드 ETF",
-    "publishedAt": "2026-12-13T08:54:00.000Z",
+    "title": "폴라리스그룹, 삼성동 통합 신사옥 '폴라리스서클' 입주…계열사 AX 시너...",
+    "publishedAt": "2026-12-14T07:06:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -15244,7 +15392,254 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005171",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306390",
+        "kind": "canonical"
+      }
+    ],
+    "relatedArticles": [
+      {
+        "title": "폴라리스그룹, 삼성동 통합 신사옥 ‘폴라리스서클’ 입주…AX 시너지 ...",
+        "url": "https://www.etoday.co.kr/news/view/2660599",
+        "sourceName": "naver_news"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-ezqusv",
+    "itemType": "news",
+    "title": "핑거, 리모와 AX 프로젝트로 정보통신산업진흥원장상 최우수상",
+    "publishedAt": "2026-12-14T07:00:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 50,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=893855",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-dtf8o9",
+    "itemType": "news",
+    "title": "셀트리온, 예산에 5000억원 투자, 미니산업단지 용지공급계약 체결…내...",
+    "publishedAt": "2026-12-14T07:00:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 50,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.newsprime.co.kr/news/article.html?no=759116",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-pd87a7",
+    "itemType": "news",
+    "title": "[단독] 제조업 덮친 해킹 공포…보스턴다이나믹스, C레벨 보안책임자 영...",
+    "publishedAt": "2026-12-14T06:42:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 50,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.dt.co.kr/article/12100516",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-fjybxd",
+    "itemType": "news",
+    "title": "핑거, 리모와 진행한 AI 전환 프로젝트로 정보통신산업진흥원장상 최우...",
+    "publishedAt": "2026-12-14T06:28:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 50,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124642",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-q072k5",
+    "itemType": "news",
+    "title": "수은, 피지컬 AI 반도체 '딥엑스'에 200억 직접투자…투자 영역 확대",
+    "publishedAt": "2026-12-14T06:24:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 50,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306702",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-ufd4g7",
+    "itemType": "news",
+    "title": "국립금오공대 신수용 교수팀, '2026 K-스타트업 그랜드 챌린지' 유학생 ...",
+    "publishedAt": "2026-12-14T06:16:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 50,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://news.unn.net/news/articleView.html?idxno=602479",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-7ojsxd",
+    "itemType": "news",
+    "title": "임직원 100명 해커톤서 45개 AX 사례 도출…핑거×리모, 정보통신산업진...",
+    "publishedAt": "2026-12-14T06:08:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 50,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=02856886645678520&mediaCodeNo=257",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-dtf8o4",
+    "itemType": "news",
+    "title": "서정진 셀트리온 회장  충청권, 첨단 자동화 생산시설 입지로 경쟁력",
+    "publishedAt": "2026-12-14T06:06:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 50,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.newsprime.co.kr/news/article.html?no=759111",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-uj3xhf",
+    "itemType": "news",
+    "title": "셀트리온 서정진 회장이 주목하는 충청권의 기회",
+    "publishedAt": "2026-12-14T06:06:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 50,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=457686",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-u2quet",
+    "itemType": "news",
+    "title": "동의대 앵커사업단, AI·해양바이오 지역 신산업 생태계 키운다",
+    "publishedAt": "2026-12-14T06:04:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 50,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.hankookilbo.com/news/article/A2026121411080000651?did=NA",
         "kind": "canonical"
       }
     ],
@@ -15324,37 +15719,6 @@
     "starred": false
   },
   {
-    "id": "naver_news-27p4jm",
-    "itemType": "news",
-    "title": "손상혁 DGIST 석좌교수, 'IEEE 실시간 시스템 테스트 오브 타임 어워드'...",
-    "publishedAt": "2026-12-11T00:18:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 50,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.etnews.com/20261211000029",
-        "kind": "canonical"
-      }
-    ],
-    "relatedArticles": [
-      {
-        "title": "손상혁 DGIST 석좌교수, IEEE 실시간 시스템 공로상 수상",
-        "url": "https://www.koit.co.kr/news/articleView.html?idxno=210398",
-        "sourceName": "naver_news"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
     "id": "naver_news-27p4dn",
     "itemType": "news",
     "title": "송태준 ABB 로보틱스 코리아 대표 “피지컬 AI, 산업 자동화의 새로운 패...",
@@ -15379,10 +15743,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-9xhalv",
+    "id": "naver_news-y5qhbt",
     "itemType": "news",
-    "title": "제조 AX 우수 공급기업 8개사 모집…전시 참가비 670만원 지원",
-    "publishedAt": "2026-12-10T23:45:00.000Z",
+    "title": "[AI 브리프] 이스트소프트, 설치형 AI 에이전트 '알비서' 베타 출시…PC...",
+    "publishedAt": "2026-12-14T04:34:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -15395,7 +15759,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.news1.kr/industry/sb-founded/6383404",
+        "url": "https://www.itdaily.kr/news/articleView.html?idxno=243651",
         "kind": "canonical"
       }
     ],
@@ -15403,10 +15767,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-ayw1v3",
+    "id": "naver_news-aywkcs",
     "itemType": "news",
-    "title": "세계 최초 보단 '돈 되는 서비스'가 먼저…확 바뀐 통신 업계 6G 전략",
-    "publishedAt": "2026-12-10T22:30:00.000Z",
+    "title": "中 샤오펑, 홍콩에 '피지컬 AI 전진기지' 세운다…본토 밖 최대 R D 거점...",
+    "publishedAt": "2026-12-14T01:12:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -15419,7 +15783,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721936",
+        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722318",
         "kind": "canonical"
       }
     ],
@@ -15427,10 +15791,10 @@
     "starred": false
   },
   {
-    "id": "naver_news-zfsx3v",
+    "id": "naver_news-5y295g",
     "itemType": "news",
-    "title": "[삼성 역할추적]② 장덕현 엔비디아 부품 공급 협력·이준희 AI 데이터센...",
-    "publishedAt": "2026-12-10T07:22:00.000Z",
+    "title": "핑거, 직원들이 직접 'AI 업무툴' 45개 개발…전사 AX 속도",
+    "publishedAt": "2026-12-14T00:24:00.000Z",
     "sourceName": "naver_news",
     "tier": "T0",
     "priority": "P0",
@@ -15443,86 +15807,7 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086269",
-        "kind": "canonical"
-      }
-    ],
-    "relatedArticles": [
-      {
-        "title": "[더벨][통신3사 6G 전략] LGU+, LG전자·엔비디아 손잡고 로봇 학습·추론...",
-        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612091204214960101786",
-        "sourceName": "naver_news"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-76je9t",
-    "itemType": "news",
-    "title": "딥엑스, GPU로 개발하고 NPU로 양산한다…CES 2027서 피지컬 AI 상용화 기...",
-    "publishedAt": "2026-12-10T14:29:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 50,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.venturesquare.net/1135843",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-6ata9t",
-    "itemType": "news",
-    "title": "제조업 AI 양극화 심화…중소기업 돌파구는 '피지컬 AI'",
-    "publishedAt": "2026-12-10T08:12:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 50,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.4th.kr/news/articleView.html?idxno=2123917",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "naver_news-relc8z",
-    "itemType": "news",
-    "title": "[2027전망세미나] 이창선 교수  철강 피지컬 AI, 로봇 아닌 예측 모델 개...",
-    "publishedAt": "2026-12-10T08:02:00.000Z",
-    "sourceName": "naver_news",
-    "tier": "T0",
-    "priority": "P0",
-    "score": 50,
-    "matchedKeywords": [
-      "피지컬AI직접",
-      "로봇+제조"
-    ],
-    "matchedCompanies": [],
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.snmnews.com/news/articleView.html?idxno=578569",
+        "url": "https://www.fnnews.com/news/202612140920238687",
         "kind": "canonical"
       }
     ],
@@ -15547,6 +15832,37 @@
       {
         "label": "원문",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90Qm9zbjFYSkNkNXpacFlzcGRuWnVwVzFWYlh2ckdTUHpUbm1NaUJJMlN4eTI0c2tseXEzU2dpQ1BFY3BDMl9aYWJMb2RKMHVPQ19KTFMzYkJEdFhxQ1pvNkpUcU5hNHVyZDdiYQ?oc=5",
+        "kind": "canonical"
+      }
+    ],
+    "relatedArticles": [
+      {
+        "title": "클로봇, 美 MIT 연구진과 제조 피지컬 AI 공동개발 - 테크월드",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tZU1Jcm9WMk9WUWFtUlJaTDNwNnNFZkYxeGxmZHRUNnlCdF9EaGZIaXNBYnFnbk9Scm5ILUdsLXJTQjRsT0tKQlpDLXNMaDNSS1hNS0ZaVjNEZk1fSjEtbjF5b0ZBZy10?oc=5",
+        "sourceName": "google_news_physicalai"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "google_news_physicalai-snw52a",
+    "itemType": "news",
+    "title": "티로보틱스, KAIST 제조피지컬AI연구소와 MOU 체결… 피지컬 AI 사업화 협력 강화 - 로봇신문",
+    "publishedAt": "2026-11-13T08:00:00.000Z",
+    "sourceName": "google_news_physicalai",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 50,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tNGhpMVlCbG9TdFVDRk9wM2gtSURPcERrcS1UMWxMcE1vOEZIV3BzTTl4MnFEV1A1Uk1TS0hVU2tleGtKR2xMNTMtc3kwNS1nZ01XMjM2aWgtTEhIbklMMlpKRHV3Nk13U0xLVQ?oc=5",
         "kind": "canonical"
       }
     ],
@@ -15585,11 +15901,11 @@
     "starred": false
   },
   {
-    "id": "google_news_physicalai-snw52a",
+    "id": "google_news_manufacturing-h8by9j",
     "itemType": "news",
-    "title": "티로보틱스, KAIST 제조피지컬AI연구소와 MOU 체결… 피지컬 AI 사업화 협력 강화 - 로봇신문",
-    "publishedAt": "2026-11-13T08:00:00.000Z",
-    "sourceName": "google_news_physicalai",
+    "title": "클로봇, 美 MIT와 피지컬 AI 개발…제조 자동화 영역 넓힐까 - 블로터",
+    "publishedAt": "2026-11-29T08:00:00.000Z",
+    "sourceName": "google_news_manufacturing",
     "tier": "T0",
     "priority": "P0",
     "score": 50,
@@ -15601,8 +15917,325 @@
     "links": [
       {
         "label": "원문",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tNGhpMVlCbG9TdFVDRk9wM2gtSURPcERrcS1UMWxMcE1vOEZIV3BzTTl4MnFEV1A1Uk1TS0hVU2tleGtKR2xMNTMtc3kwNS1nZ01XMjM2aWgtTEhIbklMMlpKRHV3Nk13U0xLVQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pQzdvY0lrck9KYzNZTU5XckdIQmhIWHN0MXR5eVNzbXZkOW9hOHlLV0xVNFU3M05wTXByNG5felhSbjdKa19OMGlNNmZ4bFROc3FQTWZsNVR0NUoxQ3B0RjZ6dVFhN3BU0gFsQVVfeXFMTVlvaEFFVDUwQnJiZ3lESzhmUW9rcVJRSGZyNmY3NGNnaXFOXzFpUEpaWWdtUWhzeUxva05vMVZGb1BFQnRKM3J3cElfdkJxZ2QyeHpVRGxNRE1CbjRoUVFuR1cxcHA5Y2pfVHBp?oc=5",
         "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "irobotnews-fxzwzr",
+    "itemType": "news",
+    "title": "브릴스, 카타르 제조 AI 전환 시장 공략… 현지 제조업체와 자동화 협력 통해 중동 로봇 사업 확대",
+    "publishedAt": "2026-12-14T01:40:55.000Z",
+    "sourceName": "irobotnews",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 50,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.irobotnews.com/news/articleView.html?idxno=50091",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-tczw12",
+    "itemType": "news",
+    "title": "울산, 제조업 AI 자율운영 시대 연다",
+    "publishedAt": "2026-12-14T09:10:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 45,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조",
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.newstomato.com/ReadNews.aspx?no=1324171&inflow=N",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "naver_news-42gqpa",
+    "itemType": "news",
+    "title": "부산 바다에 AI 입힌다…로봇 실증센터·국제 엑스포 구상",
+    "publishedAt": "2026-12-14T08:35:00.000Z",
+    "sourceName": "naver_news",
+    "tier": "T0",
+    "priority": "P0",
+    "score": 45,
+    "matchedKeywords": [
+      "피지컬AI직접",
+      "로봇+제조",
+      "정부지원",
+      "비관련지역(감점)"
+    ],
+    "matchedCompanies": [],
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://www.news1.kr/local/busan-gyeongnam/6386470",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2e2jrt",
+    "itemType": "trending",
+    "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 75,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2",
+      "크로스소스+2"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18668",
+        "kind": "canonical"
+      }
+    ],
+    "relatedArticles": [
+      {
+        "title": "$\\Sigma$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+        "url": "https://arxiv.org/abs/2612.18396",
+        "sourceName": "arxiv_cs_ro"
+      },
+      {
+        "title": "PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints",
+        "url": "https://arxiv.org/abs/2612.18951",
+        "sourceName": "arxiv_cs_ro"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2e1xg9",
+    "itemType": "trending",
+    "title": "BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 75,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+3"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17733",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2e1y7y",
+    "itemType": "trending",
+    "title": "ReCaP: Resumable Code as Policy with On-Demand LLM Recovery",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 75,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+3"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17848",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2e2goj",
+    "itemType": "trending",
+    "title": "ObsOcc: Observation-Structured Gaussian Occupancy for Embodied Scenes",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 75,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2",
+      "크로스소스+2"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18211",
+        "kind": "canonical"
+      }
+    ],
+    "relatedArticles": [
+      {
+        "title": "ProtoAct: Turning Wet-Lab Protocols into Embodied Robotic Actions",
+        "url": "https://arxiv.org/abs/2608.01690",
+        "sourceName": "arxiv_cs_ai"
+      },
+      {
+        "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+        "url": "https://arxiv.org/abs/2612.14607",
+        "sourceName": "arxiv_cs_ai"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2e328h",
+    "itemType": "trending",
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 75,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2",
+      "크로스소스+2"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.19034",
+        "kind": "canonical"
+      }
+    ],
+    "relatedArticles": [
+      {
+        "title": "RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation",
+        "url": "https://arxiv.org/abs/2612.12668",
+        "sourceName": "arxiv_cs_ro"
+      },
+      {
+        "title": "A Generalist via Latent Actions for Real-World Robot Manipulation",
+        "url": "https://arxiv.org/abs/2612.18079",
+        "sourceName": "arxiv_cs_ro"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2e1bwd",
+    "itemType": "trending",
+    "title": "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 75,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+3"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.16912",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2e1t02",
+    "itemType": "trending",
+    "title": "Real-Time VLAs with World Model Foresight",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 75,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2",
+      "크로스소스+2"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17132",
+        "kind": "canonical"
+      }
+    ],
+    "relatedArticles": [
+      {
+        "title": "DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness",
+        "url": "https://arxiv.org/abs/2603.07904",
+        "sourceName": "arxiv_cs_ro"
+      },
+      {
+        "title": "NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation",
+        "url": "https://arxiv.org/abs/2612.17748",
+        "sourceName": "arxiv_cs_ro"
       }
     ],
     "read": false,
@@ -15647,7 +16280,7 @@
       "robotics/llm(en)"
     ],
     "matchedCompanies": [],
-    "points": 2093,
+    "points": 2095,
     "commentCount": 1012,
     "lang": "en",
     "links": [
@@ -15668,18 +16301,295 @@
     "sourceName": "hackernews",
     "tier": "T1",
     "priority": "P1",
-    "score": 57,
+    "score": 65,
     "matchedKeywords": [
       "robotics/llm(en)"
     ],
     "matchedCompanies": [],
-    "points": 426,
-    "commentCount": 143,
+    "points": 597,
+    "commentCount": 189,
     "lang": "en",
     "links": [
       {
         "label": "원문",
         "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2e2j01",
+    "itemType": "trending",
+    "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 60,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18550",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2e2ju9",
+    "itemType": "trending",
+    "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 60,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18693",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-w9xake",
+    "itemType": "trending",
+    "title": "Implicit Neural Representations of Individual Behavior",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 60,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2606.12200",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2dzv9w",
+    "itemType": "trending",
+    "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 60,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.14021",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2e0mut",
+    "itemType": "trending",
+    "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 60,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.15683",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e2ivw",
+    "itemType": "trending",
+    "title": "Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 60,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18506",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e2joc",
+    "itemType": "trending",
+    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 60,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18627",
+        "kind": "canonical"
+      }
+    ],
+    "relatedArticles": [
+      {
+        "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+        "url": "https://huggingface.co/papers/2612.18627",
+        "sourceName": "hf_daily_papers"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-wakbqy",
+    "itemType": "trending",
+    "title": "Support-Constrained RL Enables Real-World Policy Improvement without Real-World Experience",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 60,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2606.27475",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-o2628v",
+    "itemType": "trending",
+    "title": "ContactFlow: A video action conditioning that transfers across embodiments",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 60,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2607.26579",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-5a01y5",
+    "itemType": "trending",
+    "title": "Efficient Vision-Language-Action Management and Serving for Robot Factories",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 60,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)",
+      "크로스소스+2"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2609.12075",
         "kind": "canonical"
       }
     ],
@@ -15697,8 +16607,8 @@
     "score": 50,
     "matchedKeywords": [],
     "matchedCompanies": [],
-    "points": 1745,
-    "commentCount": 995,
+    "points": 1757,
+    "commentCount": 998,
     "lang": "en",
     "thumbnailUrl": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
     "links": [
@@ -15722,8 +16632,8 @@
     "score": 50,
     "matchedKeywords": [],
     "matchedCompanies": [],
-    "points": 521,
-    "commentCount": 242,
+    "points": 525,
+    "commentCount": 243,
     "lang": "en",
     "thumbnailUrl": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
     "links": [
@@ -15754,8 +16664,8 @@
     "score": 50,
     "matchedKeywords": [],
     "matchedCompanies": [],
-    "points": 3109,
-    "commentCount": 892,
+    "points": 3110,
+    "commentCount": 893,
     "lang": "en",
     "thumbnailUrl": "https://hyperknot.com/og/blog/github-sponsors-fee-bug.png",
     "links": [
@@ -15779,8 +16689,8 @@
     "score": 50,
     "matchedKeywords": [],
     "matchedCompanies": [],
-    "points": 779,
-    "commentCount": 416,
+    "points": 780,
+    "commentCount": 417,
     "lang": "en",
     "thumbnailUrl": "https://blog.dera.page/images/gitlab-ai-context-horns.png",
     "links": [
@@ -15861,7 +16771,7 @@
     "score": 50,
     "matchedKeywords": [],
     "matchedCompanies": [],
-    "points": 762,
+    "points": 765,
     "commentCount": 109,
     "lang": "en",
     "thumbnailUrl": "https://opengraph.githubassets.com/b559172fcb87b0dcfaac5640acedacf6b7ade227ce5d7088f9617fb854eba2fc/QwenLM/Qwen-SVG",
@@ -15869,30 +16779,6 @@
       {
         "label": "원문",
         "url": "https://github.com/QwenLM/Qwen-SVG",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-idlqr4",
-    "itemType": "trending",
-    "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-    "publishedAt": "2026-12-07T03:41:28Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 50,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 728,
-    "commentCount": 153,
-    "lang": "en",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://chetaslua.github.io/pelican-ride",
         "kind": "canonical"
       }
     ],
@@ -15910,8 +16796,8 @@
     "score": 50,
     "matchedKeywords": [],
     "matchedCompanies": [],
-    "points": 619,
-    "commentCount": 577,
+    "points": 624,
+    "commentCount": 584,
     "lang": "en",
     "thumbnailUrl": "https://opengraph.githubassets.com/fa2fdff5d377041fd0c026319dd52e2f97f2a57a9c5d5785defb0c8b7b6c6dfe/openai/math",
     "links": [
@@ -15985,7 +16871,7 @@
     "score": 50,
     "matchedKeywords": [],
     "matchedCompanies": [],
-    "points": 541,
+    "points": 542,
     "commentCount": 298,
     "lang": "en",
     "thumbnailUrl": "https://pbs.twimg.com/media/HZJlLWtbYAEtoDs?format=webp&name=large",
@@ -16017,8 +16903,8 @@
     "score": 50,
     "matchedKeywords": [],
     "matchedCompanies": [],
-    "points": 587,
-    "commentCount": 298,
+    "points": 588,
+    "commentCount": 299,
     "lang": "en",
     "thumbnailUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
     "links": [
@@ -16068,7 +16954,7 @@
     "matchedKeywords": [],
     "matchedCompanies": [],
     "points": 1155,
-    "commentCount": 687,
+    "commentCount": 689,
     "lang": "en",
     "thumbnailUrl": "https://pbs.twimg.com/media/HZGCaBvWoAAJe1j?format=png&name=medium",
     "links": [
@@ -16092,7 +16978,7 @@
     "score": 50,
     "matchedKeywords": [],
     "matchedCompanies": [],
-    "points": 1000,
+    "points": 1001,
     "commentCount": 183,
     "lang": "en",
     "thumbnailUrl": "https://openface.co/og-card.png?v=3",
@@ -16117,8 +17003,8 @@
     "score": 50,
     "matchedKeywords": [],
     "matchedCompanies": [],
-    "points": 980,
-    "commentCount": 506,
+    "points": 981,
+    "commentCount": 507,
     "lang": "en",
     "thumbnailUrl": "https://pbs.twimg.com/profile_images/2107454147112968192/lXTSgXqq_400x400.jpg",
     "links": [
@@ -16158,6 +17044,833 @@
         "title": "Our policy now prohibits using Claude to research ways to break cryptography",
         "url": "https://www.anthropic.com/legal/aup",
         "sourceName": "hackernews"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2e1xh2",
+    "itemType": "trending",
+    "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T1",
+    "priority": "P2",
+    "score": 45,
+    "matchedKeywords": [
+      "robotics/llm(en)",
+      "크로스소스+3"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17741",
+        "kind": "canonical"
+      }
+    ],
+    "relatedArticles": [
+      {
+        "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+        "url": "https://huggingface.co/papers/2612.17741",
+        "sourceName": "hf_daily_papers"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2e1vzo",
+    "itemType": "trending",
+    "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T1",
+    "priority": "P2",
+    "score": 45,
+    "matchedKeywords": [
+      "robotics/llm(en)",
+      "크로스소스+3"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17541",
+        "kind": "canonical"
+      }
+    ],
+    "relatedArticles": [
+      {
+        "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+        "url": "https://huggingface.co/papers/2612.17541",
+        "sourceName": "hf_daily_papers"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2e1wn1",
+    "itemType": "trending",
+    "title": "Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17605",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-2e2f9s",
+    "itemType": "trending",
+    "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T1",
+    "priority": "P2",
+    "score": 45,
+    "matchedKeywords": [
+      "robotics/llm(en)",
+      "크로스소스+3"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18043",
+        "kind": "canonical"
+      }
+    ],
+    "relatedArticles": [
+      {
+        "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+        "url": "https://huggingface.co/papers/2612.18043",
+        "sourceName": "hf_daily_papers"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ai-wa17ob",
+    "itemType": "trending",
+    "title": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ai",
+    "tier": "T1",
+    "priority": "P2",
+    "score": 45,
+    "matchedKeywords": [
+      "robotics/llm(en)",
+      "크로스소스+3"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2606.18698",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e1vxz",
+    "itemType": "trending",
+    "title": "What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17522",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e1xix",
+    "itemType": "trending",
+    "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17766",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e1y4g",
+    "itemType": "trending",
+    "title": "Sim-to-Real Policy Repair using Weight-Space Programming",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17806",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e1yab",
+    "itemType": "trending",
+    "title": "Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17870",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e1yzf",
+    "itemType": "trending",
+    "title": "Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17955",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e1z08",
+    "itemType": "trending",
+    "title": "Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17963",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e1z1w",
+    "itemType": "trending",
+    "title": "BoCon: An Extremely Low-Cost Universal Robot Teleoperation Framework",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17981",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e2f6g",
+    "itemType": "trending",
+    "title": "{\\sigma}-Shift: Rethinking Flow Initialization for One-Step Action Generation in World-Action Models",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18007",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e2fbh",
+    "itemType": "trending",
+    "title": "DexGS: Learning Dynamic Dexterous Grasping via Large-Scale Reverse Trajectory Pre-Training",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18062",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e2fyu",
+    "itemType": "trending",
+    "title": "Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18126",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e2gpm",
+    "itemType": "trending",
+    "title": "RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18229",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e2gr3",
+    "itemType": "trending",
+    "title": "One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18240",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e2hhv",
+    "itemType": "trending",
+    "title": "RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18343",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e2i54",
+    "itemType": "trending",
+    "title": "WorldMemory: Unifying Recall and Prediction in World Action Models",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18403",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e2jp2",
+    "itemType": "trending",
+    "title": "Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18632",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e2lwe",
+    "itemType": "trending",
+    "title": "Simulation and Planning of Soft Growing Robots with Movable Objects",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.18926",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e1ws9",
+    "itemType": "trending",
+    "title": "EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17667",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e1wuo",
+    "itemType": "trending",
+    "title": "HArMo: Keypose-Guided Hand Articulated Motion Forecasting in Egocentric Views",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.17691",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-hl2hui",
+    "itemType": "trending",
+    "title": "PhySPRING: Structure-Preserving Reduction of Physics-Informed Twins via GNN",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2605.07687",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-59hkta",
+    "itemType": "trending",
+    "title": "FailureSpot: Label-Efficient Timestamp-Level Failure Detection for Vision-Language-Action Models",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2609.04277",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-cazzb0",
+    "itemType": "trending",
+    "title": "ODE Policy: Robot Learning via Action Dynamics, Not Actions",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2611.01729",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-c8tftn",
+    "itemType": "trending",
+    "title": "RoboVerify: A Self-Verification Harness for Agentic Robotics",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2611.40769",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2djcmr",
+    "itemType": "trending",
+    "title": "SoundMimic: Tracking Hand Motion and Contact Sound through a Differentiable Acoustic World Model",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.09444",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2dzal9",
+    "itemType": "trending",
+    "title": "WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.13359",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_ro-2e1bb1",
+    "itemType": "trending",
+    "title": "What to Follow in In-Context Imitation Learning",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_ro",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2612.16879",
+        "kind": "canonical"
+      }
+    ],
+    "read": false,
+    "starred": false
+  },
+  {
+    "id": "arxiv_cs_lg-hllmm7",
+    "itemType": "trending",
+    "title": "World Model-Enabled Causal Digital Twins for Semantic Communications in Physical AI Systems",
+    "publishedAt": "2026-12-14T05:00:00.000Z",
+    "sourceName": "arxiv_cs_lg",
+    "tier": "T0",
+    "priority": "P1",
+    "score": 45,
+    "matchedKeywords": [
+      "physicalAI(en)",
+      "robotics/llm(en)"
+    ],
+    "matchedCompanies": [],
+    "lang": "en",
+    "thumbnailUrl": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+    "links": [
+      {
+        "label": "원문",
+        "url": "https://arxiv.org/abs/2605.16547",
+        "kind": "canonical"
       }
     ],
     "read": false,
@@ -16812,65 +18525,6 @@
     "starred": false
   },
   {
-    "id": "hf_daily_papers-nc7t26",
-    "itemType": "trending",
-    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
-    "publishedAt": "2026-12-14T02:03:25.745Z",
-    "sourceName": "hf_daily_papers",
-    "tier": "T0",
-    "priority": "P1",
-    "score": 45,
-    "matchedKeywords": [
-      "physicalAI(en)",
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "thumbnailUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16918/gradient.png",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://huggingface.co/papers/2612.16918",
-        "kind": "canonical"
-      }
-    ],
-    "relatedArticles": [
-      {
-        "title": "Real-Time VLAs with World Model Foresight",
-        "url": "https://huggingface.co/papers/2612.17132",
-        "sourceName": "hf_daily_papers"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hf_daily_papers-nc97c9",
-    "itemType": "trending",
-    "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
-    "publishedAt": "2026-12-14T02:03:25.745Z",
-    "sourceName": "hf_daily_papers",
-    "tier": "T0",
-    "priority": "P1",
-    "score": 45,
-    "matchedKeywords": [
-      "physicalAI(en)",
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "thumbnailUrl": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14377/gradient.png",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://huggingface.co/papers/2612.14377",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
     "id": "hackernews-4ugrk6",
     "itemType": "trending",
     "title": "Whoops We All Relied on Microsoft and Got Burned Again",
@@ -16882,7 +18536,7 @@
     "matchedKeywords": [],
     "matchedCompanies": [],
     "points": 403,
-    "commentCount": 162,
+    "commentCount": 163,
     "lang": "en",
     "links": [
       {
@@ -16906,7 +18560,7 @@
     "matchedKeywords": [],
     "matchedCompanies": [],
     "points": 408,
-    "commentCount": 126,
+    "commentCount": 130,
     "lang": "en",
     "thumbnailUrl": "https://opengraph.githubassets.com/b3017e5138184f8a9d45ea7f7abecb0b2816711b1fb98a0cc122421270415a79/jart/cosmopolitan/releases/tag/5.0.0",
     "links": [
@@ -16930,8 +18584,8 @@
     "score": 40,
     "matchedKeywords": [],
     "matchedCompanies": [],
-    "points": 405,
-    "commentCount": 84,
+    "points": 408,
+    "commentCount": 86,
     "lang": "en",
     "thumbnailUrl": "https://opengraph.githubassets.com/d475637bdc46cb76d55e477bda740ed88ee79fba4116cc37056be1321409e467/McFredward/TableTop-Beamer",
     "links": [
@@ -16983,39 +18637,14 @@
       "robotics/llm(en)"
     ],
     "matchedCompanies": [],
-    "points": 212,
-    "commentCount": 79,
+    "points": 213,
+    "commentCount": 80,
     "lang": "en",
     "thumbnailUrl": "https://opengraph.githubassets.com/95f0838e461afb15fb831397c16fd4af71452d3504bebc7271204bea0f7a8a0c/BaaRai/ARTEX",
     "links": [
       {
         "label": "원문",
         "url": "https://github.com/BaaRai/ARTEX",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-nvnkfn",
-    "itemType": "trending",
-    "title": "FreeCAD 26.3 released, moving to three releases a year",
-    "publishedAt": "2026-12-07T03:31:52Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 34,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 349,
-    "commentCount": 226,
-    "lang": "en",
-    "thumbnailUrl": "https://opengraph.githubassets.com/3aaf91ec2d30716006ee14e81b2420c4bb5a8c5470727170f504d71d1fe9690b/FreeCAD/FreeCAD/releases/tag/26.3",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
         "kind": "canonical"
       }
     ],
@@ -17033,8 +18662,8 @@
     "score": 34,
     "matchedKeywords": [],
     "matchedCompanies": [],
-    "points": 340,
-    "commentCount": 243,
+    "points": 345,
+    "commentCount": 254,
     "lang": "en",
     "links": [
       {
@@ -17065,1119 +18694,6 @@
       {
         "label": "원문",
         "url": "https://github.com/facebookresearch/universal-brain",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-aeikmv",
-    "itemType": "trending",
-    "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-    "publishedAt": "2026-12-08T07:54:20Z",
-    "sourceName": "hackernews",
-    "tier": "T1",
-    "priority": "P1",
-    "score": 32,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "points": 178,
-    "commentCount": 27,
-    "lang": "en",
-    "thumbnailUrl": "https://carol-lyh.github.io/Jeveration/assets/social-card.jpg",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://carol-lyh.github.io/Jeveration",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-3yjbf6",
-    "itemType": "trending",
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "publishedAt": "2026-12-10T14:04:16Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 32,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 322,
-    "commentCount": 54,
-    "lang": "en",
-    "thumbnailUrl": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-1bmqmq",
-    "itemType": "trending",
-    "title": "GPUI Has Its Own Repository",
-    "publishedAt": "2026-12-09T19:05:35Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 29,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 297,
-    "commentCount": 104,
-    "lang": "en",
-    "thumbnailUrl": "https://images.zed.dev/blog/gpui-repo/thumbnail-check.webp",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://zed.dev/blog/gpui-own-repository",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-s0fdg7",
-    "itemType": "trending",
-    "title": "Crush v1.0",
-    "publishedAt": "2026-12-11T18:05:42Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 26,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 264,
-    "commentCount": 163,
-    "lang": "en",
-    "thumbnailUrl": "https://opengraph.githubassets.com/1dfd27c03ecdd099fb634000b8eab563993a9984abe19c546a330ede1d204d15/charmbracelet/crush/releases/tag/v1.0.0",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-kv2m39",
-    "itemType": "trending",
-    "title": "Lean is cool, but have you heard of Dafny?",
-    "publishedAt": "2026-12-11T17:42:32Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 26,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 264,
-    "commentCount": 65,
-    "lang": "en",
-    "thumbnailUrl": "https://gavinray97.github.io/static/images/dafny-vs-lean-opengraph.png",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-1unlp",
-    "itemType": "trending",
-    "title": "How much water and electricity does AI use?",
-    "publishedAt": "2026-12-09T21:02:22Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 26,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 265,
-    "commentCount": 283,
-    "lang": "en",
-    "thumbnailUrl": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-iz0kcf",
-    "itemType": "trending",
-    "title": "Building a networking switch ASIC chip",
-    "publishedAt": "2026-12-09T03:59:54Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 257,
-    "commentCount": 45,
-    "lang": "en",
-    "thumbnailUrl": "https://essenceia.github.io/projects/expresso/feature.gif",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://essenceia.github.io/projects/expresso",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-rtj79v",
-    "itemType": "trending",
-    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-    "publishedAt": "2026-12-13T14:26:20Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 253,
-    "commentCount": 40,
-    "lang": "en",
-    "thumbnailUrl": "https://repository-images.githubusercontent.com/1414466549/6daf9d2a-46c7-48f3-9348-f645a75b48cf",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-aclee7",
-    "itemType": "trending",
-    "title": "Pretraining data can play a large role in misalignment",
-    "publishedAt": "2026-12-11T01:42:06Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 25,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 251,
-    "commentCount": 187,
-    "lang": "en",
-    "thumbnailUrl": "https://alignment.anthropic.com/2026/pretraining-misalignment/og.png",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-v6vq5x",
-    "itemType": "trending",
-    "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-    "publishedAt": "2026-12-13T18:47:49Z",
-    "sourceName": "hackernews",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 24,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "points": 90,
-    "commentCount": 53,
-    "lang": "en",
-    "thumbnailUrl": "https://cdn.prod.website-files.com/6a282d66e4248a84e0259ed9/6b1c6095f058bdc426ffef60_2026-12-11_1609_cage-against-machine-open-door_A-v1%20(1)_compressed.png",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.air.security/blog-posts/ai-hulud",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-txufdo",
-    "itemType": "trending",
-    "title": "Google AI Ultra plan in eligible coding agents",
-    "publishedAt": "2026-12-09T22:38:06Z",
-    "sourceName": "hackernews",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 24,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "points": 95,
-    "commentCount": 107,
-    "lang": "en",
-    "thumbnailUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x1566_UAm5GAB.width-1300.png",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-8jhwln",
-    "itemType": "trending",
-    "title": "Show HN: Building a peer to peer \"internet\"",
-    "publishedAt": "2026-12-12T10:35:10Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 23,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 231,
-    "commentCount": 147,
-    "lang": "en",
-    "thumbnailUrl": "https://opengraph.githubassets.com/2116de799e1e6f7e14de96be6bfbad63a143402355d207a7db6cf923a7fb35e6/plainprince/pwb",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://github.com/plainprince/pwb",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-l8b9xf",
-    "itemType": "trending",
-    "title": "Anthropic tries to block Claude from being used to crack security systems",
-    "publishedAt": "2026-12-09T17:06:21Z",
-    "sourceName": "hackernews",
-    "tier": "T2",
-    "priority": "P2",
-    "score": 23,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 235,
-    "commentCount": 205,
-    "lang": "en",
-    "thumbnailUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-        "kind": "canonical"
-      }
-    ],
-    "relatedArticles": [
-      {
-        "title": "Anthropic announces Explore, a Claude artifacts app store",
-        "url": "https://claude.com/resources/articles/explore-artifacts",
-        "sourceName": "hackernews"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-7oteye",
-    "itemType": "trending",
-    "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-    "publishedAt": "2026-12-08T17:19:39Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 23,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 230,
-    "commentCount": 246,
-    "lang": "en",
-    "thumbnailUrl": "https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&h=1260&fit=crop",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-mpwdow",
-    "itemType": "trending",
-    "title": "Copilot Fusion",
-    "publishedAt": "2026-12-08T17:50:55Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 22,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 226,
-    "commentCount": 129,
-    "lang": "en",
-    "thumbnailUrl": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-tdkqy",
-    "itemType": "trending",
-    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-    "publishedAt": "2026-12-10T00:10:33Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 22,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 229,
-    "commentCount": 104,
-    "lang": "en",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-fgn1d7",
-    "itemType": "trending",
-    "title": "GitHub needs collective moderation primitives",
-    "publishedAt": "2026-12-07T16:54:26Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 22,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 223,
-    "commentCount": 131,
-    "lang": "en",
-    "thumbnailUrl": "https://blog.yossarian.net/assets/me.jpg",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-gc48hy",
-    "itemType": "trending",
-    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-    "publishedAt": "2026-12-10T08:34:00Z",
-    "sourceName": "hackernews",
-    "tier": "T2",
-    "priority": "P2",
-    "score": 21,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 214,
-    "commentCount": 98,
-    "lang": "en",
-    "thumbnailUrl": "https://ollyconn.com/assets/img/og/unbricking-six-google-wifi-pucks.png",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-iownsh",
-    "itemType": "trending",
-    "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-    "publishedAt": "2026-12-08T12:47:36Z",
-    "sourceName": "hackernews",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 20,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "points": 58,
-    "commentCount": 36,
-    "lang": "en",
-    "thumbnailUrl": "https://opengraph.githubassets.com/4d96c49f858b010b2729405b3702a9b42c95dfe7ee2f919980b4bb3bec2c0e87/riseandignite/minimail",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://github.com/riseandignite/minimail",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-58qji",
-    "itemType": "trending",
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "publishedAt": "2026-12-12T21:00:02Z",
-    "sourceName": "hackernews",
-    "tier": "T2",
-    "priority": "P2",
-    "score": 20,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 205,
-    "commentCount": 168,
-    "lang": "en",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-        "kind": "canonical"
-      }
-    ],
-    "relatedArticles": [
-      {
-        "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-        "sourceName": "hackernews"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-2bca3m",
-    "itemType": "trending",
-    "title": "Show HN: No Slop UI",
-    "publishedAt": "2026-12-12T12:34:40Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 19,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 198,
-    "commentCount": 133,
-    "lang": "en",
-    "thumbnailUrl": "https://no-slop-ui.dev/comparison.png?v=3",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://no-slop-ui.dev/",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-gngial",
-    "itemType": "trending",
-    "title": "PostHog got attacked and what we're doing about it",
-    "publishedAt": "2026-12-11T22:46:00Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 18,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 187,
-    "commentCount": 111,
-    "lang": "en",
-    "thumbnailUrl": "https://res.cloudinary.com/dmukukwp6/image/upload/posthog_got_attacked_here_s_what_we_re_doing_about_it_0ab2baaf74.png",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://posthog.com/blog/posthog-attack-dec-2026",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-d393v5",
-    "itemType": "trending",
-    "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-    "publishedAt": "2026-12-13T04:34:55Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 18,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 187,
-    "commentCount": 23,
-    "lang": "en",
-    "thumbnailUrl": "https://opengraph.githubassets.com/df2c26f7e4582dc3da3dc1e7868638b837e83e5c3b2ec470586888234dacaed6/vegantransistor/BoschSmartHome",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-5gf7j3",
-    "itemType": "trending",
-    "title": "RScode: A VSCode Clone in Rust",
-    "publishedAt": "2026-12-13T04:45:00Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 17,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 174,
-    "commentCount": 144,
-    "lang": "en",
-    "thumbnailUrl": "https://repository-images.githubusercontent.com/1471593203/4164794c-08aa-4f51-a705-8ea384fd4f13",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://github.com/rokartur/rscode",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-d7s5iu",
-    "itemType": "trending",
-    "title": "Show HN: Low-Poly Version of Helsinki",
-    "publishedAt": "2026-12-07T09:06:16Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 157,
-    "commentCount": 52,
-    "lang": "en",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://helsinki.catjam.fi/",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-q8w1se",
-    "itemType": "trending",
-    "title": "The smooth 4D Poincaré conjecture is false",
-    "publishedAt": "2026-12-07T11:53:21Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 159,
-    "commentCount": 127,
-    "lang": "en",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "hackernews-pkdw9g",
-    "itemType": "trending",
-    "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
-    "publishedAt": "2026-12-12T20:33:39Z",
-    "sourceName": "hackernews",
-    "tier": "T3",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [],
-    "matchedCompanies": [],
-    "points": 153,
-    "commentCount": 45,
-    "lang": "en",
-    "thumbnailUrl": "https://opengraph.githubassets.com/a59d458a80cd330d0e0312b683a93d043cd4bf301c87253e1d5588e5075841e8/Pauli1Go/a12z-linux",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://github.com/Pauli1Go/a12z-linux",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "robot_report-k79fu9",
-    "itemType": "trending",
-    "title": "Why cataract surgery is an eye-opening challenge for robots",
-    "publishedAt": "2026-12-11T18:52:13.000Z",
-    "sourceName": "robot_report",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.therobotreport.com/why-cataract-surgery-is-an-eye-opening-challenge-for-robots",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "robot_report-vg9sq0",
-    "itemType": "trending",
-    "title": "How Hai Robotics doubled its contracted robots in three months",
-    "publishedAt": "2026-12-10T23:49:12.000Z",
-    "sourceName": "robot_report",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "thumbnailUrl": "https://www.therobotreport.com/wp-content/uploads/2026/12/hairobotics-featured.jpg",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "robot_report-dsomwj",
-    "itemType": "trending",
-    "title": "Black Forest Labs acquires mimic robotics",
-    "publishedAt": "2026-12-10T21:46:09.000Z",
-    "sourceName": "robot_report",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "robot_report-m95zrp",
-    "itemType": "trending",
-    "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
-    "publishedAt": "2026-12-10T16:27:27.000Z",
-    "sourceName": "robot_report",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "thumbnailUrl": "https://www.therobotreport.com/wp-content/uploads/2026/09/09_2026_Gen-7_Jake_Images-08-featured.jpg",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "robot_report-zhjo4s",
-    "itemType": "trending",
-    "title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
-    "publishedAt": "2026-12-09T23:29:14.000Z",
-    "sourceName": "robot_report",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "thumbnailUrl": "https://www.therobotreport.com/wp-content/uploads/2026/12/ARLOG-picking-robot.jpg",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "robot_report-pgujee",
-    "itemType": "trending",
-    "title": "Inside Neuralink’s brain-controlled robot arm",
-    "publishedAt": "2026-12-09T19:41:35.000Z",
-    "sourceName": "robot_report",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "thumbnailUrl": "https://www.therobotreport.com/wp-content/uploads/2026/12/neuralink-study-featured.jpg",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "robot_report-2at61l",
-    "itemType": "trending",
-    "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
-    "publishedAt": "2026-12-09T15:40:38.000Z",
-    "sourceName": "robot_report",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "thumbnailUrl": "https://www.therobotreport.com/wp-content/uploads/2026/12/JJ-monarch-featured.jpg",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "robot_report-l9y5nt",
-    "itemType": "trending",
-    "title": "Burro’s mobile robots finding new fields of work",
-    "publishedAt": "2026-12-08T18:44:41.000Z",
-    "sourceName": "robot_report",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "thumbnailUrl": "https://www.therobotreport.com/wp-content/uploads/2026/12/Burro-Grande-44-Towing-featured.jpg",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "robot_report-52vkc6",
-    "itemType": "trending",
-    "title": "AMD acquires robotics simulation developer Robotec.ai",
-    "publishedAt": "2026-12-07T22:08:42.000Z",
-    "sourceName": "robot_report",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "robot_report-styqgr",
-    "itemType": "trending",
-    "title": "Inside Motional’s road to driverless robotaxis with Uber",
-    "publishedAt": "2026-12-07T18:53:47.000Z",
-    "sourceName": "robot_report",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "robot_report-t3vqw1",
-    "itemType": "trending",
-    "title": "How to choose the right perception for mobile robots",
-    "publishedAt": "2026-12-05T16:01:05.000Z",
-    "sourceName": "robot_report",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "robot_report-bdouln",
-    "itemType": "trending",
-    "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
-    "publishedAt": "2026-12-04T19:25:21.000Z",
-    "sourceName": "robot_report",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "thumbnailUrl": "https://www.therobotreport.com/wp-content/uploads/2026/11/Inbolt_Bolt_tightening_engine_station_vision_guidance-featured.jpg",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "ieee_spectrum_robotics-g992ll",
-    "itemType": "trending",
-    "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
-    "publishedAt": "2026-11-16T14:00:02.000Z",
-    "sourceName": "ieee_spectrum_robotics",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "thumbnailUrl": "https://spectrum.ieee.org/media-library/image.jpg?id=68667045&width=1200&height=600&coordinates=0%2C50%2C0%2C50",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://spectrum.ieee.org/telesurgery-stroke",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "ieee_spectrum_robotics-odczo0",
-    "itemType": "trending",
-    "title": "Why Skydio Built a Lopsided Drone",
-    "publishedAt": "2026-11-15T14:00:02.000Z",
-    "sourceName": "ieee_spectrum_robotics",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "thumbnailUrl": "https://spectrum.ieee.org/media-library/image.jpg?id=68671751&width=1200&height=600&coordinates=0%2C357%2C0%2C358",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "ieee_spectrum_robotics-42a4vv",
-    "itemType": "trending",
-    "title": "Are Drone Ports the Next Annoying Tech Neighbor?",
-    "publishedAt": "2026-11-04T18:47:21.000Z",
-    "sourceName": "ieee_spectrum_robotics",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "thumbnailUrl": "https://spectrum.ieee.org/media-library/a-worker-walking-amidst-several-delivery-drones-on-a-launch-pad-in-an-urban-chinese-city.jpg?id=68592213&width=1200&height=600&coordinates=0%2C591%2C0%2C34",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://spectrum.ieee.org/drone-delivery-noise",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "ieee_spectrum_robotics-bu063d",
-    "itemType": "trending",
-    "title": "Q&A: Mars Perseverance Rover Sets a Distance Record",
-    "publishedAt": "2026-10-13T15:02:04.000Z",
-    "sourceName": "ieee_spectrum_robotics",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "thumbnailUrl": "https://spectrum.ieee.org/media-library/a-long-trail-of-tire-tracks-left-across-mars-dusty-surface-by-a-space-rover.jpg?id=68423735&width=1200&height=600&coordinates=0%2C434%2C0%2C397",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://spectrum.ieee.org/mars-rover-distance-record",
-        "kind": "canonical"
-      }
-    ],
-    "read": false,
-    "starred": false
-  },
-  {
-    "id": "ieee_spectrum_robotics-rspcd2",
-    "itemType": "trending",
-    "title": "A Day in the Life of a Roboticist: Charlie Kemp",
-    "publishedAt": "2026-09-28T21:48:56.000Z",
-    "sourceName": "ieee_spectrum_robotics",
-    "tier": "T1",
-    "priority": "P2",
-    "score": 15,
-    "matchedKeywords": [
-      "robotics/llm(en)"
-    ],
-    "matchedCompanies": [],
-    "lang": "en",
-    "thumbnailUrl": "https://assets.robotsguide.com/images/7p2whiua/production/2feb62d2816501e7faafd7001930f2f299a46ace-1609x889.jpg?rect=0,23,1609,845&w=1200&h=630",
-    "links": [
-      {
-        "label": "원문",
-        "url": "https://robotsguide.com/learn/a-day-in-the-life-of-a-roboticist-charlie-kemp",
         "kind": "canonical"
       }
     ],
