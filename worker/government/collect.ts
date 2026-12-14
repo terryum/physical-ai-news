@@ -12,8 +12,13 @@ import { boardApiDetail, boardApiPage, usesBoardApi } from "./board-api";
 import { absoluteLink, parseBoard, parseDetail, type Board } from "./parse";
 
 const WINDOW = 90 * 86400000;
-const REQUEST_MS = 8000;
+const REQUEST_MS = 15_000;
 const MAX_PAGES = 45;
+const MAX_REQUESTS = 16;
+const MAX_PER_HOST = 3;
+const activeHosts = new Map<string, number>();
+const pendingRequests: { host: string; start: () => void }[] = [];
+let activeRequests = 0;
 
 export interface Program {
   id: string;
@@ -69,28 +74,72 @@ export function matchGovernmentPrograms(item: RawItem, programs: Program[]) {
   return matches.length > 0 || topics.length > 0 || TOPICS.test(content) || /\bM[.·-]\s*AX\b/i.test(`${item.title} ${item.description ?? ""}`);
 }
 
-function request(url: string, init?: RequestInit) {
-  return fetch(url, {
-    headers: { "User-Agent": "Mozilla/5.0 (compatible; PhysicalAINews/1.0)", Accept: "text/html,application/xml,*/*" },
-    signal: AbortSignal.timeout(REQUEST_MS),
-    ...init,
-  }).then((response) => {
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    return response;
+function startRequests() {
+  while (activeRequests < MAX_REQUESTS) {
+    const index = pendingRequests.findIndex(({ host }) => (activeHosts.get(host) ?? 0) < MAX_PER_HOST);
+    if (index === -1) return;
+    const [{ host, start }] = pendingRequests.splice(index, 1);
+    activeRequests++;
+    activeHosts.set(host, (activeHosts.get(host) ?? 0) + 1);
+    start();
+  }
+}
+
+function download(url: string, init?: RequestInit, maxSize?: number) {
+  const host = new URL(url).hostname.replace(/^www\./, "");
+  return new Promise<{ url: string; data: Buffer }>((resolve, reject) => {
+    pendingRequests.push({ host, start: async () => {
+      try {
+        const response = await fetch(url, {
+          ...init,
+          headers: { "User-Agent": "Mozilla/5.0 (compatible; PhysicalAINews/1.0)", Accept: "text/html,application/xml,*/*", ...init?.headers },
+          signal: AbortSignal.timeout(REQUEST_MS),
+        });
+        if (!response.ok) {
+          await response.body?.cancel();
+          throw new Error(`HTTP ${response.status}`);
+        }
+        if (maxSize && Number(response.headers.get("content-length")) > maxSize) {
+          await response.body?.cancel();
+          throw new Error("첨부 8MB 초과");
+        }
+        const data = Buffer.from(await response.arrayBuffer());
+        if (maxSize && data.length > maxSize) throw new Error("첨부 8MB 초과");
+        resolve({ url: response.url || url, data });
+      } catch (error) {
+        reject(error);
+      } finally {
+        activeRequests--;
+        activeHosts.set(host, (activeHosts.get(host) ?? 1) - 1);
+        startRequests();
+      }
+    } });
+    startRequests();
   });
+}
+
+async function retryRead<T>(read: () => Promise<T>) {
+  try {
+    return await read();
+  } catch (error) {
+    if (!(error instanceof Error) || !(error.name === "TimeoutError" || error.message === "fetch failed" ||
+      /^HTTP (?:408|429|50[0234])$/.test(error.message))) throw error;
+    await new Promise((resolve) => setTimeout(resolve, 1000));
+    return read();
+  }
 }
 
 export async function getPage(url: string, encoding = "utf-8") {
-  const response = await request(url);
-  return { html: new TextDecoder(encoding).decode(await response.arrayBuffer()), url: response.url || url };
+  const response = await download(url);
+  return { html: new TextDecoder(encoding).decode(response.data), url: response.url };
 }
 
 async function postJson(url: string, data: Record<string, unknown>, headers: Record<string, string> = {}) {
-  const response = await request(url, {
+  const response = await download(url, {
     method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json", ...headers },
     body: JSON.stringify(data),
   });
-  const result = await response.json();
+  const result: unknown = JSON.parse(response.data.toString("utf8"));
   if (!result || typeof result !== "object" || Array.isArray(result)) throw new Error("공개 API 응답 구조 오류");
   return result as Record<string, unknown>;
 }
@@ -121,13 +170,13 @@ async function readList(board: Board, cutoff: number, errors: string[], maxPages
   const items = new Map<string, RawItem>();
   for (let page = 1; page <= maxPages; page++) {
     try {
-      const { items: rows, total } = fromBoardApi ? await boardApiPage(board, page, postJson) : await (async () => {
+      const { items: rows, total } = await retryRead(() => fromBoardApi ? boardApiPage(board, page, postJson) : (async () => {
         const result = await getPage(listPage(board, page), board.encoding);
         const $ = cheerio.load(result.html);
         const total = $("[id^=page-total]").first().text() ||
           $(".current_page").first().text().match(/\/\s*(\d+)\s*$/)?.[1];
         return { items: parseBoard(result.html, board, result.url), total: Number(total) };
-      })();
+      })());
       if (!rows.length) break;
       if (rows.every((row) => items.has(row.url))) {
         errors.push(`목록 ${page}쪽 반복`);
@@ -136,7 +185,7 @@ async function readList(board: Board, cutoff: number, errors: string[], maxPages
       for (const row of rows) items.set(row.url, row);
       if (!board.pageParam && !fromBoardApi) break;
       if (total && page >= total) break;
-      if (rows.every((row) => koreaTimestamp(row.publishedAt) < cutoff &&
+      if (rows.every((row) => koreaTimestamp(row.publishedAt ?? row.gov?.opensAt) < cutoff &&
         !(koreaTimestamp(row.deadlineAt, true) >= cutoff + WINDOW))) break;
       if (page === maxPages) errors.push(`목록 ${maxPages}쪽에서 확인 범위 종료`);
     } catch (error) {
@@ -201,11 +250,8 @@ async function attachmentText(html: string, base: string, errors: string[]) {
     files.set(url, { url, format: ext, priority });
   });
   const texts = await Promise.allSettled([...files.values()].sort((a, b) => b.priority - a.priority).slice(0, 8).map(async ({ url, format }) => {
-    const response = await request(url);
-    if (Number(response.headers.get("content-length")) > 8_000_000) throw new Error("첨부 8MB 초과");
-    const buffer = Buffer.from(await response.arrayBuffer());
-    if (buffer.length > 8_000_000) throw new Error("첨부 8MB 초과");
-    const text = extractAttachment(buffer, format);
+    const { data } = await download(url, undefined, 8_000_000);
+    const text = extractAttachment(data, format);
     if (!text.trim()) throw new Error(`${format.toUpperCase()} 첨부에 읽을 수 있는 공고문 없음`);
     return text;
   }));
@@ -235,7 +281,9 @@ export async function collectBoard(board: Board, programs: Program[], now: numbe
     return [] as RawItem[];
   });
   const backfillUrls = new Set(board.seed);
-  const pending = new Map(rows.filter((item) => inWindow(item, now)).map((item) => [item.url, item]));
+  const pending = new Map(rows.filter((item) => inWindow(item, now) &&
+    (matchGovernmentPrograms(item, programs) || /공고|과제|RFP|기술개발|지원|실증|설명회|의견\s*수렴/i.test(item.title)))
+    .map((item) => [item.url, item]));
   for (const url of backfillUrls) {
     if (!pending.has(url)) pending.set(url, { sourceId, title: "", url, gov: { stage: board.stage ?? "policy", agency: board.agency } });
   }
@@ -264,7 +312,8 @@ export async function collectBoard(board: Board, programs: Program[], now: numbe
           if (backfillUrls.has(row.url)) backfill++;
           return item;
         }
-        const detail = await getPage(row.url, board.encoding);
+        const read = () => getPage(row.url, board.encoding);
+        const detail = await (backfillUrls.has(row.url) ? retryRead(read) : read());
         const item = parseDetail(detail.html, board, row);
         if (backfillUrls.has(row.url)) backfill++;
         const relevant = matchGovernmentPrograms(item, programs);
