@@ -201,7 +201,8 @@ test("briefing dates and new or revised deadlines create stable alert events", (
   const event = item(raw);
   const call = ministry();
   call.gov!.topics = ["factory"];
-  const first = buildGovernmentAlerts([], [event, call], [], now);
+  const job = { ...call, id: "job", title: "제조 AX 담당 공모 직위 최종 합격자 공고" };
+  const first = buildGovernmentAlerts([], [event, call, job], [], now);
   assert.equal(first.alerts.filter(({ kind }) => kind === "briefing").length, 5);
   assert.equal(first.alerts.filter(({ kind }) => kind === "new").length, 1);
   const again = buildGovernmentAlerts([event, call], [event, call], [], now + 1000, first);

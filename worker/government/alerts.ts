@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { readFileSync, renameSync, writeFileSync } from "node:fs";
-import { koreaTimestamp, type GovernmentTopic } from "../../src/data/government";
+import { koreaTimestamp, normalizeGovernmentSearch, type GovernmentTopic } from "../../src/data/government";
 import type { Item, ItemLink } from "../../src/data/types";
 import type { BoardResult } from "./collect";
 
@@ -13,6 +13,7 @@ export interface GovernmentAlert {
   kind: "new" | "preview" | "changed" | "cancelled" | "registration" | "briefing";
   title: string;
   occurredAt: string;
+  publishedAt?: string;
   dueDate?: string;
   deadlineAt?: string;
   previousDeadlineAt?: string;
@@ -33,20 +34,42 @@ interface AlertFeed {
   alerts: GovernmentAlert[];
 }
 
+const ADMINISTRATIVE = /채용|공모\s*직위|합격자|서류전형|면접시험|(?:선정|심사|평가)\s*결과|수상기업|입찰|위탁운용사|행정\s*예고|멘토단|수준확인|정책자금\s*융자|공급기업(?:관|\s*pool)|통합\s*공고/i;
+const DIRECT_SUPPORT = /로봇활용제조혁신|제조로봇|로봇자동화|공정자동화|로봇도입|로봇실증|지능형로봇|협동로봇|휴머노이드|스마트공장구축|스마트공장보급|자율제조|피지컬ai|physicalai|자율실험|실험실자동화|연구실자동화|labautomation|바이오파운드리/iu;
+const DEVELOPMENT_CALL = /신규(?:지원)?(?:대상)?과제|기술개발|연구개발|rfp|실증/iu;
+
+function alertCandidate(item: Item) {
+  const gov = item.gov;
+  if (!gov || (gov.topics?.length ?? 0) === 0 || ADMINISTRATIVE.test(item.title)) return false;
+  const text = normalizeGovernmentSearch(item.title);
+  if (gov.stage === "event") return /설명회|공청회/.test(text) &&
+    (DIRECT_SUPPORT.test(text) || Boolean(gov.programIds?.length));
+  if (DIRECT_SUPPORT.test(text)) return true;
+  return DEVELOPMENT_CALL.test(text) && Boolean(item.deadlineAt) && (
+    gov.topics?.includes("laboratory") ||
+    gov.topics?.includes("roboticsResearch") && /로봇|휴머노이드|기계장비/.test(text) ||
+    Boolean(gov.rfpId && gov.programIds?.length)
+  );
+}
+
 export function buildGovernmentAlerts(previous: Item[], current: Item[], boards: BoardResult[], now: number, feed?: AlertFeed): AlertFeed {
   const generatedAt = new Date(now).toISOString();
   const today = kstDate(now);
   const previousById = new Map(previous.map((item) => [item.id, item]));
   const identities: Record<string, string> = {};
+  const currentByNotice = new Map(current.filter(alertCandidate).map((item) => [
+    [item.id, ...(item.previousIds ?? [])].map((id) => feed?.identities[id]).find(Boolean) ?? item.id,
+    item,
+  ]));
   const alerts = new Map((feed?.alerts ?? []).filter((event) => !event.dueDate &&
+    (currentByNotice.has(event.noticeId) || event.kind === "cancelled" && !ADMINISTRATIVE.test(event.title)) &&
     koreaTimestamp(event.occurredAt) >= now - 30 * DAY &&
     (event.kind === "cancelled" || !event.deadlineAt || koreaTimestamp(event.deadlineAt, true) >= now))
     .map((event) => [event.id, event]));
 
   for (const item of current) {
     const gov = item.gov;
-    if (!gov?.topics?.length && !gov?.programIds?.includes("robot-manufacturing-innovation")) continue;
-    if (!gov) continue;
+    if (!gov || !alertCandidate(item)) continue;
     const aliases = [item.id, ...(item.previousIds ?? [])];
     const old = aliases.map((id) => previousById.get(id)).find(Boolean);
     const noticeId = aliases.map((id) => feed?.identities[id]).find(Boolean) ?? old?.id ?? item.id;
@@ -55,7 +78,7 @@ export function buildGovernmentAlerts(previous: Item[], current: Item[], boards:
     const emit = (kind: GovernmentAlert["kind"], key: string, fields: Partial<GovernmentAlert> = {}) => {
       const id = createHash("sha256").update(`${noticeId}:${kind}:${key}`).digest("hex").slice(0, 20);
       if (alerts.has(id)) return;
-      alerts.set(id, { id, noticeId, kind, title: item.title, occurredAt: generatedAt, deadlineAt: item.deadlineAt,
+      alerts.set(id, { id, noticeId, kind, title: item.title, occurredAt: generatedAt, publishedAt: item.publishedAt, deadlineAt: item.deadlineAt,
         noticeNumber: gov.noticeNumber, topics: gov.topics ?? [], eligibility: gov.eligibility?.slice(0, 500),
         evidence: gov.eligibilityEvidence?.slice(0, 8), links: relevantLinks, ...fields });
     };
