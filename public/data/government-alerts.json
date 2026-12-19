@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T01:06:51.494Z",
+  "generatedAt": "2026-12-19T00:59:08.143Z",
   "identities": {
     "bizinfo-x914pu": "bizinfo-x914pu",
     "mss-i23696": "mss-i23696",
@@ -16,7 +16,6 @@
     "korea_robot_assoc-6kqwpp": "kiria_noti-1ywpfa",
     "bizinfo_event-jhpge6": "kiria_noti-1ywpfa",
     "daejeon_briefing-uq7dyj": "kiria_noti-1ywpfa",
-    "bizinfo-x94xrz": "bizinfo-x94xrz",
     "mss_policy-yzwbuq": "mss_policy-yzwbuq",
     "mss_policy-4sj82y": "mss_policy-4sj82y",
     "smart_factory_event-7rcpmu": "smart_factory_event-7rcpmu",
@@ -188,7 +187,7 @@
     },
     {
       "id": "khidi",
-      "status": "degraded"
+      "status": "ok"
     },
     {
       "id": "smart_factory",
@@ -236,11 +235,11 @@
     },
     {
       "id": "kros",
-      "status": "ok"
+      "status": "failed"
     },
     {
       "id": "kros_bbs2",
-      "status": "ok"
+      "status": "failed"
     },
     {
       "id": "smtech",
@@ -287,33 +286,6 @@
           "kind": "apply"
         }
       ]
-    },
-    {
-      "id": "82cfb5cc5979781e2c32",
-      "noticeId": "kiria_noti-1ywpfa",
-      "kind": "briefing",
-      "title": "로봇활용 제조혁신 지원사업 지역별 설명회 개최 안내",
-      "occurredAt": "2026-12-18T01:06:51.494Z",
-      "publishedAt": "2026-11-30",
-      "topics": [
-        "factory",
-        "roboticsResearch"
-      ],
-      "evidence": [
-        "로봇 도입을 희망하는 수요기업 및 사업 참여를 희망하는 공급기업의 이해를 돕기 위해 지역별 설명회를 개최합니다.",
-        ") (수요기업",
-        "(수요기업 )"
-      ],
-      "links": [
-        {
-          "label": "원문",
-          "url": "https://www.kiria.org/portal/info/portalInfoNotiDetail.do?notiSeq=NOTI_000000000001125",
-          "kind": "canonical"
-        }
-      ],
-      "dueDate": "2026-12-18",
-      "location": "광주",
-      "startsAt": "2026-12-18T14:00:00+09:00"
     },
     {
       "id": "c001fa4f899510201bea",
