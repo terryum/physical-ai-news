@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T00:59:08.143Z",
+  "generatedAt": "2026-12-20T00:19:33.874Z",
   "identities": {
     "bizinfo-x914pu": "bizinfo-x914pu",
     "mss-i23696": "mss-i23696",
@@ -46,12 +46,12 @@
     "smart_factory-s82df7": "smart_factory-2wf6rz",
     "smart_factory-s82df5": "smart_factory-2wf6rz",
     "smart_factory-3mn7zf": "smart_factory-2wf6rz",
-    "smart_factory-519vn3": "smart_factory-2wf6rz",
-    "smart_factory-yr4s6m": "smart_factory-2wf6rz",
-    "smart_factory-jm96rv": "smart_factory-2wf6rz",
     "smart_factory-jm96ru": "smart_factory-2wf6rz",
-    "smart_factory-jm96rt": "smart_factory-2wf6rz",
+    "smart_factory-jm96rv": "smart_factory-2wf6rz",
+    "smart_factory-yr4s6m": "smart_factory-2wf6rz",
     "smart_factory-ool0wg": "smart_factory-2wf6rz",
+    "smart_factory-519vn3": "smart_factory-2wf6rz",
+    "smart_factory-jm96rt": "smart_factory-2wf6rz",
     "smart_factory-c8gemr": "smart_factory-2wf6rz",
     "smart_factory-c8gems": "smart_factory-2wf6rz",
     "smart_factory-c8gemt": "smart_factory-2wf6rz",
@@ -59,9 +59,9 @@
     "smart_factory-hhehwr": "smart_factory-2wf6rz",
     "smart_factory-hhehwq": "smart_factory-2wf6rz",
     "smart_factory-mjqc1d": "smart_factory-2wf6rz",
-    "smart_factory-ctmm2f": "smart_factory-2wf6rz",
     "smart_factory-wvu99j": "smart_factory-2wf6rz",
     "smart_factory-wvu99i": "smart_factory-2wf6rz",
+    "smart_factory-ctmm2f": "smart_factory-2wf6rz",
     "smart_factory-irite8": "smart_factory-2wf6rz",
     "kiat-r4vgc": "kiat-r4vgc",
     "bizinfo-x9163t": "bizinfo-x9163t",
@@ -72,8 +72,8 @@
     "smart_factory-qtfprj": "smart_factory-qtfprj",
     "bizinfo-x91sbz": "bizinfo-x91sbz",
     "smart_factory-gmo4j5": "smart_factory-gmo4j5",
-    "smart_factory-n25qq": "smart_factory-n25qq",
     "smart_factory-n25qr": "smart_factory-n25qq",
+    "smart_factory-n25qq": "smart_factory-n25qq",
     "keit_itech-3mfcnt": "keit_itech-3mfcnt"
   },
   "sources": [
@@ -187,7 +187,7 @@
     },
     {
       "id": "khidi",
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "smart_factory",
