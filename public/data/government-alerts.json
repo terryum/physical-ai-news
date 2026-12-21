@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T00:19:33.874Z",
+  "generatedAt": "2026-12-21T00:51:52.058Z",
   "identities": {
     "bizinfo-x914pu": "bizinfo-x914pu",
     "mss-i23696": "mss-i23696",
@@ -29,7 +29,6 @@
     "bizinfo-x91scr": "bizinfo-x91scr",
     "kiria-3ytdhe": "kiria-tcqogb",
     "kiria-tcqogb": "kiria-tcqogb",
-    "bizinfo-x92dwn": "bizinfo-x92dwn",
     "nrf_preview-ta0ans": "nrf_preview-ta0ans",
     "nrf_preview-ta0b7l": "nrf_preview-ta0b7l",
     "nrf_preview-ta0beh": "nrf_preview-ta0beh",
@@ -58,9 +57,9 @@
     "smart_factory-hhehws": "smart_factory-2wf6rz",
     "smart_factory-hhehwr": "smart_factory-2wf6rz",
     "smart_factory-hhehwq": "smart_factory-2wf6rz",
-    "smart_factory-mjqc1d": "smart_factory-2wf6rz",
     "smart_factory-wvu99j": "smart_factory-2wf6rz",
     "smart_factory-wvu99i": "smart_factory-2wf6rz",
+    "smart_factory-mjqc1d": "smart_factory-2wf6rz",
     "smart_factory-ctmm2f": "smart_factory-2wf6rz",
     "smart_factory-irite8": "smart_factory-2wf6rz",
     "kiat-r4vgc": "kiat-r4vgc",
@@ -235,11 +234,11 @@
     },
     {
       "id": "kros",
-      "status": "failed"
+      "status": "ok"
     },
     {
       "id": "kros_bbs2",
-      "status": "failed"
+      "status": "ok"
     },
     {
       "id": "smtech",
@@ -421,35 +420,6 @@
         {
           "label": "원문",
           "url": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0229&pbancSn=2",
-          "kind": "canonical"
-        }
-      ]
-    },
-    {
-      "id": "accb446b27dcc18d63e5",
-      "noticeId": "nrf_preview-ta0rmb",
-      "kind": "preview",
-      "title": "2027년도 바이오·의료기술개발사업 내 신규 세부사업(임상·인체유래물 연계 AI 정밀의료 연구거점 구축) 사전공고 및 연구자의견수렴 안내(차세대바이오단 소관)",
-      "occurredAt": "2026-12-14T01:47:25.962Z",
-      "deadlineAt": "2026-12-20T13:00:00+09:00",
-      "topics": [
-        "laboratory",
-        "roboticsResearch"
-      ],
-      "evidence": [
-        "지원기간 2027.04 ~ 2030.12 정부지원금 77,000백만원",
-        "☞ 출연연이 총괄주관연구개발기관으로서 인프라 중점 기관 역할을 수행하는 경우에 한하여 참여 가능",
-        "- (공동활용 범위) 여러 Main loop 사이 검체 관리·품질 확인·결과 환류 등의 공통 기반 기능 및 기술적",
-        "- (공동활용) 합성신약·차세대신약 거점과 모델·인프라를 상호 연계하고, 적법한 제공 범위에서 외부 연구기관·기업",
-        "실증 및 권역 외 병원·타 거점과 데이터·모델·인프라 공동활용체계 마련",
-        "(총괄주관연구개발기관의 연구개발내용)",
-        "- 합성신약·차세대신약 거점 및 외부 수요기관과 공동연구·인프라 활용을 촉진하고, 멤버십 등",
-        "1건 이상 포함하여 기술별 수요기관·후속 검증 경로와 증빙을 관리"
-      ],
-      "links": [
-        {
-          "label": "원문",
-          "url": "https://plan.nrf.re.kr/site/kor/html/sub01/0103.html?mode=V&site_dvs_cd=kor&mng_no=11044",
           "kind": "canonical"
         }
       ]
