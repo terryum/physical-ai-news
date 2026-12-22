@@ -1,8 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T00:51:52.058Z",
+  "generatedAt": "2026-12-22T02:58:45.608Z",
   "identities": {
+    "bizinfo-x914md": "bizinfo-x914md",
     "bizinfo-x914pu": "bizinfo-x914pu",
+    "kiria_noti-1ywpg8": "kiria_noti-1ywpg8",
     "mss-i23696": "mss-i23696",
     "mss-nwmeug": "mss-i23696",
     "smart_factory-rcv5e8": "mss-i23696",
@@ -17,7 +19,6 @@
     "bizinfo_event-jhpge6": "kiria_noti-1ywpfa",
     "daejeon_briefing-uq7dyj": "kiria_noti-1ywpfa",
     "mss_policy-yzwbuq": "mss_policy-yzwbuq",
-    "mss_policy-4sj82y": "mss_policy-4sj82y",
     "smart_factory_event-7rcpmu": "smart_factory_event-7rcpmu",
     "mss_policy-tgqnsy": "mss_policy-tgqnsy",
     "mss-1kr74m": "mss-1kr74m",
@@ -42,14 +43,14 @@
     "smart_factory-f81gvh": "smart_factory-2wf6rz",
     "smart_factory-d36s0e": "smart_factory-2wf6rz",
     "smart_factory-s82df6": "smart_factory-2wf6rz",
-    "smart_factory-s82df7": "smart_factory-2wf6rz",
     "smart_factory-s82df5": "smart_factory-2wf6rz",
+    "smart_factory-s82df7": "smart_factory-2wf6rz",
     "smart_factory-3mn7zf": "smart_factory-2wf6rz",
-    "smart_factory-jm96ru": "smart_factory-2wf6rz",
-    "smart_factory-jm96rv": "smart_factory-2wf6rz",
     "smart_factory-yr4s6m": "smart_factory-2wf6rz",
     "smart_factory-ool0wg": "smart_factory-2wf6rz",
+    "smart_factory-jm96ru": "smart_factory-2wf6rz",
     "smart_factory-519vn3": "smart_factory-2wf6rz",
+    "smart_factory-jm96rv": "smart_factory-2wf6rz",
     "smart_factory-jm96rt": "smart_factory-2wf6rz",
     "smart_factory-c8gemr": "smart_factory-2wf6rz",
     "smart_factory-c8gems": "smart_factory-2wf6rz",
@@ -170,7 +171,7 @@
     },
     {
       "id": "iris_upcoming",
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "msit",
@@ -246,6 +247,38 @@
     }
   ],
   "alerts": [
+    {
+      "id": "9213ab67a35e92adaad1",
+      "noticeId": "bizinfo-x914md",
+      "kind": "new",
+      "title": "2027년 기술확산형 협업지능 피지컬AI 연구개발사업 현장실증 R&D 프로젝트 참여 컨소시엄 모집 공고",
+      "occurredAt": "2026-12-22T02:58:45.608Z",
+      "publishedAt": "2026-12-21T11:27:00+09:00",
+      "deadlineAt": "2027-01-08",
+      "noticeNumber": "2026-25",
+      "topics": [
+        "factory",
+        "roboticsResearch"
+      ],
+      "eligibility": "중소기업",
+      "evidence": [
+        "- 현장실증 수요기업, 핵심기술연구기관, 기술공급기업으로 구성한다고 명시하여 용어정리",
+        "현장실증 수요기업 1",
+        "현장실증 수요기업 2",
+        "현장실증 수요기업 N",
+        "※ (현장실증 R&D 프로젝트 컨소시엄) 현장실증 R&D 프로젝트를 수행하기 위해 현장실증 수요기업, 기술 공급기업, 핵심기술 연구기관이 협력하여 수행",
+        "ㅇ (지원비용) 프로젝트당 최대 1,000백만원(정부지원금) 기준",
+        "※ 총사업비는 정부지원금과 민간부담금(현물+현금)으로 구성되며, 부가세는 지원되지 않음. 정부지원금 및 사업기간 등은 선정평가(사업비 심의)결과에 따라 조정(감액·증액)될 수 있음",
+        "구분민간부담금 비중민간부담금 중현금 부담 비율①중소기업 (중소기업기본법 제2조)25% 이상10% 이상②중견기업 (중견기업 성장촉진 및 경쟁력 강화에 관한 특별법 제2조제1호)30% 이상13% 이상③공기업 (공공기관의 운영에 관한 법률 제5조제4항제1호)50% 이상15% 이상④지방직영기업·지방공사·지방공단(지방공기업법)①~④ 외의 기업(대기업 등)"
+      ],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128479",
+          "kind": "canonical"
+        }
+      ]
+    },
     {
       "id": "08bd1693fa29e16bde80",
       "noticeId": "bizinfo-x914pu",
