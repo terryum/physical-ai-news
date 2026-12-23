@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T02:58:45.608Z",
+  "generatedAt": "2026-12-23T01:54:04.936Z",
   "identities": {
     "bizinfo-x914md": "bizinfo-x914md",
     "bizinfo-x914pu": "bizinfo-x914pu",
@@ -139,11 +139,11 @@
     },
     {
       "id": "kiro",
-      "status": "failed"
+      "status": "degraded"
     },
     {
       "id": "kiro_notice",
-      "status": "failed"
+      "status": "ok"
     },
     {
       "id": "ntis",
@@ -171,7 +171,7 @@
     },
     {
       "id": "iris_upcoming",
-      "status": "degraded"
+      "status": "ok"
     },
     {
       "id": "msit",
@@ -187,7 +187,7 @@
     },
     {
       "id": "khidi",
-      "status": "degraded"
+      "status": "ok"
     },
     {
       "id": "smart_factory",
