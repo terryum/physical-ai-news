@@ -1,7 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T01:54:04.936Z",
+  "generatedAt": "2026-12-24T02:06:58.651Z",
   "identities": {
+    "iris-ukphj7": "iris-ukphj7",
     "bizinfo-x914md": "bizinfo-x914md",
     "bizinfo-x914pu": "bizinfo-x914pu",
     "kiria_noti-1ywpg8": "kiria_noti-1ywpg8",
@@ -19,11 +20,12 @@
     "bizinfo_event-jhpge6": "kiria_noti-1ywpfa",
     "daejeon_briefing-uq7dyj": "kiria_noti-1ywpfa",
     "mss_policy-yzwbuq": "mss_policy-yzwbuq",
-    "smart_factory_event-7rcpmu": "smart_factory_event-7rcpmu",
-    "mss_policy-tgqnsy": "mss_policy-tgqnsy",
+    "mss-7hfyoy": "mss-1kr74m",
     "mss-1kr74m": "mss-1kr74m",
     "smart_factory-73bf1c": "mss-1kr74m",
     "bizinfo-x917ke": "mss-1kr74m",
+    "smart_factory_event-7rcpmu": "smart_factory_event-7rcpmu",
+    "mss_policy-tgqnsy": "mss_policy-tgqnsy",
     "kiria-3ytdhb": "kiria-tcqoge",
     "kiria-tcqoge": "kiria-tcqoge",
     "srome-hgxjdf": "srome-hgxjdf",
@@ -42,16 +44,16 @@
     "smart_factory-2wf6s0": "smart_factory-2wf6rz",
     "smart_factory-f81gvh": "smart_factory-2wf6rz",
     "smart_factory-d36s0e": "smart_factory-2wf6rz",
-    "smart_factory-s82df6": "smart_factory-2wf6rz",
     "smart_factory-s82df5": "smart_factory-2wf6rz",
+    "smart_factory-s82df6": "smart_factory-2wf6rz",
     "smart_factory-s82df7": "smart_factory-2wf6rz",
     "smart_factory-3mn7zf": "smart_factory-2wf6rz",
-    "smart_factory-yr4s6m": "smart_factory-2wf6rz",
-    "smart_factory-ool0wg": "smart_factory-2wf6rz",
-    "smart_factory-jm96ru": "smart_factory-2wf6rz",
     "smart_factory-519vn3": "smart_factory-2wf6rz",
-    "smart_factory-jm96rv": "smart_factory-2wf6rz",
+    "smart_factory-ool0wg": "smart_factory-2wf6rz",
+    "smart_factory-yr4s6m": "smart_factory-2wf6rz",
     "smart_factory-jm96rt": "smart_factory-2wf6rz",
+    "smart_factory-jm96ru": "smart_factory-2wf6rz",
+    "smart_factory-jm96rv": "smart_factory-2wf6rz",
     "smart_factory-c8gemr": "smart_factory-2wf6rz",
     "smart_factory-c8gems": "smart_factory-2wf6rz",
     "smart_factory-c8gemt": "smart_factory-2wf6rz",
@@ -72,8 +74,8 @@
     "smart_factory-qtfprj": "smart_factory-qtfprj",
     "bizinfo-x91sbz": "bizinfo-x91sbz",
     "smart_factory-gmo4j5": "smart_factory-gmo4j5",
-    "smart_factory-n25qr": "smart_factory-n25qq",
     "smart_factory-n25qq": "smart_factory-n25qq",
+    "smart_factory-n25qr": "smart_factory-n25qq",
     "keit_itech-3mfcnt": "keit_itech-3mfcnt"
   },
   "sources": [
@@ -139,11 +141,11 @@
     },
     {
       "id": "kiro",
-      "status": "degraded"
+      "status": "failed"
     },
     {
       "id": "kiro_notice",
-      "status": "ok"
+      "status": "failed"
     },
     {
       "id": "ntis",
@@ -171,7 +173,7 @@
     },
     {
       "id": "iris_upcoming",
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "msit",
@@ -187,7 +189,7 @@
     },
     {
       "id": "khidi",
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "smart_factory",
@@ -211,7 +213,7 @@
     },
     {
       "id": "bizinfo_event",
-      "status": "degraded"
+      "status": "ok"
     },
     {
       "id": "daejeon_briefing",
@@ -247,6 +249,26 @@
     }
   ],
   "alerts": [
+    {
+      "id": "f110f27552130dd8fb68",
+      "noticeId": "iris-ukphj7",
+      "kind": "new",
+      "title": "2027년 피지컬 AI 기반 스마트항만 자율하역 기술개발 신규과제 선정계획 공고",
+      "occurredAt": "2026-12-24T02:06:58.651Z",
+      "publishedAt": "2026-12-24",
+      "noticeNumber": "2026-1617",
+      "topics": [
+        "roboticsResearch"
+      ],
+      "evidence": [],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025717",
+          "kind": "canonical"
+        }
+      ]
+    },
     {
       "id": "9213ab67a35e92adaad1",
       "noticeId": "bizinfo-x914md",
