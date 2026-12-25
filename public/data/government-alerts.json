@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T02:06:58.651Z",
+  "generatedAt": "2026-12-25T02:01:01.429Z",
   "identities": {
     "iris-ukphj7": "iris-ukphj7",
     "bizinfo-x914md": "bizinfo-x914md",
@@ -24,6 +24,7 @@
     "mss-1kr74m": "mss-1kr74m",
     "smart_factory-73bf1c": "mss-1kr74m",
     "bizinfo-x917ke": "mss-1kr74m",
+    "bizinfo-x91402": "mss-1kr74m",
     "smart_factory_event-7rcpmu": "smart_factory_event-7rcpmu",
     "mss_policy-tgqnsy": "mss_policy-tgqnsy",
     "kiria-3ytdhb": "kiria-tcqoge",
@@ -48,18 +49,18 @@
     "smart_factory-s82df6": "smart_factory-2wf6rz",
     "smart_factory-s82df7": "smart_factory-2wf6rz",
     "smart_factory-3mn7zf": "smart_factory-2wf6rz",
-    "smart_factory-519vn3": "smart_factory-2wf6rz",
-    "smart_factory-ool0wg": "smart_factory-2wf6rz",
-    "smart_factory-yr4s6m": "smart_factory-2wf6rz",
     "smart_factory-jm96rt": "smart_factory-2wf6rz",
     "smart_factory-jm96ru": "smart_factory-2wf6rz",
     "smart_factory-jm96rv": "smart_factory-2wf6rz",
-    "smart_factory-c8gemr": "smart_factory-2wf6rz",
+    "smart_factory-ool0wg": "smart_factory-2wf6rz",
+    "smart_factory-519vn3": "smart_factory-2wf6rz",
+    "smart_factory-yr4s6m": "smart_factory-2wf6rz",
     "smart_factory-c8gems": "smart_factory-2wf6rz",
-    "smart_factory-c8gemt": "smart_factory-2wf6rz",
-    "smart_factory-hhehws": "smart_factory-2wf6rz",
-    "smart_factory-hhehwr": "smart_factory-2wf6rz",
     "smart_factory-hhehwq": "smart_factory-2wf6rz",
+    "smart_factory-hhehwr": "smart_factory-2wf6rz",
+    "smart_factory-hhehws": "smart_factory-2wf6rz",
+    "smart_factory-c8gemt": "smart_factory-2wf6rz",
+    "smart_factory-c8gemr": "smart_factory-2wf6rz",
     "smart_factory-wvu99j": "smart_factory-2wf6rz",
     "smart_factory-wvu99i": "smart_factory-2wf6rz",
     "smart_factory-mjqc1d": "smart_factory-2wf6rz",
@@ -74,8 +75,8 @@
     "smart_factory-qtfprj": "smart_factory-qtfprj",
     "bizinfo-x91sbz": "bizinfo-x91sbz",
     "smart_factory-gmo4j5": "smart_factory-gmo4j5",
-    "smart_factory-n25qq": "smart_factory-n25qq",
     "smart_factory-n25qr": "smart_factory-n25qq",
+    "smart_factory-n25qq": "smart_factory-n25qq",
     "keit_itech-3mfcnt": "keit_itech-3mfcnt"
   },
   "sources": [
@@ -250,12 +251,13 @@
   ],
   "alerts": [
     {
-      "id": "f110f27552130dd8fb68",
+      "id": "796aa96eb354fd460d64",
       "noticeId": "iris-ukphj7",
-      "kind": "new",
+      "kind": "changed",
       "title": "2027년 피지컬 AI 기반 스마트항만 자율하역 기술개발 신규과제 선정계획 공고",
-      "occurredAt": "2026-12-24T02:06:58.651Z",
+      "occurredAt": "2026-12-25T02:01:01.429Z",
       "publishedAt": "2026-12-24",
+      "deadlineAt": "2027-01-28",
       "noticeNumber": "2026-1617",
       "topics": [
         "roboticsResearch"
