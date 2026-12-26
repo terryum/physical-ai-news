@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T02:01:01.429Z",
+  "generatedAt": "2026-12-26T01:57:38.926Z",
   "identities": {
     "iris-ukphj7": "iris-ukphj7",
     "bizinfo-x914md": "bizinfo-x914md",
@@ -82,7 +82,7 @@
   "sources": [
     {
       "id": "mss",
-      "status": "degraded"
+      "status": "failed"
     },
     {
       "id": "motie",
@@ -170,11 +170,11 @@
     },
     {
       "id": "iris_closed",
-      "status": "degraded"
+      "status": "ok"
     },
     {
       "id": "iris_upcoming",
-      "status": "degraded"
+      "status": "ok"
     },
     {
       "id": "msit",
@@ -190,7 +190,7 @@
     },
     {
       "id": "khidi",
-      "status": "degraded"
+      "status": "ok"
     },
     {
       "id": "smart_factory",
@@ -206,15 +206,15 @@
     },
     {
       "id": "bizinfo",
-      "status": "ok"
+      "status": "failed"
     },
     {
       "id": "bizinfo_public",
-      "status": "degraded"
+      "status": "failed"
     },
     {
       "id": "bizinfo_event",
-      "status": "ok"
+      "status": "failed"
     },
     {
       "id": "daejeon_briefing",
@@ -222,7 +222,7 @@
     },
     {
       "id": "mss_policy",
-      "status": "degraded"
+      "status": "failed"
     },
     {
       "id": "msit_budget",
