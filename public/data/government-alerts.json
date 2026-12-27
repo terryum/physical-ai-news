@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T01:57:38.926Z",
+  "generatedAt": "2026-12-27T01:08:09.514Z",
   "identities": {
     "iris-ukphj7": "iris-ukphj7",
     "bizinfo-x914md": "bizinfo-x914md",
@@ -55,14 +55,14 @@
     "smart_factory-ool0wg": "smart_factory-2wf6rz",
     "smart_factory-519vn3": "smart_factory-2wf6rz",
     "smart_factory-yr4s6m": "smart_factory-2wf6rz",
+    "smart_factory-wvu99j": "smart_factory-2wf6rz",
+    "smart_factory-wvu99i": "smart_factory-2wf6rz",
     "smart_factory-c8gems": "smart_factory-2wf6rz",
     "smart_factory-hhehwq": "smart_factory-2wf6rz",
     "smart_factory-hhehwr": "smart_factory-2wf6rz",
     "smart_factory-hhehws": "smart_factory-2wf6rz",
     "smart_factory-c8gemt": "smart_factory-2wf6rz",
     "smart_factory-c8gemr": "smart_factory-2wf6rz",
-    "smart_factory-wvu99j": "smart_factory-2wf6rz",
-    "smart_factory-wvu99i": "smart_factory-2wf6rz",
     "smart_factory-mjqc1d": "smart_factory-2wf6rz",
     "smart_factory-ctmm2f": "smart_factory-2wf6rz",
     "smart_factory-irite8": "smart_factory-2wf6rz",
@@ -82,7 +82,7 @@
   "sources": [
     {
       "id": "mss",
-      "status": "failed"
+      "status": "degraded"
     },
     {
       "id": "motie",
@@ -170,11 +170,11 @@
     },
     {
       "id": "iris_closed",
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "iris_upcoming",
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "msit",
@@ -190,7 +190,7 @@
     },
     {
       "id": "khidi",
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "smart_factory",
@@ -206,15 +206,15 @@
     },
     {
       "id": "bizinfo",
-      "status": "failed"
+      "status": "ok"
     },
     {
       "id": "bizinfo_public",
-      "status": "failed"
+      "status": "degraded"
     },
     {
       "id": "bizinfo_event",
-      "status": "failed"
+      "status": "ok"
     },
     {
       "id": "daejeon_briefing",
@@ -222,7 +222,7 @@
     },
     {
       "id": "mss_policy",
-      "status": "failed"
+      "status": "degraded"
     },
     {
       "id": "msit_budget",
