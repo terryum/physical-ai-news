@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T01:52:28.838Z",
+  "generatedAt": "2026-12-29T04:05:32.224Z",
   "identities": {
     "iris-ukphj7": "iris-ukphj7",
     "ntis-jem8y6": "iris-ukphj7",
@@ -21,13 +21,13 @@
     "bizinfo_event-jhpge6": "kiria_noti-1ywpfa",
     "daejeon_briefing-uq7dyj": "kiria_noti-1ywpfa",
     "mss_policy-yzwbuq": "mss_policy-yzwbuq",
-    "mss-7hfyoy": "mss-1kr74m",
+    "smart_factory_event-7rcpmu": "smart_factory_event-7rcpmu",
+    "mss_policy-tgqnsy": "mss_policy-tgqnsy",
     "mss-1kr74m": "mss-1kr74m",
+    "mss-7hfyoy": "mss-1kr74m",
     "smart_factory-73bf1c": "mss-1kr74m",
     "bizinfo-x917ke": "mss-1kr74m",
     "bizinfo-x91402": "mss-1kr74m",
-    "smart_factory_event-7rcpmu": "smart_factory_event-7rcpmu",
-    "mss_policy-tgqnsy": "mss_policy-tgqnsy",
     "kiria-3ytdhb": "kiria-tcqoge",
     "kiria-tcqoge": "kiria-tcqoge",
     "srome-hgxjdf": "srome-hgxjdf",
@@ -42,6 +42,7 @@
     "ntis-jejuba": "ntis-jejuba",
     "smart_factory-xci4iy": "smart_factory-xci4iy",
     "bizinfo-x915gj": "bizinfo-x915gj",
+    "motie_policy-k10xhs": "motie_policy-k10xhs",
     "smart_factory-2wf6rz": "smart_factory-2wf6rz",
     "smart_factory-2wf6s0": "smart_factory-2wf6rz",
     "smart_factory-f81gvh": "smart_factory-2wf6rz",
@@ -175,7 +176,7 @@
     },
     {
       "id": "iris_upcoming",
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "msit",
@@ -251,6 +252,28 @@
     }
   ],
   "alerts": [
+    {
+      "id": "9cc1c8e2ef6c94ace86f",
+      "noticeId": "smart_factory-wma3bi",
+      "kind": "changed",
+      "title": "2026년 경북 지역특화형(방산·모빌리티) 스마트공장 보급확산 사업(기초단계) 모집공고(2차)_동일수준",
+      "occurredAt": "2026-12-29T04:05:32.224Z",
+      "publishedAt": "2026-12-07",
+      "deadlineAt": "2027-01-15T17:00:00+09:00",
+      "noticeNumber": "2026-610",
+      "topics": [
+        "factory"
+      ],
+      "evidence": [],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0229&pbancSn=2",
+          "kind": "canonical"
+        }
+      ],
+      "previousDeadlineAt": "2026-12-31T17:00:00+09:00"
+    },
     {
       "id": "796aa96eb354fd460d64",
       "noticeId": "iris-ukphj7",
@@ -380,42 +403,6 @@
       "previousDeadlineAt": "2027-01-21"
     },
     {
-      "id": "07a1ab66b469d82c6cb6",
-      "noticeId": "bizinfo-x915gj",
-      "kind": "new",
-      "title": "[경남] 2026년 5차 뿌리기업 맞춤형 제조로봇 공정연구 및 보급사업 지원대상기업 모집 공고",
-      "occurredAt": "2026-12-14T01:58:58.977Z",
-      "deadlineAt": "2026-12-28",
-      "noticeNumber": "2026-449",
-      "topics": [
-        "factory",
-        "roboticsResearch"
-      ],
-      "eligibility": "중소기업",
-      "evidence": [
-        "수요기업 1부",
-        "수요기업",
-        "수요기업명 :",
-        "① 과거 旣지원과제 수혜이력(정부 지원 혹은 지자체 지원금을 통해 지원받은 실적 기재)",
-        "지원금액(천원)",
-        "수행기관명(수요기업 / 공급기업)",
-        "* 컨소시엄 구성기관별 각 1부씩 제출(공급기업, 수요기업)",
-        "위 과제 관련하여 사업 수행기관이 부담하여야 하는 민간부담금을 협약종료일 전까지 사용할 것을 확약하며, 이를 위반할 시 협약 해약, 지원금 환수 및 TP사업 참여제한 등이 이루어짐에 동의합니다."
-      ],
-      "links": [
-        {
-          "label": "원문",
-          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128338",
-          "kind": "canonical"
-        },
-        {
-          "label": "신청",
-          "kind": "apply",
-          "url": "https://www.gntp.or.kr/biz/applyInfo/3872"
-        }
-      ]
-    },
-    {
       "id": "349af3f5c4e1343c1c29",
       "noticeId": "bizinfo-x91631",
       "kind": "changed",
@@ -461,26 +448,6 @@
         }
       ],
       "previousDeadlineAt": "2027-01-06"
-    },
-    {
-      "id": "d827d3abe6f3e6f552de",
-      "noticeId": "smart_factory-wma3bi",
-      "kind": "new",
-      "title": "2026년 경북 지역특화형(방산·모빌리티) 스마트공장 보급확산 사업(기초단계) 모집공고(2차)_동일수준",
-      "occurredAt": "2026-12-14T01:58:58.977Z",
-      "deadlineAt": "2026-12-31T17:00:00+09:00",
-      "noticeNumber": "2026-610",
-      "topics": [
-        "factory"
-      ],
-      "evidence": [],
-      "links": [
-        {
-          "label": "원문",
-          "url": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0229&pbancSn=2",
-          "kind": "canonical"
-        }
-      ]
     },
     {
       "id": "f50dc84b7ec6fc1601ba",
