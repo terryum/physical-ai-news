@@ -1,7 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T04:05:32.224Z",
+  "generatedAt": "2026-12-30T02:21:26.578Z",
   "identities": {
+    "iris-ukpj5r": "iris-ukpj5r",
     "iris-ukphj7": "iris-ukphj7",
     "ntis-jem8y6": "iris-ukphj7",
     "bizinfo-x914md": "bizinfo-x914md",
@@ -38,7 +39,6 @@
     "nrf_preview-ta0b7l": "nrf_preview-ta0b7l",
     "nrf_preview-ta0beh": "nrf_preview-ta0beh",
     "nrf_preview-ta0rmb": "nrf_preview-ta0rmb",
-    "ntis-je38j6": "ntis-je38j6",
     "ntis-jejuba": "ntis-jejuba",
     "smart_factory-xci4iy": "smart_factory-xci4iy",
     "bizinfo-x915gj": "bizinfo-x915gj",
@@ -52,13 +52,13 @@
     "smart_factory-s82df7": "smart_factory-2wf6rz",
     "smart_factory-3mn7zf": "smart_factory-2wf6rz",
     "smart_factory-519vn3": "smart_factory-2wf6rz",
+    "smart_factory-wvu99j": "smart_factory-2wf6rz",
+    "smart_factory-wvu99i": "smart_factory-2wf6rz",
     "smart_factory-yr4s6m": "smart_factory-2wf6rz",
     "smart_factory-ool0wg": "smart_factory-2wf6rz",
     "smart_factory-jm96rt": "smart_factory-2wf6rz",
     "smart_factory-jm96ru": "smart_factory-2wf6rz",
     "smart_factory-jm96rv": "smart_factory-2wf6rz",
-    "smart_factory-wvu99j": "smart_factory-2wf6rz",
-    "smart_factory-wvu99i": "smart_factory-2wf6rz",
     "smart_factory-c8gems": "smart_factory-2wf6rz",
     "smart_factory-hhehwq": "smart_factory-2wf6rz",
     "smart_factory-hhehwr": "smart_factory-2wf6rz",
@@ -176,7 +176,7 @@
     },
     {
       "id": "iris_upcoming",
-      "status": "degraded"
+      "status": "ok"
     },
     {
       "id": "msit",
@@ -192,7 +192,7 @@
     },
     {
       "id": "khidi",
-      "status": "degraded"
+      "status": "ok"
     },
     {
       "id": "smart_factory",
@@ -216,7 +216,7 @@
     },
     {
       "id": "bizinfo_event",
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "daejeon_briefing",
@@ -252,6 +252,27 @@
     }
   ],
   "alerts": [
+    {
+      "id": "00e767ae026254af1449",
+      "noticeId": "iris-ukpj5r",
+      "kind": "new",
+      "title": "2027년도 수산물 스마트가공 고도화를 위한 Physical AI 적용 기술개발 사업 신규과제 선정계획 공고",
+      "occurredAt": "2026-12-30T02:21:26.578Z",
+      "publishedAt": "2026-12-30",
+      "deadlineAt": "2027-02-01",
+      "noticeNumber": "2026-000",
+      "topics": [
+        "roboticsResearch"
+      ],
+      "evidence": [],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025977",
+          "kind": "canonical"
+        }
+      ]
+    },
     {
       "id": "9cc1c8e2ef6c94ace86f",
       "noticeId": "smart_factory-wma3bi",
