@@ -1,7 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T02:21:26.578Z",
+  "generatedAt": "2026-12-31T02:04:08.467Z",
   "identities": {
+    "bizinfo-x913u3": "bizinfo-x913u3",
     "iris-ukpj5r": "iris-ukpj5r",
     "iris-ukphj7": "iris-ukphj7",
     "ntis-jem8y6": "iris-ukphj7",
@@ -22,13 +23,13 @@
     "bizinfo_event-jhpge6": "kiria_noti-1ywpfa",
     "daejeon_briefing-uq7dyj": "kiria_noti-1ywpfa",
     "mss_policy-yzwbuq": "mss_policy-yzwbuq",
-    "smart_factory_event-7rcpmu": "smart_factory_event-7rcpmu",
-    "mss_policy-tgqnsy": "mss_policy-tgqnsy",
-    "mss-1kr74m": "mss-1kr74m",
     "mss-7hfyoy": "mss-1kr74m",
+    "mss-1kr74m": "mss-1kr74m",
     "smart_factory-73bf1c": "mss-1kr74m",
     "bizinfo-x917ke": "mss-1kr74m",
     "bizinfo-x91402": "mss-1kr74m",
+    "smart_factory_event-7rcpmu": "smart_factory_event-7rcpmu",
+    "mss_policy-tgqnsy": "mss_policy-tgqnsy",
     "kiria-3ytdhb": "kiria-tcqoge",
     "kiria-tcqoge": "kiria-tcqoge",
     "srome-hgxjdf": "srome-hgxjdf",
@@ -216,7 +217,7 @@
     },
     {
       "id": "bizinfo_event",
-      "status": "degraded"
+      "status": "ok"
     },
     {
       "id": "daejeon_briefing",
@@ -253,6 +254,54 @@
   ],
   "alerts": [
     {
+      "id": "2aba992437ae467b6d77",
+      "noticeId": "bizinfo-x913u3",
+      "kind": "new",
+      "title": "2027년 피지컬AI 기반 스마트항만 자율하역 기술개발 신규과제 선정 공고",
+      "occurredAt": "2026-12-31T02:04:08.467Z",
+      "publishedAt": "2026-12-30T10:25:00+09:00",
+      "deadlineAt": "2027-01-28",
+      "topics": [
+        "roboticsResearch"
+      ],
+      "eligibility": "중소기업",
+      "evidence": [],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128594",
+          "kind": "canonical"
+        },
+        {
+          "label": "신청",
+          "kind": "apply",
+          "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025717&amp;ancmPrg=ancmPre"
+        }
+      ]
+    },
+    {
+      "id": "5004dad4fd1c2dcdd289",
+      "noticeId": "smart_factory-wma3bi",
+      "kind": "changed",
+      "title": "2026년 경북 지역특화형(방산·모빌리티) 스마트공장 보급확산 사업(기초단계) 모집공고(2차)_동일수준",
+      "occurredAt": "2026-12-31T02:04:08.467Z",
+      "publishedAt": "2026-12-07",
+      "deadlineAt": "2027-01-31T17:00:00+09:00",
+      "noticeNumber": "2026-610",
+      "topics": [
+        "factory"
+      ],
+      "evidence": [],
+      "links": [
+        {
+          "label": "원문",
+          "url": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0229&pbancSn=2",
+          "kind": "canonical"
+        }
+      ],
+      "previousDeadlineAt": "2027-01-15T17:00:00+09:00"
+    },
+    {
       "id": "00e767ae026254af1449",
       "noticeId": "iris-ukpj5r",
       "kind": "new",
@@ -272,28 +321,6 @@
           "kind": "canonical"
         }
       ]
-    },
-    {
-      "id": "9cc1c8e2ef6c94ace86f",
-      "noticeId": "smart_factory-wma3bi",
-      "kind": "changed",
-      "title": "2026년 경북 지역특화형(방산·모빌리티) 스마트공장 보급확산 사업(기초단계) 모집공고(2차)_동일수준",
-      "occurredAt": "2026-12-29T04:05:32.224Z",
-      "publishedAt": "2026-12-07",
-      "deadlineAt": "2027-01-15T17:00:00+09:00",
-      "noticeNumber": "2026-610",
-      "topics": [
-        "factory"
-      ],
-      "evidence": [],
-      "links": [
-        {
-          "label": "원문",
-          "url": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0229&pbancSn=2",
-          "kind": "canonical"
-        }
-      ],
-      "previousDeadlineAt": "2026-12-31T17:00:00+09:00"
     },
     {
       "id": "796aa96eb354fd460d64",
