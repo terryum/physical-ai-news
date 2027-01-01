@@ -1,9 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T02:04:08.467Z",
+  "generatedAt": "2027-01-01T02:20:50.912Z",
   "identities": {
-    "bizinfo-x913u3": "bizinfo-x913u3",
+    "bizinfo-x9138h": "iris-ukpj5r",
     "iris-ukpj5r": "iris-ukpj5r",
+    "bizinfo-x913u3": "bizinfo-x913u3",
     "iris-ukphj7": "iris-ukphj7",
     "ntis-jem8y6": "iris-ukphj7",
     "bizinfo-x914md": "bizinfo-x914md",
@@ -23,13 +24,13 @@
     "bizinfo_event-jhpge6": "kiria_noti-1ywpfa",
     "daejeon_briefing-uq7dyj": "kiria_noti-1ywpfa",
     "mss_policy-yzwbuq": "mss_policy-yzwbuq",
-    "mss-7hfyoy": "mss-1kr74m",
+    "smart_factory_event-7rcpmu": "smart_factory_event-7rcpmu",
+    "mss_policy-tgqnsy": "mss_policy-tgqnsy",
     "mss-1kr74m": "mss-1kr74m",
+    "mss-7hfyoy": "mss-1kr74m",
     "smart_factory-73bf1c": "mss-1kr74m",
     "bizinfo-x917ke": "mss-1kr74m",
     "bizinfo-x91402": "mss-1kr74m",
-    "smart_factory_event-7rcpmu": "smart_factory_event-7rcpmu",
-    "mss_policy-tgqnsy": "mss_policy-tgqnsy",
     "kiria-3ytdhb": "kiria-tcqoge",
     "kiria-tcqoge": "kiria-tcqoge",
     "srome-hgxjdf": "srome-hgxjdf",
@@ -73,8 +74,8 @@
     "bizinfo-x9163t": "bizinfo-x9163t",
     "smart_factory-nvykhz": "bizinfo-x91631",
     "bizinfo-x91631": "bizinfo-x91631",
-    "smart_factory-wma3bi": "smart_factory-wma3bi",
     "smart_factory-wma3bj": "smart_factory-wma3bi",
+    "smart_factory-wma3bi": "smart_factory-wma3bi",
     "smart_factory-qtfprj": "smart_factory-qtfprj",
     "bizinfo-x91sbz": "bizinfo-x91sbz",
     "smart_factory-gmo4j5": "smart_factory-gmo4j5",
@@ -177,7 +178,7 @@
     },
     {
       "id": "iris_upcoming",
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "msit",
@@ -217,7 +218,7 @@
     },
     {
       "id": "bizinfo_event",
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "daejeon_briefing",
@@ -372,46 +373,6 @@
           "label": "원문",
           "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128479",
           "kind": "canonical"
-        }
-      ]
-    },
-    {
-      "id": "08bd1693fa29e16bde80",
-      "noticeId": "bizinfo-x914pu",
-      "kind": "new",
-      "title": "[인천] 2026년 피지컬 AI 모사ㆍ가상환경 실증 지원사업 참여기업 모집 공고",
-      "occurredAt": "2026-12-18T01:06:51.494Z",
-      "publishedAt": "2026-12-17T10:12:00+09:00",
-      "deadlineAt": "2026-12-31",
-      "topics": [
-        "roboticsResearch"
-      ],
-      "eligibility": "중소기업",
-      "evidence": [
-        "인천테크노파크는 피지컬 AI 산업 활성화 및 관련 기술기업의 성장 지원을 위해 가상환경 기반 피지컬 AI 기술 실증ㆍ검증 및 고도화를 지원하는 「2026년 피지컬 AI 모사ㆍ가상환경 실증 지원사업」 참여기업을 모집하오니, 많은 관심과 참여 바랍니다.☞ 인천 관내 피지컬 AI 모사ㆍ가상환경 실증 수요기업☞ 모사환경 실증 지원, 가상환경 실증 지원, (공통) AI 모델 재학습 지원※ 자세한 지원내용 공고문 참조",
-        "공동활용성 · 유사 실증 시나리오에 대한 공동활용·확장 가능성",
-        "공동활용성",
-        "유사 실증 시나리오에 대한 공동활용확장 가능성 · ·",
-        "<작성 가이드> ① 실증 결과를 활용한 기술·제품 개선 및 산업현장 적용계획 ② 후속 실증 및 사업화 연계계획 ③ 구축된 실증환경의 지속적인 활용계획 및 타 산업·기업의 공동활용 가능성(모사환경 신청기업 해당)",
-        "③ 구축된 실증환경의 지속적인 활용계획 및 타 산업·기업의 공동활용 가능성(모사환경 신청기업 해당)",
-        "2. 당사는 사업 신청 및 결과 보고 등을 위해 제출한 내용이 사실임을 확인하며, 미제출, 누락, 또는 허위사실을 기재할 경우 지원 취소 및 지원금 환수 등의 제반 제재조치에 대해 모든 책임을 지겠습니다.",
-        "수집·이용 목적수집·이용 항목보존기간지원기업 선정, 지원금 지급, 만족도 조사, 지원효과 분석 등 중소·중견기업 지원사업의효율적 수행을 위한 수집·이용기업명, 사업자번호, 대표자, 대표전화, 종업원 수, 매출액, 소재지 등제출서류에 기재된 기업정보「공공기록물 관리에 관한 법률 시행령」 제26조에 따라 지원사업 종료 후 5년간 보존* 기업정보 수집‧이용 동의를 거부할 권리가 있으나, 동의를 거부할 경우 지원사업에 미선정될 수 있습니다."
-      ],
-      "links": [
-        {
-          "label": "원문",
-          "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128438",
-          "kind": "canonical"
-        },
-        {
-          "label": "신청",
-          "kind": "apply",
-          "url": "https://bizok.incheon.go.kr/open_content/support.do?act=detail&amp;policyno=7217"
-        },
-        {
-          "url": "https://bizok.incheon.go.kr/open_content/support.do?act=detail&policyno=7217",
-          "label": "신청",
-          "kind": "apply"
         }
       ]
     },
