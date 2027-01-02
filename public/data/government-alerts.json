@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T02:20:50.912Z",
+  "generatedAt": "2027-01-02T02:21:35.577Z",
   "identities": {
     "bizinfo-x9138h": "iris-ukpj5r",
     "iris-ukpj5r": "iris-ukpj5r",
@@ -86,19 +86,19 @@
   "sources": [
     {
       "id": "mss",
-      "status": "degraded"
+      "status": "failed"
     },
     {
       "id": "motie",
-      "status": "degraded"
+      "status": "failed"
     },
     {
       "id": "motie_policy",
-      "status": "degraded"
+      "status": "failed"
     },
     {
       "id": "motie_business",
-      "status": "degraded"
+      "status": "failed"
     },
     {
       "id": "srome",
@@ -182,7 +182,7 @@
     },
     {
       "id": "msit",
-      "status": "degraded"
+      "status": "failed"
     },
     {
       "id": "iitp",
@@ -194,7 +194,7 @@
     },
     {
       "id": "khidi",
-      "status": "ok"
+      "status": "degraded"
     },
     {
       "id": "smart_factory",
@@ -210,15 +210,15 @@
     },
     {
       "id": "bizinfo",
-      "status": "ok"
+      "status": "failed"
     },
     {
       "id": "bizinfo_public",
-      "status": "degraded"
+      "status": "failed"
     },
     {
       "id": "bizinfo_event",
-      "status": "degraded"
+      "status": "failed"
     },
     {
       "id": "daejeon_briefing",
@@ -226,15 +226,15 @@
     },
     {
       "id": "mss_policy",
-      "status": "degraded"
+      "status": "failed"
     },
     {
       "id": "msit_budget",
-      "status": "ok"
+      "status": "failed"
     },
     {
       "id": "welfare_policy",
-      "status": "ok"
+      "status": "failed"
     },
     {
       "id": "kiat",
